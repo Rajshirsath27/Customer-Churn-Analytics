@@ -1,0 +1,1501 @@
+customer_id,gender,age,tenure_months,contract_type,monthly_charges,internet_service,payment_method,support_tickets,avg_monthly_usage,payment_delay_days,churn,total_charges,has_internet,churn_risk_score,churn_segment
+10001,Male,68,35,Monthly,613.6,Fiber,Credit Card,1,15.5,2,No,21476.0,Yes,2,Low Risk
+10002,Female,23,22,Yearly,802.92,Fiber,Cash,2,41.4,4,No,17664.239999999998,Yes,0,Low Risk
+10003,Male,23,43,Quarterly,1019.16,DSL,UPI,1,94.3,1,No,43823.88,Yes,0,Low Risk
+10004,Male,20,15,Quarterly,916.45,Fiber,Credit Card,3,70.8,1,No,13746.75,Yes,2,Low Risk
+10005,Male,24,60,Monthly,645.82,DSL,Credit Card,3,87.4,7,Yes,38749.200000000004,Yes,6,High Risk
+10006,Female,68,12,Quarterly,307.76,DSL,Credit Card,3,39.8,2,No,3693.12,Yes,2,Low Risk
+10007,Male,25,49,Quarterly,895.49,Fiber,Credit Card,3,9.1,7,No,43879.01,Yes,5,Medium Risk
+10008,Male,59,42,Yearly,642.75,No Internet,UPI,2,0.0,3,No,26995.5,No,2,Low Risk
+10009,Male,69,38,Yearly,1181.53,DSL,UPI,5,6.6,4,No,44898.14,Yes,3,Medium Risk
+10010,Female,32,45,Monthly,328.74,Fiber,UPI,3,95.0,3,No,14793.300000000001,Yes,4,Medium Risk
+10011,Male,64,35,Quarterly,1001.79,DSL,UPI,1,40.0,3,No,35062.65,Yes,0,Low Risk
+10012,Male,46,30,Monthly,1429.77,Fiber,Credit Card,4,6.0,2,No,42893.1,Yes,5,Medium Risk
+10013,Male,50,30,Quarterly,509.29,DSL,Cash,2,70.5,3,No,15278.7,Yes,0,Low Risk
+10014,Male,69,6,Monthly,865.98,DSL,UPI,2,98.2,3,No,5195.88,Yes,2,Low Risk
+10015,Female,47,67,Monthly,409.71,No Internet,UPI,0,0.0,4,No,27450.57,No,4,Medium Risk
+10016,Male,56,7,Monthly,1050.82,DSL,Credit Card,1,20.3,2,No,7355.74,Yes,2,Low Risk
+10017,Female,44,52,Quarterly,960.64,Fiber,Credit Card,2,22.2,1,No,49953.28,Yes,0,Low Risk
+10018,Female,53,14,Monthly,788.84,DSL,Credit Card,1,58.7,3,No,11043.76,Yes,2,Low Risk
+10019,Female,46,15,Quarterly,925.65,Fiber,Credit Card,3,65.5,5,No,13884.75,Yes,4,Medium Risk
+10020,Male,55,21,Monthly,1375.89,DSL,Cash,5,75.2,5,Yes,28893.690000000002,Yes,6,High Risk
+10021,Female,50,35,Monthly,535.55,DSL,Cash,2,22.2,1,No,18744.25,Yes,2,Low Risk
+10022,Male,54,66,Quarterly,327.08,Fiber,UPI,2,96.1,1,No,21587.28,Yes,0,Low Risk
+10023,Female,44,2,Monthly,1334.0,Fiber,Cash,2,65.7,5,Yes,2668.0,Yes,4,Medium Risk
+10024,Female,50,35,Monthly,992.54,DSL,UPI,1,85.5,2,No,34738.9,Yes,2,Low Risk
+10025,Female,21,20,Quarterly,1368.79,DSL,UPI,1,56.3,9,No,27375.8,Yes,2,Low Risk
+10026,Female,39,10,Monthly,1016.33,Fiber,Cash,3,44.4,1,No,10163.300000000001,Yes,4,Medium Risk
+10027,Female,19,25,Monthly,1272.19,Fiber,UPI,4,97.8,5,Yes,31804.75,Yes,6,High Risk
+10028,Female,27,66,Monthly,815.61,Fiber,Credit Card,2,60.3,7,Yes,53830.26,Yes,4,Medium Risk
+10029,Female,22,25,Yearly,1199.83,DSL,UPI,4,87.4,4,No,29995.75,Yes,2,Low Risk
+10030,Female,27,54,Quarterly,1395.65,Fiber,Credit Card,2,95.6,4,No,75365.1,Yes,0,Low Risk
+10031,Male,50,33,Quarterly,986.55,DSL,Cash,3,69.2,2,No,32556.149999999998,Yes,2,Low Risk
+10032,Male,55,36,Quarterly,516.94,Fiber,Cash,2,57.1,5,No,18609.840000000004,Yes,2,Low Risk
+10033,Female,30,14,Monthly,622.56,DSL,UPI,3,5.3,4,No,8715.84,Yes,5,Medium Risk
+10034,Female,48,65,Monthly,538.37,Fiber,Credit Card,2,8.8,7,Yes,34994.05,Yes,5,Medium Risk
+10035,Female,64,54,Quarterly,596.23,DSL,UPI,3,24.1,3,No,32196.420000000002,Yes,2,Low Risk
+10036,Male,53,52,Monthly,667.7,Fiber,Cash,0,22.7,5,Yes,34720.4,Yes,4,Medium Risk
+10037,Female,62,3,Monthly,966.16,DSL,UPI,2,29.2,5,Yes,2898.48,Yes,4,Medium Risk
+10038,Male,41,41,Monthly,1005.59,Fiber,UPI,2,34.0,2,No,41229.19,Yes,2,Low Risk
+10039,Male,69,6,Monthly,811.8,DSL,Credit Card,3,39.2,4,No,4870.799999999999,Yes,4,Medium Risk
+10040,Male,32,25,Yearly,1038.5,DSL,Cash,2,45.0,2,No,25962.5,Yes,0,Low Risk
+10041,Male,46,13,Monthly,397.89,Fiber,UPI,0,14.4,4,No,5172.57,Yes,2,Low Risk
+10042,Male,25,8,Quarterly,405.35,DSL,Credit Card,1,9.0,0,No,3242.8,Yes,1,Low Risk
+10043,Female,22,21,Monthly,506.2,DSL,UPI,4,69.0,3,No,10630.199999999999,Yes,4,Medium Risk
+10044,Female,46,68,Yearly,921.69,Fiber,Credit Card,2,56.0,5,No,62674.920000000006,Yes,2,Low Risk
+10045,Female,64,25,Monthly,556.79,Fiber,Credit Card,2,47.2,3,No,13919.75,Yes,2,Low Risk
+10046,Female,21,68,Monthly,639.94,Fiber,UPI,1,65.3,2,No,43515.920000000006,Yes,2,Low Risk
+10047,Female,29,45,Quarterly,780.38,DSL,Cash,2,83.6,2,No,35117.1,Yes,0,Low Risk
+10048,Male,62,60,Quarterly,1274.24,DSL,Cash,1,45.6,5,No,76454.4,Yes,2,Low Risk
+10049,Female,19,12,Monthly,316.63,Fiber,Credit Card,2,65.9,1,No,3799.56,Yes,2,Low Risk
+10050,Female,44,32,Monthly,1079.25,DSL,Cash,1,95.6,1,No,34536.0,Yes,2,Low Risk
+10051,Male,48,13,Monthly,1102.65,DSL,Credit Card,2,84.8,3,No,14334.45,Yes,2,Low Risk
+10052,Female,68,31,Monthly,1258.39,No Internet,Cash,1,0.0,4,No,39010.090000000004,No,4,Medium Risk
+10053,Male,68,20,Monthly,1419.3,DSL,UPI,3,66.2,1,No,28386.0,Yes,4,Medium Risk
+10054,Female,53,18,Monthly,324.17,No Internet,Cash,1,0.0,7,Yes,5835.06,No,6,High Risk
+10055,Male,53,60,Monthly,484.54,DSL,Credit Card,2,58.2,1,No,29072.4,Yes,2,Low Risk
+10056,Female,43,63,Monthly,1363.41,Fiber,Credit Card,1,98.2,2,No,85894.83,Yes,2,Low Risk
+10057,Female,60,6,Quarterly,850.22,DSL,Cash,0,54.2,2,No,5101.32,Yes,0,Low Risk
+10058,Male,44,32,Yearly,977.51,Fiber,UPI,1,93.1,5,No,31280.32,Yes,2,Low Risk
+10059,Male,22,43,Quarterly,1095.63,Fiber,Credit Card,2,43.7,3,No,47112.090000000004,Yes,0,Low Risk
+10060,Male,37,2,Monthly,1114.88,Fiber,Credit Card,0,99.9,2,No,2229.76,Yes,2,Low Risk
+10061,Male,28,60,Monthly,1418.09,DSL,Credit Card,2,60.0,4,No,85085.4,Yes,2,Low Risk
+10062,Male,27,23,Yearly,1496.34,DSL,Credit Card,2,9.0,2,No,34415.82,Yes,1,Low Risk
+10063,Male,57,31,Monthly,1164.19,Fiber,Credit Card,0,60.7,2,No,36089.89,Yes,2,Low Risk
+10064,Male,55,5,Monthly,644.67,Fiber,UPI,1,31.1,5,Yes,3223.35,Yes,4,Medium Risk
+10065,Male,23,34,Quarterly,1355.7,Fiber,Cash,2,8.1,2,No,46093.8,Yes,1,Low Risk
+10066,Female,25,10,Quarterly,359.07,DSL,UPI,0,83.0,4,No,3590.7,Yes,0,Low Risk
+10067,Female,40,2,Quarterly,577.3,Fiber,UPI,4,31.2,0,No,1154.6,Yes,2,Low Risk
+10068,Male,64,11,Monthly,1376.86,DSL,Credit Card,4,80.7,8,Yes,15145.46,Yes,6,High Risk
+10069,Female,43,50,Monthly,607.43,Fiber,UPI,1,32.4,1,No,30371.499999999996,Yes,2,Low Risk
+10070,Female,63,31,Yearly,564.78,Fiber,Credit Card,2,23.5,5,No,17508.18,Yes,2,Low Risk
+10071,Female,60,56,Monthly,465.75,Fiber,UPI,3,97.5,2,No,26082.0,Yes,4,Medium Risk
+10072,Female,29,9,Quarterly,1330.93,Fiber,Credit Card,4,39.4,5,No,11978.37,Yes,4,Medium Risk
+10073,Male,43,21,Quarterly,900.07,No Internet,Credit Card,3,0.0,1,No,18901.47,No,4,Medium Risk
+10074,Female,30,28,Quarterly,1109.87,Fiber,UPI,1,62.9,4,No,31076.359999999997,Yes,0,Low Risk
+10075,Male,57,62,Monthly,586.88,Fiber,UPI,3,58.2,3,No,36386.56,Yes,4,Medium Risk
+10076,Female,35,7,Monthly,1209.65,Fiber,Cash,1,91.9,3,No,8467.550000000001,Yes,2,Low Risk
+10077,Female,42,16,Quarterly,1212.01,Fiber,Cash,1,69.1,2,No,19392.16,Yes,0,Low Risk
+10078,Female,50,4,Yearly,675.12,Fiber,Cash,1,43.4,2,No,2700.48,Yes,0,Low Risk
+10079,Male,64,4,Yearly,792.82,Fiber,UPI,3,86.9,2,No,3171.28,Yes,2,Low Risk
+10080,Female,57,40,Monthly,551.63,DSL,UPI,0,22.2,5,Yes,22065.2,Yes,4,Medium Risk
+10081,Male,60,17,Monthly,1471.87,DSL,Credit Card,3,56.7,4,No,25021.789999999997,Yes,4,Medium Risk
+10082,Female,29,52,Yearly,1074.72,Fiber,Cash,0,95.3,2,No,55885.44,Yes,0,Low Risk
+10083,Male,61,52,Quarterly,1421.45,Fiber,Credit Card,2,64.4,4,No,73915.40000000001,Yes,0,Low Risk
+10084,Female,53,36,Yearly,664.06,No Internet,Credit Card,0,0.0,6,No,23906.159999999996,No,4,Medium Risk
+10085,Male,65,38,Monthly,1238.27,Fiber,Credit Card,0,67.1,6,Yes,47054.26,Yes,4,Medium Risk
+10086,Male,21,50,Quarterly,1219.03,Fiber,Credit Card,0,84.7,2,No,60951.5,Yes,0,Low Risk
+10087,Female,22,63,Quarterly,1129.99,Fiber,Cash,1,94.7,1,No,71189.37,Yes,0,Low Risk
+10088,Male,54,63,Quarterly,1458.77,Fiber,Credit Card,1,30.9,2,No,91902.51,Yes,0,Low Risk
+10089,Female,25,62,Monthly,772.27,DSL,UPI,3,21.1,2,No,47880.74,Yes,4,Medium Risk
+10090,Female,59,7,Monthly,456.86,Fiber,UPI,1,51.0,4,No,3198.02,Yes,2,Low Risk
+10091,Female,66,27,Quarterly,1106.05,DSL,UPI,0,71.7,2,No,29863.35,Yes,0,Low Risk
+10092,Female,45,14,Monthly,1175.17,Fiber,Cash,3,26.6,3,No,16452.38,Yes,4,Medium Risk
+10093,Female,48,71,Monthly,990.07,Fiber,Credit Card,2,5.4,3,No,70294.97,Yes,3,Medium Risk
+10094,Female,26,5,Yearly,548.18,DSL,Cash,1,37.6,4,No,2740.8999999999996,Yes,0,Low Risk
+10095,Female,68,55,Monthly,905.35,Fiber,Credit Card,1,97.0,2,No,49794.25,Yes,2,Low Risk
+10096,Female,46,2,Yearly,674.63,DSL,Cash,3,71.0,2,No,1349.26,Yes,2,Low Risk
+10097,Female,31,62,Monthly,812.96,Fiber,Cash,3,43.1,2,No,50403.520000000004,Yes,4,Medium Risk
+10098,Female,57,21,Quarterly,1074.26,DSL,Credit Card,1,23.3,1,No,22559.46,Yes,0,Low Risk
+10099,Female,58,21,Yearly,1194.26,Fiber,Cash,2,38.8,4,No,25079.46,Yes,0,Low Risk
+10100,Male,39,10,Monthly,578.67,DSL,Credit Card,3,21.1,1,No,5786.7,Yes,4,Medium Risk
+10101,Male,28,58,Monthly,786.39,Fiber,UPI,2,15.1,4,No,45610.62,Yes,2,Low Risk
+10102,Female,40,39,Monthly,622.99,DSL,UPI,1,91.1,7,Yes,24296.61,Yes,4,Medium Risk
+10103,Female,18,5,Monthly,538.36,Fiber,UPI,2,99.8,4,No,2691.8,Yes,2,Low Risk
+10104,Female,63,65,Quarterly,1240.06,DSL,Cash,1,20.6,2,No,80603.9,Yes,0,Low Risk
+10105,Female,54,13,Yearly,1391.1,Fiber,UPI,2,10.2,2,No,18084.3,Yes,0,Low Risk
+10106,Female,38,53,Monthly,744.28,No Internet,Credit Card,4,0.0,6,Yes,39446.84,No,8,High Risk
+10107,Female,43,45,Monthly,1201.53,Fiber,UPI,1,48.9,1,No,54068.85,Yes,2,Low Risk
+10108,Female,63,32,Monthly,1376.39,Fiber,UPI,0,24.5,2,No,44044.48,Yes,2,Low Risk
+10109,Female,53,36,Quarterly,1315.35,Fiber,Cash,1,33.6,3,No,47352.6,Yes,0,Low Risk
+10110,Male,40,60,Monthly,519.38,Fiber,Credit Card,4,24.1,2,No,31162.8,Yes,4,Medium Risk
+10111,Female,18,11,Quarterly,1447.55,Fiber,Cash,2,78.6,6,No,15923.05,Yes,2,Low Risk
+10112,Male,68,63,Quarterly,752.01,No Internet,Cash,0,0.0,3,No,47376.63,No,2,Low Risk
+10113,Female,57,21,Quarterly,707.09,No Internet,Credit Card,1,0.0,3,No,14848.890000000001,No,2,Low Risk
+10114,Female,32,52,Monthly,374.92,Fiber,Cash,0,41.8,4,No,19495.84,Yes,2,Low Risk
+10115,Male,38,55,Quarterly,883.41,No Internet,Credit Card,3,0.0,0,No,48587.549999999996,No,4,Medium Risk
+10116,Female,64,26,Monthly,430.82,DSL,UPI,1,97.1,3,No,11201.32,Yes,2,Low Risk
+10117,Male,26,68,Monthly,598.25,Fiber,Credit Card,2,21.5,4,No,40681.0,Yes,2,Low Risk
+10118,Female,26,34,Yearly,680.33,DSL,Credit Card,2,26.2,8,No,23131.22,Yes,2,Low Risk
+10119,Female,27,52,Quarterly,1270.59,DSL,Credit Card,3,54.9,3,No,66070.68,Yes,2,Low Risk
+10120,Male,69,52,Monthly,1350.59,No Internet,Cash,2,0.0,1,No,70230.68,No,4,Medium Risk
+10121,Female,43,29,Monthly,662.96,Fiber,Credit Card,1,46.5,4,No,19225.84,Yes,2,Low Risk
+10122,Male,58,38,Monthly,1330.44,DSL,Credit Card,4,60.3,1,No,50556.72,Yes,4,Medium Risk
+10123,Female,52,42,Monthly,1328.68,Fiber,Credit Card,2,54.6,3,No,55804.560000000005,Yes,2,Low Risk
+10124,Male,69,21,Monthly,1217.58,Fiber,UPI,2,36.4,1,No,25569.18,Yes,2,Low Risk
+10125,Male,42,42,Monthly,476.03,Fiber,Credit Card,1,56.5,6,Yes,19993.26,Yes,4,Medium Risk
+10126,Female,43,13,Monthly,1128.39,No Internet,Cash,4,0.0,3,No,14669.070000000002,No,6,High Risk
+10127,Female,28,64,Quarterly,1434.03,DSL,Credit Card,1,24.6,3,No,91777.92,Yes,0,Low Risk
+10128,Male,55,17,Quarterly,1119.05,DSL,Credit Card,3,67.2,5,No,19023.85,Yes,4,Medium Risk
+10129,Female,19,9,Quarterly,697.94,DSL,UPI,2,9.1,6,No,6281.460000000001,Yes,3,Medium Risk
+10130,Female,24,41,Monthly,900.7,Fiber,Credit Card,1,11.3,1,No,36928.700000000004,Yes,2,Low Risk
+10131,Female,35,1,Yearly,1074.87,Fiber,Cash,1,57.4,3,No,1074.87,Yes,0,Low Risk
+10132,Male,44,2,Yearly,912.68,Fiber,Credit Card,0,15.0,2,No,1825.36,Yes,0,Low Risk
+10133,Male,51,60,Yearly,443.94,Fiber,Cash,1,7.1,3,No,26636.4,Yes,1,Low Risk
+10134,Male,44,48,Yearly,674.48,DSL,UPI,1,21.3,3,No,32375.04,Yes,0,Low Risk
+10135,Male,34,29,Yearly,1262.88,DSL,Credit Card,1,58.7,3,No,36623.520000000004,Yes,0,Low Risk
+10136,Male,60,10,Quarterly,1333.7,Fiber,UPI,3,71.8,1,No,13337.0,Yes,2,Low Risk
+10137,Male,61,58,Monthly,464.76,Fiber,Credit Card,2,24.2,1,No,26956.079999999998,Yes,2,Low Risk
+10138,Male,68,60,Quarterly,1442.86,Fiber,Cash,3,68.5,1,No,86571.59999999999,Yes,2,Low Risk
+10139,Male,41,21,Quarterly,694.59,Fiber,UPI,0,22.3,4,No,14586.390000000001,Yes,0,Low Risk
+10140,Male,42,28,Quarterly,1094.78,No Internet,Credit Card,1,0.0,1,No,30653.84,No,2,Low Risk
+10141,Female,24,34,Quarterly,1202.19,DSL,Cash,1,44.1,2,No,40874.46,Yes,0,Low Risk
+10142,Male,69,8,Monthly,1274.34,DSL,UPI,5,67.1,1,No,10194.72,Yes,4,Medium Risk
+10143,Female,23,59,Monthly,1434.9,Fiber,Credit Card,5,99.5,3,No,84659.1,Yes,4,Medium Risk
+10144,Female,41,49,Yearly,675.5,Fiber,UPI,3,94.1,1,No,33099.5,Yes,2,Low Risk
+10145,Female,50,17,Quarterly,1330.21,Fiber,Credit Card,3,5.4,2,No,22613.57,Yes,3,Medium Risk
+10146,Male,66,60,Quarterly,458.02,DSL,Cash,2,89.1,2,No,27481.199999999997,Yes,0,Low Risk
+10147,Male,46,45,Monthly,1146.05,DSL,Cash,2,11.3,4,No,51572.25,Yes,2,Low Risk
+10148,Male,60,69,Monthly,1190.37,Fiber,UPI,2,95.5,3,No,82135.53,Yes,2,Low Risk
+10149,Male,39,32,Yearly,1113.27,DSL,UPI,0,31.8,1,No,35624.64,Yes,0,Low Risk
+10150,Female,43,44,Quarterly,602.78,Fiber,Credit Card,2,41.3,4,No,26522.32,Yes,0,Low Risk
+10151,Male,45,65,Quarterly,1347.65,DSL,Cash,1,13.7,2,No,87597.25,Yes,0,Low Risk
+10152,Male,67,8,Monthly,502.63,No Internet,Credit Card,2,0.0,3,No,4021.04,No,4,Medium Risk
+10153,Male,38,43,Quarterly,364.36,DSL,Cash,2,74.0,4,No,15667.480000000001,Yes,0,Low Risk
+10154,Male,66,1,Monthly,1160.96,DSL,UPI,4,94.7,2,No,1160.96,Yes,4,Medium Risk
+10155,Male,24,51,Quarterly,870.57,Fiber,Credit Card,4,63.0,3,No,44399.07,Yes,2,Low Risk
+10156,Female,34,24,Monthly,1318.92,Fiber,Credit Card,2,73.0,4,No,31654.08,Yes,2,Low Risk
+10157,Male,37,24,Monthly,760.08,Fiber,Cash,2,77.4,2,No,18241.920000000002,Yes,2,Low Risk
+10158,Female,58,17,Quarterly,501.93,Fiber,Cash,4,30.0,2,No,8532.81,Yes,2,Low Risk
+10159,Male,66,5,Yearly,1303.73,DSL,Cash,2,9.3,3,No,6518.65,Yes,1,Low Risk
+10160,Female,37,20,Monthly,958.69,DSL,UPI,4,5.2,8,Yes,19173.800000000003,Yes,7,High Risk
+10161,Male,39,21,Yearly,527.03,Fiber,Credit Card,0,38.3,5,No,11067.63,Yes,2,Low Risk
+10162,Male,45,58,Monthly,1164.46,DSL,Cash,0,27.9,2,No,67538.68000000001,Yes,2,Low Risk
+10163,Female,57,31,Monthly,913.34,Fiber,UPI,2,10.9,3,No,28313.54,Yes,2,Low Risk
+10164,Female,66,11,Monthly,1025.18,Fiber,Cash,2,22.1,2,No,11276.980000000001,Yes,2,Low Risk
+10165,Female,24,52,Monthly,853.08,Fiber,Credit Card,3,16.8,0,No,44360.16,Yes,4,Medium Risk
+10166,Male,18,15,Quarterly,1294.45,Fiber,Cash,3,91.9,3,No,19416.75,Yes,2,Low Risk
+10167,Female,49,7,Monthly,1295.48,Fiber,Credit Card,4,18.3,2,No,9068.36,Yes,4,Medium Risk
+10168,Male,30,28,Monthly,1151.27,Fiber,UPI,1,56.1,4,No,32235.559999999998,Yes,2,Low Risk
+10169,Male,47,51,Yearly,426.48,Fiber,UPI,2,61.3,1,No,21750.48,Yes,0,Low Risk
+10170,Female,40,58,Monthly,1306.62,No Internet,Cash,1,0.0,3,No,75783.95999999999,No,4,Medium Risk
+10171,Female,68,5,Quarterly,1105.22,Fiber,Credit Card,1,14.4,3,No,5526.1,Yes,0,Low Risk
+10172,Male,36,5,Monthly,1136.43,Fiber,Credit Card,5,35.3,2,No,5682.150000000001,Yes,4,Medium Risk
+10173,Male,49,8,Quarterly,735.58,Fiber,Credit Card,1,9.9,2,No,5884.64,Yes,1,Low Risk
+10174,Female,47,64,Monthly,1355.14,DSL,Cash,3,42.6,4,No,86728.96,Yes,4,Medium Risk
+10175,Female,46,10,Monthly,1170.45,Fiber,Credit Card,1,22.9,3,No,11704.5,Yes,2,Low Risk
+10176,Female,66,38,Monthly,435.11,DSL,Credit Card,0,58.4,4,No,16534.18,Yes,2,Low Risk
+10177,Male,62,8,Monthly,789.33,DSL,Credit Card,1,70.8,2,No,6314.64,Yes,2,Low Risk
+10178,Male,46,25,Monthly,1363.66,DSL,Credit Card,0,55.6,2,No,34091.5,Yes,2,Low Risk
+10179,Male,47,66,Quarterly,356.64,DSL,Cash,1,46.3,2,No,23538.239999999998,Yes,0,Low Risk
+10180,Male,33,50,Yearly,1453.7,Fiber,Cash,3,41.8,6,No,72685.0,Yes,4,Medium Risk
+10181,Male,57,67,Yearly,1115.0,Fiber,Credit Card,2,85.0,0,No,74705.0,Yes,0,Low Risk
+10182,Male,36,49,Quarterly,1057.65,Fiber,Credit Card,1,25.8,2,No,51824.850000000006,Yes,0,Low Risk
+10183,Female,35,36,Monthly,624.67,DSL,UPI,3,74.8,4,No,22488.12,Yes,4,Medium Risk
+10184,Male,18,68,Monthly,598.55,Fiber,UPI,3,77.0,1,No,40701.399999999994,Yes,4,Medium Risk
+10185,Male,31,41,Monthly,1430.47,Fiber,Credit Card,0,44.8,3,No,58649.270000000004,Yes,2,Low Risk
+10186,Male,68,62,Monthly,657.93,No Internet,Credit Card,2,0.0,4,No,40791.659999999996,No,4,Medium Risk
+10187,Female,64,10,Quarterly,1230.61,Fiber,UPI,1,49.7,2,No,12306.099999999999,Yes,0,Low Risk
+10188,Male,67,21,Quarterly,771.75,DSL,UPI,2,13.9,2,No,16206.75,Yes,0,Low Risk
+10189,Male,19,36,Monthly,467.1,DSL,Credit Card,0,9.4,3,No,16815.600000000002,Yes,3,Medium Risk
+10190,Female,45,12,Monthly,312.86,Fiber,Cash,3,15.6,5,Yes,3754.32,Yes,6,High Risk
+10191,Male,66,2,Yearly,953.11,Fiber,Cash,2,22.8,4,No,1906.22,Yes,0,Low Risk
+10192,Male,67,13,Quarterly,1470.93,Fiber,Credit Card,4,52.9,2,No,19122.09,Yes,2,Low Risk
+10193,Male,47,53,Monthly,742.96,DSL,Credit Card,1,85.7,1,No,39376.880000000005,Yes,2,Low Risk
+10194,Male,55,32,Yearly,728.63,DSL,UPI,4,27.4,4,No,23316.16,Yes,2,Low Risk
+10195,Male,68,16,Yearly,712.91,DSL,UPI,1,93.8,7,No,11406.56,Yes,2,Low Risk
+10196,Female,21,32,Monthly,924.65,No Internet,Cash,1,0.0,8,Yes,29588.8,No,6,High Risk
+10197,Female,18,32,Monthly,828.8,DSL,Credit Card,0,96.1,4,No,26521.6,Yes,2,Low Risk
+10198,Female,25,11,Quarterly,1355.9,Fiber,UPI,4,84.6,4,No,14914.900000000001,Yes,2,Low Risk
+10199,Male,46,10,Yearly,906.62,Fiber,Cash,4,39.6,2,No,9066.2,Yes,2,Low Risk
+10200,Male,56,15,Yearly,909.31,DSL,Cash,2,11.9,3,No,13639.65,Yes,0,Low Risk
+10201,Male,20,17,Monthly,466.05,Fiber,Cash,2,59.0,3,No,7922.85,Yes,2,Low Risk
+10202,Female,49,40,Monthly,1479.29,Fiber,UPI,2,58.1,2,No,59171.6,Yes,2,Low Risk
+10203,Male,27,18,Quarterly,599.97,DSL,UPI,2,85.7,5,No,10799.460000000001,Yes,2,Low Risk
+10204,Male,27,55,Quarterly,388.04,Fiber,Credit Card,4,99.6,4,No,21342.2,Yes,2,Low Risk
+10205,Female,36,25,Monthly,1095.78,No Internet,Credit Card,0,0.0,2,No,27394.5,No,4,Medium Risk
+10206,Male,63,59,Yearly,1014.44,DSL,Cash,4,37.8,5,No,59851.96000000001,Yes,4,Medium Risk
+10207,Female,51,22,Quarterly,798.17,Fiber,Cash,1,22.7,2,No,17559.739999999998,Yes,0,Low Risk
+10208,Female,50,30,Yearly,806.63,No Internet,UPI,1,0.0,3,No,24198.9,No,2,Low Risk
+10209,Female,40,44,Yearly,1242.08,Fiber,UPI,2,53.4,4,No,54651.52,Yes,0,Low Risk
+10210,Male,45,32,Quarterly,534.86,Fiber,Credit Card,3,57.8,1,No,17115.52,Yes,2,Low Risk
+10211,Male,49,51,Monthly,1284.3,Fiber,Credit Card,2,83.4,6,Yes,65499.299999999996,Yes,4,Medium Risk
+10212,Male,67,46,Quarterly,1078.5,Fiber,Credit Card,7,52.9,3,No,49611.0,Yes,2,Low Risk
+10213,Male,24,21,Monthly,802.76,Fiber,UPI,5,92.1,1,No,16857.96,Yes,4,Medium Risk
+10214,Male,46,32,Quarterly,849.63,Fiber,Cash,2,64.7,1,No,27188.16,Yes,0,Low Risk
+10215,Male,25,39,Monthly,607.98,Fiber,Credit Card,3,84.8,2,No,23711.22,Yes,4,Medium Risk
+10216,Male,18,12,Quarterly,1202.54,Fiber,Credit Card,2,19.1,2,No,14430.48,Yes,0,Low Risk
+10217,Female,20,47,Monthly,915.45,DSL,UPI,2,86.3,2,No,43026.15,Yes,2,Low Risk
+10218,Male,41,18,Monthly,685.03,DSL,Credit Card,2,69.1,6,Yes,12330.539999999999,Yes,4,Medium Risk
+10219,Female,40,21,Monthly,1015.26,Fiber,Cash,2,21.2,0,No,21320.46,Yes,2,Low Risk
+10220,Male,25,13,Monthly,1494.88,Fiber,UPI,2,23.0,4,No,19433.440000000002,Yes,2,Low Risk
+10221,Male,64,21,Quarterly,822.31,Fiber,Credit Card,1,93.0,4,No,17268.51,Yes,0,Low Risk
+10222,Male,54,8,Quarterly,1404.83,Fiber,Credit Card,0,8.1,5,No,11238.64,Yes,3,Medium Risk
+10223,Female,20,46,Quarterly,714.02,DSL,UPI,5,48.9,4,No,32844.92,Yes,2,Low Risk
+10224,Female,68,7,Monthly,365.68,DSL,UPI,5,34.8,3,No,2559.76,Yes,4,Medium Risk
+10225,Female,50,23,Monthly,545.09,Fiber,Credit Card,1,68.2,3,No,12537.070000000002,Yes,2,Low Risk
+10226,Female,45,22,Monthly,802.43,Fiber,Cash,2,84.8,4,No,17653.46,Yes,2,Low Risk
+10227,Male,64,22,Monthly,563.56,Fiber,UPI,0,39.2,3,No,12398.32,Yes,2,Low Risk
+10228,Female,25,29,Yearly,300.27,DSL,Cash,1,45.6,5,No,8707.83,Yes,2,Low Risk
+10229,Male,51,13,Monthly,1398.0,Fiber,Credit Card,2,98.3,2,No,18174.0,Yes,2,Low Risk
+10230,Male,52,2,Monthly,1312.66,No Internet,Cash,0,0.0,5,Yes,2625.32,No,6,High Risk
+10231,Female,49,29,Monthly,1190.75,DSL,Credit Card,2,90.2,1,No,34531.75,Yes,2,Low Risk
+10232,Female,41,52,Monthly,501.38,Fiber,Credit Card,4,46.7,1,No,26071.76,Yes,4,Medium Risk
+10233,Female,31,27,Quarterly,444.44,DSL,Credit Card,3,27.2,3,No,11999.88,Yes,2,Low Risk
+10234,Female,49,50,Quarterly,381.13,No Internet,Credit Card,3,0.0,3,No,19056.5,No,4,Medium Risk
+10235,Female,63,23,Monthly,1168.84,DSL,Cash,5,73.0,3,No,26883.32,Yes,4,Medium Risk
+10236,Female,60,44,Monthly,1414.57,Fiber,Credit Card,3,15.4,3,No,62241.079999999994,Yes,4,Medium Risk
+10237,Female,33,22,Monthly,816.64,Fiber,Credit Card,6,30.7,1,No,17966.079999999998,Yes,4,Medium Risk
+10238,Female,21,43,Monthly,442.97,DSL,Cash,1,9.4,4,No,19047.710000000003,Yes,3,Medium Risk
+10239,Male,69,37,Monthly,914.87,DSL,UPI,4,46.1,7,Yes,33850.19,Yes,6,High Risk
+10240,Female,54,61,Yearly,718.6,DSL,Cash,0,83.6,2,No,43834.6,Yes,0,Low Risk
+10241,Female,38,56,Quarterly,749.79,DSL,Cash,2,7.3,1,No,41988.24,Yes,1,Low Risk
+10242,Male,31,3,Quarterly,1045.6,DSL,Cash,4,69.2,4,No,3136.7999999999997,Yes,2,Low Risk
+10243,Female,48,63,Monthly,1162.46,No Internet,Credit Card,2,0.0,5,Yes,73234.98,No,6,High Risk
+10244,Male,65,19,Monthly,432.72,Fiber,Credit Card,3,27.5,1,No,8221.68,Yes,4,Medium Risk
+10245,Male,35,23,Quarterly,342.71,DSL,Credit Card,0,70.9,3,No,7882.33,Yes,0,Low Risk
+10246,Female,24,29,Quarterly,1493.2,DSL,UPI,0,97.6,4,No,43302.8,Yes,0,Low Risk
+10247,Male,27,30,Quarterly,579.27,DSL,Credit Card,2,96.4,1,No,17378.1,Yes,0,Low Risk
+10248,Male,24,39,Monthly,364.6,DSL,UPI,5,27.3,7,Yes,14219.400000000001,Yes,6,High Risk
+10249,Male,50,25,Quarterly,527.85,Fiber,Credit Card,1,14.5,2,No,13196.25,Yes,0,Low Risk
+10250,Male,40,8,Monthly,346.75,DSL,Cash,1,19.1,4,No,2774.0,Yes,2,Low Risk
+10251,Female,38,58,Yearly,770.17,DSL,Credit Card,2,71.7,1,No,44669.86,Yes,0,Low Risk
+10252,Male,36,16,Quarterly,1262.88,Fiber,UPI,2,73.9,2,No,20206.08,Yes,0,Low Risk
+10253,Female,65,1,Quarterly,709.49,Fiber,UPI,1,69.1,4,No,709.49,Yes,0,Low Risk
+10254,Male,36,5,Monthly,833.02,Fiber,Credit Card,0,36.9,4,No,4165.1,Yes,2,Low Risk
+10255,Male,53,3,Quarterly,1110.7,Fiber,Cash,3,21.1,3,No,3332.1000000000004,Yes,2,Low Risk
+10256,Male,46,65,Monthly,910.67,Fiber,Credit Card,1,60.2,5,Yes,59193.549999999996,Yes,4,Medium Risk
+10257,Male,35,4,Monthly,1333.73,Fiber,Credit Card,1,50.9,1,No,5334.92,Yes,2,Low Risk
+10258,Female,19,64,Monthly,1339.24,DSL,Credit Card,1,74.2,5,Yes,85711.36,Yes,4,Medium Risk
+10259,Female,18,10,Quarterly,311.89,DSL,Cash,2,46.9,3,No,3118.8999999999996,Yes,0,Low Risk
+10260,Male,64,21,Monthly,1233.66,DSL,UPI,2,37.2,1,No,25906.86,Yes,2,Low Risk
+10261,Male,22,46,Monthly,852.88,DSL,Cash,2,32.9,8,Yes,39232.48,Yes,4,Medium Risk
+10262,Female,37,27,Yearly,1486.61,Fiber,UPI,0,25.1,2,No,40138.469999999994,Yes,0,Low Risk
+10263,Male,28,66,Monthly,879.88,Fiber,UPI,3,30.2,1,No,58072.08,Yes,4,Medium Risk
+10264,Male,59,41,Quarterly,1484.28,DSL,UPI,4,14.0,4,No,60855.479999999996,Yes,2,Low Risk
+10265,Male,19,13,Monthly,1205.48,Fiber,Cash,1,38.0,2,No,15671.24,Yes,2,Low Risk
+10266,Female,20,9,Monthly,598.33,No Internet,Credit Card,5,0.0,5,Yes,5384.97,No,8,High Risk
+10267,Female,40,36,Quarterly,946.07,DSL,Credit Card,2,22.7,2,No,34058.520000000004,Yes,0,Low Risk
+10268,Female,29,58,Monthly,1490.56,DSL,Credit Card,1,75.9,2,No,86452.48,Yes,2,Low Risk
+10269,Male,37,54,Monthly,1329.04,No Internet,Credit Card,3,0.0,0,No,71768.16,No,6,High Risk
+10270,Male,22,12,Quarterly,416.84,Fiber,Credit Card,2,68.5,4,No,5002.08,Yes,0,Low Risk
+10271,Female,54,14,Quarterly,1147.65,Fiber,Cash,1,73.1,1,No,16067.100000000002,Yes,0,Low Risk
+10272,Female,55,34,Quarterly,714.7,DSL,Cash,2,60.2,3,No,24299.800000000003,Yes,0,Low Risk
+10273,Female,47,53,Monthly,308.38,Fiber,Cash,1,96.1,4,No,16344.14,Yes,2,Low Risk
+10274,Female,26,20,Monthly,784.18,No Internet,Cash,4,0.0,6,Yes,15683.599999999999,No,8,High Risk
+10275,Male,51,16,Quarterly,581.71,Fiber,Cash,3,75.2,4,No,9307.36,Yes,2,Low Risk
+10276,Female,61,70,Quarterly,1282.64,DSL,Cash,3,96.1,6,No,89784.8,Yes,4,Medium Risk
+10277,Male,52,56,Yearly,704.8,DSL,Cash,5,86.9,4,No,39468.799999999996,Yes,2,Low Risk
+10278,Female,69,58,Yearly,1293.03,DSL,Credit Card,1,20.9,5,No,74995.74,Yes,2,Low Risk
+10279,Male,39,4,Yearly,300.72,Fiber,UPI,3,36.0,2,No,1202.88,Yes,2,Low Risk
+10280,Female,61,4,Monthly,669.38,Fiber,Cash,3,21.4,4,No,2677.52,Yes,4,Medium Risk
+10281,Female,41,20,Monthly,589.4,DSL,UPI,5,62.1,4,No,11788.0,Yes,4,Medium Risk
+10282,Female,34,10,Quarterly,580.28,Fiber,Cash,2,72.7,1,No,5802.799999999999,Yes,0,Low Risk
+10283,Female,27,24,Monthly,381.82,DSL,Cash,0,35.1,2,No,9163.68,Yes,2,Low Risk
+10284,Male,47,26,Monthly,524.55,DSL,Credit Card,2,56.3,4,No,13638.3,Yes,2,Low Risk
+10285,Female,63,37,Yearly,966.66,DSL,UPI,4,70.6,2,No,35766.42,Yes,2,Low Risk
+10286,Male,40,54,Yearly,649.63,DSL,Credit Card,1,45.0,5,No,35080.02,Yes,2,Low Risk
+10287,Male,49,21,Monthly,800.87,Fiber,Credit Card,4,86.1,1,No,16818.27,Yes,4,Medium Risk
+10288,Male,34,38,Monthly,752.24,DSL,UPI,2,78.3,6,Yes,28585.12,Yes,4,Medium Risk
+10289,Male,67,46,Monthly,1351.09,DSL,Credit Card,1,11.1,4,No,62150.14,Yes,2,Low Risk
+10290,Female,68,4,Yearly,1386.36,Fiber,Cash,2,64.0,0,No,5545.44,Yes,0,Low Risk
+10291,Male,34,60,Yearly,891.55,No Internet,Cash,2,0.0,5,No,53493.0,No,4,Medium Risk
+10292,Male,31,57,Monthly,696.19,Fiber,Cash,2,58.0,4,No,39682.83,Yes,2,Low Risk
+10293,Male,26,45,Monthly,428.16,Fiber,Cash,3,95.9,5,Yes,19267.2,Yes,6,High Risk
+10294,Female,57,20,Yearly,1444.08,Fiber,Cash,4,88.5,1,No,28881.6,Yes,2,Low Risk
+10295,Female,19,17,Monthly,372.27,No Internet,Credit Card,2,0.0,1,No,6328.59,No,4,Medium Risk
+10296,Female,62,71,Quarterly,657.18,Fiber,Credit Card,0,32.7,2,No,46659.78,Yes,0,Low Risk
+10297,Female,42,4,Yearly,657.68,DSL,Cash,2,27.3,0,No,2630.72,Yes,0,Low Risk
+10298,Male,56,14,Monthly,684.48,DSL,Cash,2,55.6,2,No,9582.720000000001,Yes,2,Low Risk
+10299,Male,26,3,Quarterly,497.14,Fiber,Credit Card,1,15.9,3,No,1491.42,Yes,0,Low Risk
+10300,Female,39,58,Monthly,1239.79,Fiber,UPI,1,57.2,1,No,71907.81999999999,Yes,2,Low Risk
+10301,Male,60,55,Monthly,447.0,DSL,Credit Card,1,5.1,4,No,24585.0,Yes,3,Medium Risk
+10302,Male,63,4,Yearly,1061.89,Fiber,Credit Card,1,35.8,3,No,4247.56,Yes,0,Low Risk
+10303,Male,21,24,Monthly,448.62,DSL,Credit Card,2,25.9,3,No,10766.880000000001,Yes,2,Low Risk
+10304,Female,43,34,Yearly,384.64,Fiber,Credit Card,1,97.3,5,No,13077.76,Yes,2,Low Risk
+10305,Female,46,30,Quarterly,1391.32,Fiber,Credit Card,2,74.1,3,No,41739.6,Yes,0,Low Risk
+10306,Male,62,19,Monthly,528.15,DSL,UPI,4,38.2,6,Yes,10034.85,Yes,6,High Risk
+10307,Female,51,31,Monthly,1285.5,Fiber,Cash,4,13.8,1,No,39850.5,Yes,4,Medium Risk
+10308,Female,40,60,Monthly,953.56,Fiber,Cash,2,54.1,0,No,57213.6,Yes,2,Low Risk
+10309,Female,54,60,Monthly,393.43,Fiber,UPI,2,25.3,3,No,23605.8,Yes,2,Low Risk
+10310,Female,28,19,Monthly,1446.54,Fiber,Cash,2,56.0,4,No,27484.26,Yes,2,Low Risk
+10311,Female,23,49,Monthly,596.35,DSL,Cash,0,84.4,0,No,29221.15,Yes,2,Low Risk
+10312,Male,35,63,Monthly,1331.57,DSL,Cash,1,63.5,1,No,83888.90999999999,Yes,2,Low Risk
+10313,Female,38,22,Quarterly,502.57,Fiber,UPI,0,65.2,1,No,11056.539999999999,Yes,0,Low Risk
+10314,Male,59,24,Quarterly,1324.73,DSL,UPI,1,56.4,1,No,31793.52,Yes,0,Low Risk
+10315,Male,53,30,Quarterly,315.87,DSL,Cash,1,93.1,4,No,9476.1,Yes,0,Low Risk
+10316,Female,58,58,Monthly,914.14,Fiber,Cash,3,93.5,1,No,53020.12,Yes,4,Medium Risk
+10317,Male,55,31,Monthly,1223.33,Fiber,Cash,2,53.7,5,Yes,37923.229999999996,Yes,4,Medium Risk
+10318,Male,51,64,Quarterly,1421.75,No Internet,Credit Card,2,0.0,3,No,90992.0,No,2,Low Risk
+10319,Male,34,19,Monthly,1391.04,DSL,Credit Card,3,48.7,3,No,26429.76,Yes,4,Medium Risk
+10320,Female,54,48,Monthly,1283.55,DSL,Credit Card,1,22.7,4,No,61610.399999999994,Yes,2,Low Risk
+10321,Female,42,45,Yearly,1365.83,DSL,UPI,6,65.5,2,No,61462.35,Yes,2,Low Risk
+10322,Male,55,55,Quarterly,539.06,Fiber,Cash,2,52.5,3,No,29648.299999999996,Yes,0,Low Risk
+10323,Female,29,55,Quarterly,641.02,DSL,UPI,4,14.8,2,No,35256.1,Yes,2,Low Risk
+10324,Female,40,18,Monthly,646.76,DSL,UPI,2,23.8,3,No,11641.68,Yes,2,Low Risk
+10325,Female,59,63,Quarterly,752.46,DSL,UPI,0,50.6,3,No,47404.98,Yes,0,Low Risk
+10326,Female,39,47,Quarterly,771.98,Fiber,Cash,3,89.3,1,No,36283.06,Yes,2,Low Risk
+10327,Male,38,57,Quarterly,953.47,Fiber,Credit Card,1,58.8,6,No,54347.79,Yes,2,Low Risk
+10328,Male,44,45,Quarterly,491.86,Fiber,Cash,1,69.7,1,No,22133.7,Yes,0,Low Risk
+10329,Female,48,33,Yearly,1129.5,No Internet,Cash,2,0.0,3,No,37273.5,No,2,Low Risk
+10330,Female,23,17,Quarterly,501.08,Fiber,UPI,1,59.3,2,No,8518.36,Yes,0,Low Risk
+10331,Male,44,70,Monthly,672.37,Fiber,UPI,3,47.5,1,No,47065.9,Yes,4,Medium Risk
+10332,Male,57,4,Quarterly,904.01,Fiber,UPI,2,67.6,3,No,3616.04,Yes,0,Low Risk
+10333,Female,51,20,Quarterly,1255.73,Fiber,Credit Card,4,9.8,8,No,25114.6,Yes,5,Medium Risk
+10334,Male,29,47,Quarterly,1187.36,DSL,Credit Card,0,51.9,1,No,55805.92,Yes,0,Low Risk
+10335,Female,62,15,Monthly,1074.64,DSL,Credit Card,2,33.1,3,No,16119.600000000002,Yes,2,Low Risk
+10336,Female,24,70,Monthly,486.93,DSL,Cash,2,36.0,3,No,34085.1,Yes,2,Low Risk
+10337,Male,27,47,Yearly,956.45,Fiber,UPI,2,96.3,4,No,44953.15,Yes,0,Low Risk
+10338,Male,62,9,Quarterly,404.94,DSL,Cash,3,22.4,0,No,3644.46,Yes,2,Low Risk
+10339,Female,34,16,Yearly,752.84,Fiber,Credit Card,3,34.6,1,No,12045.44,Yes,2,Low Risk
+10340,Female,43,69,Quarterly,796.22,Fiber,UPI,0,53.4,4,No,54939.18,Yes,0,Low Risk
+10341,Male,38,61,Quarterly,347.77,Fiber,Credit Card,2,87.0,5,No,21213.969999999998,Yes,2,Low Risk
+10342,Female,45,10,Quarterly,628.79,Fiber,UPI,2,44.6,4,No,6287.9,Yes,0,Low Risk
+10343,Male,63,50,Yearly,1446.78,Fiber,UPI,3,75.7,0,No,72339.0,Yes,2,Low Risk
+10344,Female,19,3,Quarterly,1444.36,DSL,Cash,3,86.4,1,No,4333.08,Yes,2,Low Risk
+10345,Male,60,70,Quarterly,722.79,DSL,Cash,1,34.5,0,No,50595.299999999996,Yes,0,Low Risk
+10346,Male,18,51,Monthly,351.72,DSL,Credit Card,1,42.3,2,No,17937.72,Yes,2,Low Risk
+10347,Male,68,19,Monthly,514.91,Fiber,Cash,2,38.9,3,No,9783.289999999999,Yes,2,Low Risk
+10348,Female,53,42,Quarterly,770.66,Fiber,Cash,1,84.1,2,No,32367.719999999998,Yes,0,Low Risk
+10349,Female,68,35,Monthly,1437.34,Fiber,Cash,2,9.2,4,No,50306.899999999994,Yes,3,Medium Risk
+10350,Male,43,46,Monthly,469.44,No Internet,UPI,5,0.0,2,No,21594.24,No,6,High Risk
+10351,Female,46,26,Monthly,1216.22,DSL,Cash,4,69.5,1,No,31621.72,Yes,4,Medium Risk
+10352,Male,38,69,Monthly,430.42,DSL,Credit Card,3,58.7,2,No,29698.98,Yes,4,Medium Risk
+10353,Male,28,64,Monthly,1477.51,Fiber,UPI,4,46.4,1,No,94560.64,Yes,4,Medium Risk
+10354,Female,57,37,Monthly,757.94,DSL,UPI,0,56.3,2,No,28043.780000000002,Yes,2,Low Risk
+10355,Female,28,49,Yearly,1230.28,Fiber,Cash,0,23.8,4,No,60283.72,Yes,0,Low Risk
+10356,Male,53,21,Quarterly,711.11,DSL,UPI,0,45.9,4,No,14933.31,Yes,0,Low Risk
+10357,Female,66,64,Monthly,1053.2,No Internet,Credit Card,1,0.0,5,Yes,67404.8,No,6,High Risk
+10358,Female,56,5,Monthly,530.42,No Internet,Credit Card,2,0.0,3,No,2652.1,No,4,Medium Risk
+10359,Male,57,70,Quarterly,475.23,DSL,UPI,1,29.8,1,No,33266.1,Yes,0,Low Risk
+10360,Male,52,4,Monthly,1425.68,Fiber,Cash,1,87.4,2,No,5702.72,Yes,2,Low Risk
+10361,Female,51,39,Yearly,1401.18,No Internet,Cash,0,0.0,1,No,54646.020000000004,No,2,Low Risk
+10362,Male,64,35,Quarterly,1364.96,DSL,UPI,3,6.9,2,No,47773.6,Yes,3,Medium Risk
+10363,Male,41,1,Quarterly,1050.52,Fiber,Credit Card,3,73.8,4,No,1050.52,Yes,2,Low Risk
+10364,Female,39,24,Monthly,1269.92,Fiber,UPI,2,8.4,2,No,30478.08,Yes,3,Medium Risk
+10365,Male,22,57,Quarterly,382.84,Fiber,Cash,2,99.8,4,No,21821.879999999997,Yes,0,Low Risk
+10366,Male,50,70,Monthly,701.75,Fiber,Cash,1,87.9,2,No,49122.5,Yes,2,Low Risk
+10367,Female,53,41,Yearly,676.44,Fiber,UPI,0,33.2,4,No,27734.04,Yes,0,Low Risk
+10368,Female,64,54,Quarterly,1062.77,DSL,Credit Card,1,29.5,4,No,57389.58,Yes,0,Low Risk
+10369,Male,37,46,Monthly,727.15,Fiber,UPI,0,41.2,3,No,33448.9,Yes,2,Low Risk
+10370,Male,36,60,Monthly,478.21,Fiber,Credit Card,4,38.8,2,No,28692.6,Yes,4,Medium Risk
+10371,Female,52,60,Monthly,1015.76,DSL,Credit Card,2,40.4,6,Yes,60945.6,Yes,4,Medium Risk
+10372,Female,69,57,Quarterly,1277.26,DSL,UPI,1,35.2,5,No,72803.81999999999,Yes,2,Low Risk
+10373,Female,60,31,Monthly,758.55,DSL,UPI,5,64.0,4,No,23515.05,Yes,4,Medium Risk
+10374,Female,34,24,Quarterly,458.72,Fiber,Credit Card,1,20.6,5,No,11009.28,Yes,2,Low Risk
+10375,Male,62,36,Monthly,536.03,No Internet,Credit Card,2,0.0,4,No,19297.079999999998,No,4,Medium Risk
+10376,Female,60,30,Quarterly,584.98,No Internet,Credit Card,3,0.0,0,No,17549.4,No,4,Medium Risk
+10377,Female,51,24,Yearly,659.88,Fiber,Credit Card,1,50.3,1,No,15837.119999999999,Yes,0,Low Risk
+10378,Male,26,30,Quarterly,1071.35,Fiber,Cash,1,86.0,3,No,32140.499999999996,Yes,0,Low Risk
+10379,Female,43,7,Quarterly,1021.13,DSL,UPI,2,28.5,2,No,7147.91,Yes,0,Low Risk
+10380,Male,19,35,Monthly,1135.3,DSL,Credit Card,1,6.7,3,No,39735.5,Yes,3,Medium Risk
+10381,Female,26,55,Monthly,735.0,No Internet,UPI,1,0.0,7,Yes,40425.0,No,6,High Risk
+10382,Female,26,14,Quarterly,1288.8,DSL,Credit Card,2,48.5,5,No,18043.2,Yes,2,Low Risk
+10383,Female,57,10,Monthly,544.91,DSL,UPI,0,58.9,4,No,5449.099999999999,Yes,2,Low Risk
+10384,Male,34,16,Monthly,862.85,DSL,UPI,3,90.4,5,Yes,13805.6,Yes,6,High Risk
+10385,Male,18,54,Monthly,1261.13,Fiber,Credit Card,1,97.1,2,No,68101.02,Yes,2,Low Risk
+10386,Female,42,70,Monthly,516.19,Fiber,Credit Card,1,65.3,4,No,36133.3,Yes,2,Low Risk
+10387,Male,60,44,Monthly,431.84,Fiber,UPI,1,77.6,8,Yes,19000.96,Yes,4,Medium Risk
+10388,Male,57,45,Yearly,1360.42,DSL,UPI,3,13.0,2,No,61218.9,Yes,2,Low Risk
+10389,Male,59,56,Monthly,711.52,DSL,UPI,3,20.3,1,No,39845.119999999995,Yes,4,Medium Risk
+10390,Male,42,57,Quarterly,1120.64,DSL,Cash,1,74.7,1,No,63876.48,Yes,0,Low Risk
+10391,Male,56,21,Monthly,330.42,Fiber,Credit Card,2,46.0,1,No,6938.820000000001,Yes,2,Low Risk
+10392,Male,52,68,Quarterly,1128.06,DSL,Cash,2,47.4,1,No,76708.08,Yes,0,Low Risk
+10393,Female,20,50,Monthly,679.32,Fiber,Cash,2,34.3,1,No,33966.0,Yes,2,Low Risk
+10394,Female,67,33,Yearly,366.89,Fiber,Credit Card,1,62.7,5,No,12107.369999999999,Yes,2,Low Risk
+10395,Male,54,7,Yearly,1031.78,DSL,Credit Card,2,22.6,1,No,7222.46,Yes,0,Low Risk
+10396,Female,61,70,Monthly,588.96,DSL,Cash,2,64.6,2,No,41227.200000000004,Yes,2,Low Risk
+10397,Female,61,15,Yearly,764.17,No Internet,Credit Card,0,0.0,3,No,11462.55,No,2,Low Risk
+10398,Female,68,32,Yearly,396.7,Fiber,UPI,3,11.1,6,No,12694.4,Yes,4,Medium Risk
+10399,Female,47,20,Yearly,476.6,Fiber,UPI,1,36.4,5,No,9532.0,Yes,2,Low Risk
+10400,Male,55,15,Yearly,657.57,Fiber,Cash,4,27.0,3,No,9863.550000000001,Yes,2,Low Risk
+10401,Female,51,48,Monthly,407.71,Fiber,Cash,3,89.5,1,No,19570.079999999998,Yes,4,Medium Risk
+10402,Female,29,71,Quarterly,1392.99,DSL,Credit Card,4,10.2,4,No,98902.29,Yes,2,Low Risk
+10403,Male,36,21,Monthly,307.26,DSL,Credit Card,3,21.8,2,No,6452.46,Yes,4,Medium Risk
+10404,Male,54,42,Monthly,880.63,DSL,Cash,0,57.1,6,Yes,36986.46,Yes,4,Medium Risk
+10405,Female,61,26,Yearly,447.9,Fiber,Cash,2,50.7,3,No,11645.4,Yes,0,Low Risk
+10406,Female,66,14,Monthly,669.21,DSL,UPI,2,9.4,4,No,9368.94,Yes,3,Medium Risk
+10407,Female,34,57,Quarterly,1411.27,Fiber,UPI,1,5.7,5,No,80442.39,Yes,3,Medium Risk
+10408,Female,27,37,Yearly,494.03,DSL,Credit Card,1,98.9,2,No,18279.11,Yes,0,Low Risk
+10409,Female,66,58,Yearly,1459.0,Fiber,UPI,1,67.6,3,No,84622.0,Yes,0,Low Risk
+10410,Female,64,21,Yearly,546.95,Fiber,Credit Card,4,39.7,4,No,11485.95,Yes,2,Low Risk
+10411,Male,29,69,Monthly,1189.88,DSL,Credit Card,1,49.7,7,Yes,82101.72,Yes,4,Medium Risk
+10412,Female,33,3,Monthly,956.01,No Internet,Credit Card,2,0.0,3,No,2868.0299999999997,No,4,Medium Risk
+10413,Female,41,37,Monthly,1361.37,Fiber,UPI,0,37.8,2,No,50370.689999999995,Yes,2,Low Risk
+10414,Male,36,49,Monthly,964.79,Fiber,Cash,1,66.7,5,Yes,47274.71,Yes,4,Medium Risk
+10415,Male,25,19,Monthly,941.47,DSL,Cash,4,88.9,3,No,17887.93,Yes,4,Medium Risk
+10416,Male,48,12,Monthly,534.55,Fiber,UPI,0,22.5,6,Yes,6414.599999999999,Yes,4,Medium Risk
+10417,Male,38,61,Quarterly,499.48,Fiber,Cash,2,84.8,4,No,30468.280000000002,Yes,0,Low Risk
+10418,Female,34,41,Quarterly,1399.79,Fiber,Credit Card,0,16.5,1,No,57391.39,Yes,0,Low Risk
+10419,Female,40,33,Monthly,693.41,Fiber,Cash,3,25.4,5,Yes,22882.53,Yes,6,High Risk
+10420,Female,54,50,Quarterly,746.5,No Internet,UPI,2,0.0,0,No,37325.0,No,2,Low Risk
+10421,Female,33,68,Monthly,1211.79,DSL,Cash,2,18.4,5,Yes,82401.72,Yes,4,Medium Risk
+10422,Female,23,71,Monthly,706.59,DSL,Credit Card,2,92.1,7,Yes,50167.89,Yes,4,Medium Risk
+10423,Female,25,33,Quarterly,1442.47,No Internet,Credit Card,1,0.0,5,No,47601.51,No,4,Medium Risk
+10424,Male,42,24,Quarterly,1185.51,Fiber,UPI,2,12.4,3,No,28452.239999999998,Yes,0,Low Risk
+10425,Female,35,61,Quarterly,1016.92,Fiber,UPI,2,96.2,5,No,62032.119999999995,Yes,2,Low Risk
+10426,Male,42,61,Monthly,1357.07,Fiber,UPI,3,88.5,2,No,82781.26999999999,Yes,4,Medium Risk
+10427,Male,29,28,Yearly,359.53,Fiber,Credit Card,3,76.7,3,No,10066.84,Yes,2,Low Risk
+10428,Female,32,58,Quarterly,608.48,Fiber,Cash,1,93.7,2,No,35291.840000000004,Yes,0,Low Risk
+10429,Male,43,43,Quarterly,858.04,No Internet,Cash,3,0.0,4,No,36895.72,No,4,Medium Risk
+10430,Female,58,41,Quarterly,572.37,DSL,UPI,3,84.5,5,No,23467.170000000002,Yes,4,Medium Risk
+10431,Male,62,39,Yearly,1192.69,Fiber,Cash,4,70.5,2,No,46514.91,Yes,2,Low Risk
+10432,Female,43,49,Quarterly,1403.05,DSL,Cash,0,87.6,3,No,68749.45,Yes,0,Low Risk
+10433,Male,64,17,Quarterly,808.52,DSL,UPI,1,80.7,2,No,13744.84,Yes,0,Low Risk
+10434,Female,49,70,Yearly,710.56,No Internet,UPI,0,0.0,1,No,49739.2,No,2,Low Risk
+10435,Female,27,70,Quarterly,1453.86,DSL,Credit Card,1,78.6,3,No,101770.2,Yes,0,Low Risk
+10436,Female,33,65,Monthly,833.82,DSL,Credit Card,0,29.9,5,Yes,54198.3,Yes,4,Medium Risk
+10437,Female,24,5,Quarterly,886.86,DSL,Credit Card,2,36.2,5,No,4434.3,Yes,2,Low Risk
+10438,Female,34,2,Monthly,721.98,DSL,Credit Card,5,15.3,5,Yes,1443.96,Yes,6,High Risk
+10439,Male,40,22,Monthly,1391.46,DSL,Cash,0,93.8,3,No,30612.120000000003,Yes,2,Low Risk
+10440,Male,43,57,Quarterly,982.75,Fiber,Cash,6,32.6,4,No,56016.75,Yes,2,Low Risk
+10441,Male,38,66,Yearly,1214.61,Fiber,Credit Card,0,54.5,2,No,80164.26,Yes,0,Low Risk
+10442,Female,39,16,Yearly,1274.17,DSL,Credit Card,4,42.2,0,No,20386.72,Yes,2,Low Risk
+10443,Male,24,51,Monthly,710.22,Fiber,UPI,2,96.2,3,No,36221.22,Yes,2,Low Risk
+10444,Female,31,39,Quarterly,820.43,Fiber,Cash,3,36.8,2,No,31996.769999999997,Yes,2,Low Risk
+10445,Female,32,40,Monthly,1318.17,DSL,Cash,1,79.0,5,Yes,52726.8,Yes,4,Medium Risk
+10446,Male,24,38,Yearly,735.91,Fiber,Credit Card,4,86.3,3,No,27964.579999999998,Yes,2,Low Risk
+10447,Male,26,60,Yearly,1252.72,DSL,Cash,2,46.4,2,No,75163.2,Yes,0,Low Risk
+10448,Female,68,59,Quarterly,1429.19,DSL,UPI,1,40.9,2,No,84322.21,Yes,0,Low Risk
+10449,Male,65,10,Yearly,1047.85,No Internet,UPI,0,0.0,1,No,10478.5,No,2,Low Risk
+10450,Female,25,64,Quarterly,1189.95,Fiber,Cash,3,91.7,3,No,76156.8,Yes,2,Low Risk
+10451,Female,67,63,Quarterly,1266.12,Fiber,Credit Card,4,76.7,7,No,79765.56,Yes,4,Medium Risk
+10452,Female,40,49,Monthly,1314.05,DSL,Cash,2,26.6,0,No,64388.45,Yes,2,Low Risk
+10453,Female,46,64,Monthly,774.06,DSL,UPI,4,89.4,6,Yes,49539.84,Yes,6,High Risk
+10454,Female,35,32,Quarterly,361.52,No Internet,Credit Card,3,0.0,4,No,11568.64,No,4,Medium Risk
+10455,Male,48,7,Quarterly,782.25,Fiber,Cash,2,59.7,0,No,5475.75,Yes,0,Low Risk
+10456,Male,47,21,Monthly,1108.51,Fiber,Credit Card,5,84.0,5,Yes,23278.71,Yes,6,High Risk
+10457,Female,69,20,Yearly,840.42,No Internet,Credit Card,1,0.0,0,No,16808.399999999998,No,2,Low Risk
+10458,Female,56,26,Monthly,1198.76,Fiber,UPI,2,79.5,2,No,31167.76,Yes,2,Low Risk
+10459,Male,52,68,Quarterly,728.38,DSL,Credit Card,2,61.6,1,No,49529.84,Yes,0,Low Risk
+10460,Male,35,15,Quarterly,1061.69,Fiber,Cash,1,89.9,3,No,15925.35,Yes,0,Low Risk
+10461,Female,59,14,Quarterly,523.7,Fiber,Credit Card,0,21.3,4,No,7331.800000000001,Yes,0,Low Risk
+10462,Male,56,27,Quarterly,1199.24,Fiber,Credit Card,3,45.0,2,No,32379.48,Yes,2,Low Risk
+10463,Female,34,40,Monthly,954.84,Fiber,Cash,3,84.1,3,No,38193.6,Yes,4,Medium Risk
+10464,Male,31,58,Monthly,544.88,DSL,UPI,3,6.8,1,No,31603.04,Yes,5,Medium Risk
+10465,Female,48,28,Quarterly,650.29,No Internet,UPI,2,0.0,3,No,18208.12,No,2,Low Risk
+10466,Male,41,26,Quarterly,1198.33,Fiber,Cash,3,99.1,1,No,31156.579999999998,Yes,2,Low Risk
+10467,Female,52,63,Monthly,879.12,DSL,Cash,3,31.6,3,No,55384.56,Yes,4,Medium Risk
+10468,Male,61,66,Quarterly,559.24,Fiber,UPI,0,97.7,4,No,36909.840000000004,Yes,0,Low Risk
+10469,Male,62,25,Monthly,1460.73,DSL,Credit Card,1,22.3,0,No,36518.25,Yes,2,Low Risk
+10470,Female,51,3,Quarterly,1158.15,Fiber,Cash,4,39.3,2,No,3474.4500000000003,Yes,2,Low Risk
+10471,Male,20,44,Yearly,1448.56,No Internet,Credit Card,1,0.0,2,No,63736.64,No,2,Low Risk
+10472,Female,54,42,Monthly,812.53,DSL,Cash,2,67.5,2,No,34126.26,Yes,2,Low Risk
+10473,Male,60,6,Monthly,870.12,DSL,UPI,3,60.2,2,No,5220.72,Yes,4,Medium Risk
+10474,Female,57,39,Quarterly,1377.55,DSL,Credit Card,1,55.3,7,No,53724.45,Yes,2,Low Risk
+10475,Male,43,52,Quarterly,930.06,DSL,Credit Card,1,85.1,3,No,48363.119999999995,Yes,0,Low Risk
+10476,Female,40,23,Quarterly,1148.73,No Internet,Cash,4,0.0,6,No,26420.79,No,6,High Risk
+10477,Male,61,50,Yearly,602.61,DSL,Credit Card,5,47.0,3,No,30130.5,Yes,2,Low Risk
+10478,Female,56,43,Yearly,836.07,No Internet,Cash,1,0.0,4,No,35951.01,No,2,Low Risk
+10479,Male,32,19,Yearly,448.14,DSL,UPI,1,61.6,3,No,8514.66,Yes,0,Low Risk
+10480,Female,66,69,Quarterly,547.18,Fiber,Credit Card,5,28.8,3,No,37755.42,Yes,2,Low Risk
+10481,Female,21,51,Monthly,301.13,DSL,Cash,0,36.7,5,Yes,15357.63,Yes,4,Medium Risk
+10482,Female,46,11,Monthly,347.12,Fiber,Credit Card,2,49.8,1,No,3818.32,Yes,2,Low Risk
+10483,Male,39,12,Monthly,1472.74,DSL,Cash,1,7.5,4,No,17672.88,Yes,3,Medium Risk
+10484,Female,42,8,Quarterly,590.82,Fiber,Cash,2,13.7,3,No,4726.56,Yes,0,Low Risk
+10485,Male,30,24,Monthly,1095.97,DSL,Cash,2,70.2,0,No,26303.28,Yes,2,Low Risk
+10486,Female,35,41,Yearly,1306.92,Fiber,UPI,1,45.8,3,No,53583.72,Yes,0,Low Risk
+10487,Male,50,36,Quarterly,960.79,Fiber,Credit Card,3,87.2,3,No,34588.44,Yes,2,Low Risk
+10488,Female,33,55,Quarterly,483.77,Fiber,UPI,3,71.0,3,No,26607.35,Yes,2,Low Risk
+10489,Male,62,9,Monthly,1173.74,No Internet,Cash,3,0.0,1,No,10563.66,No,6,High Risk
+10490,Male,59,47,Monthly,1020.3,Fiber,Cash,1,63.6,2,No,47954.1,Yes,2,Low Risk
+10491,Female,61,15,Monthly,1177.5,Fiber,UPI,0,13.9,3,No,17662.5,Yes,2,Low Risk
+10492,Male,19,48,Monthly,1223.7,DSL,UPI,2,79.2,2,No,58737.600000000006,Yes,2,Low Risk
+10493,Male,52,42,Monthly,1470.49,DSL,Credit Card,1,99.2,3,No,61760.58,Yes,2,Low Risk
+10494,Female,59,60,Quarterly,988.28,Fiber,Cash,4,55.5,1,No,59296.799999999996,Yes,2,Low Risk
+10495,Male,51,70,Yearly,709.97,Fiber,UPI,4,69.9,6,No,49697.9,Yes,4,Medium Risk
+10496,Male,47,12,Yearly,1078.16,Fiber,Cash,1,27.5,0,No,12937.920000000002,Yes,0,Low Risk
+10497,Male,30,2,Quarterly,382.13,No Internet,Cash,0,0.0,2,No,764.26,No,2,Low Risk
+10498,Female,30,7,Monthly,1376.88,Fiber,Credit Card,2,86.3,1,No,9638.16,Yes,2,Low Risk
+10499,Male,35,3,Yearly,443.26,Fiber,Credit Card,2,20.9,1,No,1329.78,Yes,0,Low Risk
+10500,Female,49,3,Yearly,693.41,Fiber,Credit Card,4,30.2,4,No,2080.23,Yes,2,Low Risk
+10501,Male,49,27,Monthly,1278.89,Fiber,UPI,1,47.3,2,No,34530.030000000006,Yes,2,Low Risk
+10502,Male,52,40,Quarterly,1016.77,DSL,Cash,1,72.7,2,No,40670.8,Yes,0,Low Risk
+10503,Male,56,33,Monthly,772.36,Fiber,UPI,2,40.7,2,No,25487.88,Yes,2,Low Risk
+10504,Female,63,1,Yearly,868.12,Fiber,UPI,6,93.1,6,Yes,868.12,Yes,4,Medium Risk
+10505,Male,69,8,Yearly,1325.46,Fiber,Credit Card,1,14.0,1,No,10603.68,Yes,0,Low Risk
+10506,Male,46,32,Monthly,708.01,Fiber,Cash,0,40.2,6,Yes,22656.32,Yes,4,Medium Risk
+10507,Female,66,48,Yearly,1343.58,Fiber,Cash,1,72.4,3,No,64491.84,Yes,0,Low Risk
+10508,Male,46,4,Quarterly,405.76,DSL,Credit Card,1,26.5,2,No,1623.04,Yes,0,Low Risk
+10509,Female,61,70,Yearly,1232.16,DSL,Cash,0,67.4,5,No,86251.20000000001,Yes,2,Low Risk
+10510,Female,33,19,Monthly,1317.06,No Internet,Credit Card,1,0.0,6,Yes,25024.14,No,6,High Risk
+10511,Male,61,32,Yearly,518.18,DSL,UPI,1,10.3,1,No,16581.76,Yes,0,Low Risk
+10512,Female,64,9,Monthly,816.42,DSL,UPI,4,16.5,2,No,7347.78,Yes,4,Medium Risk
+10513,Male,27,12,Monthly,498.6,Fiber,Credit Card,6,93.3,7,Yes,5983.200000000001,Yes,6,High Risk
+10514,Female,47,11,Monthly,1147.92,DSL,UPI,1,57.4,8,Yes,12627.12,Yes,4,Medium Risk
+10515,Female,42,46,Yearly,942.42,DSL,UPI,1,80.7,3,No,43351.32,Yes,0,Low Risk
+10516,Male,56,16,Yearly,1062.39,DSL,Credit Card,1,36.6,4,No,16998.24,Yes,0,Low Risk
+10517,Female,37,1,Yearly,535.78,DSL,UPI,2,61.3,5,No,535.78,Yes,2,Low Risk
+10518,Female,22,63,Yearly,554.1,Fiber,Cash,0,52.0,2,No,34908.3,Yes,0,Low Risk
+10519,Female,18,21,Monthly,349.8,DSL,UPI,5,94.8,0,No,7345.8,Yes,4,Medium Risk
+10520,Female,47,30,Monthly,686.48,DSL,Credit Card,2,76.0,4,No,20594.4,Yes,2,Low Risk
+10521,Female,66,13,Monthly,971.69,No Internet,Cash,2,0.0,1,No,12631.970000000001,No,4,Medium Risk
+10522,Male,20,34,Monthly,1329.52,Fiber,Cash,1,9.4,4,No,45203.68,Yes,3,Medium Risk
+10523,Female,62,4,Monthly,1100.31,Fiber,UPI,1,57.2,5,Yes,4401.24,Yes,4,Medium Risk
+10524,Male,31,28,Monthly,822.48,Fiber,Cash,1,49.4,3,No,23029.440000000002,Yes,2,Low Risk
+10525,Female,47,59,Monthly,1443.74,DSL,Credit Card,6,93.1,2,No,85180.66,Yes,4,Medium Risk
+10526,Male,67,27,Monthly,1163.09,Fiber,Cash,2,29.4,2,No,31403.429999999997,Yes,2,Low Risk
+10527,Male,21,69,Monthly,1416.2,Fiber,UPI,1,30.6,1,No,97717.8,Yes,2,Low Risk
+10528,Female,35,25,Monthly,933.11,No Internet,UPI,0,0.0,6,Yes,23327.75,No,6,High Risk
+10529,Female,54,3,Yearly,610.69,Fiber,Cash,4,28.1,4,No,1832.0700000000002,Yes,2,Low Risk
+10530,Female,42,68,Quarterly,363.39,DSL,Credit Card,0,17.3,2,No,24710.52,Yes,0,Low Risk
+10531,Male,65,25,Yearly,1171.3,Fiber,Credit Card,4,86.5,3,No,29282.5,Yes,2,Low Risk
+10532,Female,18,20,Monthly,445.56,DSL,UPI,1,58.0,4,No,8911.2,Yes,2,Low Risk
+10533,Male,63,34,Monthly,663.33,DSL,UPI,3,86.8,5,Yes,22553.22,Yes,6,High Risk
+10534,Male,32,26,Quarterly,938.97,No Internet,Credit Card,2,0.0,1,No,24413.22,No,2,Low Risk
+10535,Male,26,5,Monthly,977.3,No Internet,Cash,2,0.0,0,No,4886.5,No,4,Medium Risk
+10536,Female,32,61,Monthly,1020.7,Fiber,Cash,3,57.0,5,Yes,62262.700000000004,Yes,6,High Risk
+10537,Female,66,9,Monthly,499.51,Fiber,Cash,1,12.9,1,No,4495.59,Yes,2,Low Risk
+10538,Male,41,50,Monthly,755.68,Fiber,Cash,1,91.9,4,No,37784.0,Yes,2,Low Risk
+10539,Male,21,6,Monthly,1040.63,DSL,Credit Card,1,43.4,4,No,6243.780000000001,Yes,2,Low Risk
+10540,Female,29,60,Monthly,1463.78,DSL,UPI,2,42.4,5,Yes,87826.8,Yes,4,Medium Risk
+10541,Male,54,44,Quarterly,1173.16,Fiber,UPI,1,33.8,2,No,51619.04,Yes,0,Low Risk
+10542,Female,54,11,Monthly,1407.12,DSL,Cash,1,48.8,3,No,15478.32,Yes,2,Low Risk
+10543,Male,60,66,Monthly,1214.65,Fiber,Credit Card,1,28.9,3,No,80166.90000000001,Yes,2,Low Risk
+10544,Female,23,47,Yearly,1010.06,DSL,Credit Card,3,40.6,4,No,47472.82,Yes,2,Low Risk
+10545,Male,56,3,Monthly,530.43,No Internet,Cash,6,0.0,4,No,1591.29,No,6,High Risk
+10546,Female,63,30,Monthly,1100.02,Fiber,Cash,2,84.3,2,No,33000.6,Yes,2,Low Risk
+10547,Male,41,21,Yearly,1048.06,Fiber,Cash,0,33.9,1,No,22009.26,Yes,0,Low Risk
+10548,Female,28,28,Monthly,1022.96,Fiber,UPI,0,49.6,3,No,28642.88,Yes,2,Low Risk
+10549,Female,30,62,Monthly,887.74,DSL,Cash,3,88.0,6,Yes,55039.88,Yes,6,High Risk
+10550,Male,51,33,Monthly,934.39,DSL,UPI,3,10.0,4,No,30834.87,Yes,4,Medium Risk
+10551,Male,42,35,Monthly,701.33,Fiber,Credit Card,4,89.5,2,No,24546.550000000003,Yes,4,Medium Risk
+10552,Female,24,52,Quarterly,923.18,Fiber,Credit Card,2,25.8,5,No,48005.36,Yes,2,Low Risk
+10553,Male,69,34,Yearly,537.07,Fiber,UPI,0,69.5,0,No,18260.38,Yes,0,Low Risk
+10554,Female,21,41,Monthly,1266.21,DSL,UPI,2,60.3,3,No,51914.61,Yes,2,Low Risk
+10555,Male,25,51,Quarterly,522.93,DSL,UPI,3,57.5,5,No,26669.429999999997,Yes,4,Medium Risk
+10556,Female,37,47,Quarterly,401.96,Fiber,UPI,2,86.6,6,No,18892.12,Yes,2,Low Risk
+10557,Female,46,58,Monthly,823.5,DSL,Cash,1,14.6,2,No,47763.0,Yes,2,Low Risk
+10558,Female,68,57,Quarterly,1089.97,DSL,Credit Card,2,38.0,4,No,62128.29,Yes,0,Low Risk
+10559,Female,62,23,Monthly,825.26,Fiber,Cash,2,56.1,5,Yes,18980.98,Yes,4,Medium Risk
+10560,Female,63,48,Monthly,632.1,Fiber,UPI,1,82.1,1,No,30340.800000000003,Yes,2,Low Risk
+10561,Female,27,22,Monthly,969.81,DSL,Cash,1,25.6,4,No,21335.82,Yes,2,Low Risk
+10562,Male,60,17,Monthly,716.4,No Internet,Cash,4,0.0,4,No,12178.8,No,6,High Risk
+10563,Male,51,69,Monthly,1419.44,Fiber,Credit Card,2,43.0,7,Yes,97941.36,Yes,4,Medium Risk
+10564,Male,43,11,Yearly,1407.17,Fiber,Cash,4,22.9,3,No,15478.87,Yes,2,Low Risk
+10565,Female,58,15,Monthly,902.85,Fiber,Credit Card,1,77.1,4,No,13542.75,Yes,2,Low Risk
+10566,Female,66,35,Monthly,693.46,DSL,UPI,1,13.6,3,No,24271.100000000002,Yes,2,Low Risk
+10567,Female,20,33,Monthly,1184.56,Fiber,Cash,3,53.9,3,No,39090.479999999996,Yes,4,Medium Risk
+10568,Female,23,16,Quarterly,344.06,Fiber,UPI,2,11.1,1,No,5504.96,Yes,0,Low Risk
+10569,Male,22,34,Quarterly,869.72,DSL,Credit Card,1,38.9,0,No,29570.48,Yes,0,Low Risk
+10570,Male,22,66,Quarterly,703.59,DSL,UPI,1,62.1,10,No,46436.94,Yes,2,Low Risk
+10571,Female,64,40,Quarterly,1404.64,Fiber,UPI,1,57.8,5,No,56185.600000000006,Yes,2,Low Risk
+10572,Male,40,28,Yearly,314.4,Fiber,Credit Card,1,43.4,1,No,8803.199999999999,Yes,0,Low Risk
+10573,Male,66,47,Monthly,963.38,DSL,UPI,0,45.8,3,No,45278.86,Yes,2,Low Risk
+10574,Female,26,39,Quarterly,1188.8,Fiber,UPI,3,26.5,1,No,46363.2,Yes,2,Low Risk
+10575,Male,52,70,Yearly,882.02,Fiber,UPI,4,48.3,1,No,61741.4,Yes,2,Low Risk
+10576,Female,37,20,Yearly,402.48,DSL,Cash,1,95.6,1,No,8049.6,Yes,0,Low Risk
+10577,Male,66,1,Yearly,1466.95,Fiber,UPI,3,85.8,2,No,1466.95,Yes,2,Low Risk
+10578,Female,59,63,Monthly,921.61,DSL,Credit Card,0,18.8,0,No,58061.43,Yes,2,Low Risk
+10579,Female,52,67,Monthly,1037.02,No Internet,Cash,3,0.0,3,No,69480.34,No,6,High Risk
+10580,Female,67,4,Monthly,583.93,Fiber,Cash,1,93.7,2,No,2335.72,Yes,2,Low Risk
+10581,Female,35,58,Quarterly,880.2,Fiber,Credit Card,2,55.0,9,No,51051.600000000006,Yes,2,Low Risk
+10582,Male,34,25,Monthly,814.98,DSL,UPI,3,56.1,2,No,20374.5,Yes,4,Medium Risk
+10583,Female,41,47,Monthly,389.88,DSL,Cash,2,79.2,5,Yes,18324.36,Yes,4,Medium Risk
+10584,Female,20,38,Yearly,427.39,No Internet,Cash,1,0.0,3,No,16240.82,No,2,Low Risk
+10585,Female,49,15,Monthly,1304.97,DSL,Cash,1,50.8,2,No,19574.55,Yes,2,Low Risk
+10586,Male,52,63,Yearly,587.78,Fiber,UPI,2,97.0,3,No,37030.14,Yes,0,Low Risk
+10587,Female,55,21,Monthly,533.95,DSL,Cash,1,68.9,3,No,11212.95,Yes,2,Low Risk
+10588,Male,30,57,Monthly,905.89,Fiber,Credit Card,2,19.6,3,No,51635.729999999996,Yes,2,Low Risk
+10589,Female,64,53,Monthly,1222.5,Fiber,UPI,2,17.7,2,No,64792.5,Yes,2,Low Risk
+10590,Male,42,46,Quarterly,374.34,Fiber,Credit Card,3,24.4,5,No,17219.64,Yes,4,Medium Risk
+10591,Male,26,14,Monthly,992.17,Fiber,Credit Card,5,77.8,3,No,13890.38,Yes,4,Medium Risk
+10592,Female,21,17,Monthly,443.05,DSL,Cash,2,33.1,2,No,7531.85,Yes,2,Low Risk
+10593,Male,31,39,Yearly,343.75,Fiber,Cash,2,7.0,3,No,13406.25,Yes,1,Low Risk
+10594,Female,54,9,Monthly,363.29,Fiber,Cash,1,94.7,4,No,3269.61,Yes,2,Low Risk
+10595,Female,51,6,Quarterly,1301.0,Fiber,Credit Card,4,21.1,4,No,7806.0,Yes,2,Low Risk
+10596,Female,28,23,Quarterly,441.57,DSL,UPI,2,5.9,2,No,10156.11,Yes,1,Low Risk
+10597,Male,58,59,Monthly,354.18,DSL,Cash,2,27.5,4,No,20896.62,Yes,2,Low Risk
+10598,Male,20,46,Quarterly,825.48,Fiber,Cash,0,27.3,5,No,37972.08,Yes,2,Low Risk
+10599,Female,45,38,Monthly,1312.79,Fiber,Credit Card,1,45.1,3,No,49886.02,Yes,2,Low Risk
+10600,Female,46,14,Quarterly,614.89,Fiber,UPI,1,92.4,2,No,8608.46,Yes,0,Low Risk
+10601,Male,26,62,Monthly,806.06,No Internet,Credit Card,1,0.0,2,No,49975.719999999994,No,4,Medium Risk
+10602,Female,20,35,Quarterly,347.91,DSL,Cash,2,48.4,2,No,12176.85,Yes,0,Low Risk
+10603,Female,42,19,Monthly,838.89,DSL,Credit Card,3,44.0,2,No,15938.91,Yes,4,Medium Risk
+10604,Female,51,30,Quarterly,993.14,DSL,Cash,3,57.7,4,No,29794.2,Yes,2,Low Risk
+10605,Male,29,25,Monthly,985.09,Fiber,UPI,4,28.1,2,No,24627.25,Yes,4,Medium Risk
+10606,Male,59,40,Monthly,698.91,DSL,Credit Card,3,10.0,3,No,27956.399999999998,Yes,4,Medium Risk
+10607,Male,26,14,Monthly,678.64,DSL,Cash,1,94.2,2,No,9500.96,Yes,2,Low Risk
+10608,Female,32,26,Monthly,427.95,Fiber,Cash,3,22.7,4,No,11126.699999999999,Yes,4,Medium Risk
+10609,Female,57,22,Yearly,740.16,Fiber,Cash,1,23.8,6,No,16283.519999999999,Yes,2,Low Risk
+10610,Female,42,48,Monthly,419.39,DSL,Cash,2,49.9,5,Yes,20130.72,Yes,4,Medium Risk
+10611,Male,22,51,Yearly,1219.92,No Internet,Credit Card,0,0.0,4,No,62215.920000000006,No,2,Low Risk
+10612,Female,28,3,Yearly,1459.53,Fiber,Cash,1,6.8,3,No,4378.59,Yes,1,Low Risk
+10613,Female,51,42,Quarterly,1464.09,DSL,Credit Card,1,19.1,5,No,61491.78,Yes,2,Low Risk
+10614,Female,41,19,Monthly,1338.09,DSL,Cash,4,40.9,0,No,25423.71,Yes,4,Medium Risk
+10615,Female,32,28,Monthly,1020.95,Fiber,Credit Card,1,70.0,4,No,28586.600000000002,Yes,2,Low Risk
+10616,Male,55,45,Quarterly,1141.04,Fiber,Credit Card,2,26.7,2,No,51346.799999999996,Yes,0,Low Risk
+10617,Male,25,71,Monthly,642.25,Fiber,Cash,2,45.2,3,No,45599.75,Yes,2,Low Risk
+10618,Female,22,63,Monthly,1056.92,DSL,Cash,1,57.9,4,No,66585.96,Yes,2,Low Risk
+10619,Male,65,19,Quarterly,846.78,Fiber,Cash,3,89.4,6,No,16088.82,Yes,4,Medium Risk
+10620,Male,43,47,Yearly,878.42,Fiber,Cash,4,36.0,4,No,41285.74,Yes,2,Low Risk
+10621,Female,35,14,Quarterly,1209.33,DSL,UPI,0,17.7,2,No,16930.62,Yes,0,Low Risk
+10622,Female,23,38,Monthly,638.3,DSL,Cash,2,51.5,3,No,24255.399999999998,Yes,2,Low Risk
+10623,Male,54,53,Quarterly,681.65,Fiber,Cash,2,75.9,1,No,36127.45,Yes,0,Low Risk
+10624,Female,65,61,Monthly,1409.57,Fiber,Cash,5,15.4,5,Yes,85983.76999999999,Yes,6,High Risk
+10625,Male,30,36,Monthly,367.47,Fiber,Credit Card,2,45.3,4,No,13228.920000000002,Yes,2,Low Risk
+10626,Female,45,40,Yearly,882.76,DSL,Cash,2,6.7,2,No,35310.4,Yes,1,Low Risk
+10627,Male,22,30,Monthly,1395.36,DSL,Credit Card,4,8.2,4,No,41860.799999999996,Yes,5,Medium Risk
+10628,Female,30,9,Monthly,1032.44,Fiber,Credit Card,1,50.9,2,No,9291.960000000001,Yes,2,Low Risk
+10629,Male,34,64,Monthly,955.69,DSL,Credit Card,4,33.3,3,No,61164.16,Yes,4,Medium Risk
+10630,Male,67,33,Yearly,599.69,DSL,Credit Card,3,85.3,2,No,19789.77,Yes,2,Low Risk
+10631,Male,57,52,Quarterly,711.93,DSL,UPI,6,62.2,0,No,37020.36,Yes,2,Low Risk
+10632,Female,62,14,Quarterly,1322.46,DSL,Cash,0,48.1,1,No,18514.440000000002,Yes,0,Low Risk
+10633,Male,49,53,Quarterly,971.06,Fiber,Credit Card,3,43.8,3,No,51466.18,Yes,2,Low Risk
+10634,Male,46,59,Monthly,917.69,Fiber,Cash,1,52.2,3,No,54143.71000000001,Yes,2,Low Risk
+10635,Female,68,41,Monthly,419.5,DSL,Credit Card,1,8.8,7,Yes,17199.5,Yes,5,Medium Risk
+10636,Female,20,68,Monthly,319.23,DSL,UPI,2,89.8,3,No,21707.64,Yes,2,Low Risk
+10637,Male,57,68,Monthly,1456.42,DSL,Credit Card,2,99.8,2,No,99036.56,Yes,2,Low Risk
+10638,Male,51,8,Monthly,752.38,Fiber,Cash,1,22.2,3,No,6019.04,Yes,2,Low Risk
+10639,Female,57,2,Yearly,1023.86,No Internet,Cash,2,0.0,5,No,2047.72,No,4,Medium Risk
+10640,Female,44,41,Monthly,395.66,DSL,UPI,3,18.6,4,No,16222.060000000001,Yes,4,Medium Risk
+10641,Female,30,55,Monthly,1119.74,Fiber,Cash,2,67.8,4,No,61585.7,Yes,2,Low Risk
+10642,Female,62,16,Monthly,1419.08,Fiber,Cash,2,67.8,0,No,22705.28,Yes,2,Low Risk
+10643,Female,50,62,Monthly,990.8,DSL,Credit Card,4,85.6,4,No,61429.6,Yes,4,Medium Risk
+10644,Male,23,48,Yearly,451.34,DSL,Cash,1,76.4,9,No,21664.32,Yes,2,Low Risk
+10645,Female,41,30,Monthly,998.07,Fiber,Credit Card,0,47.7,1,No,29942.100000000002,Yes,2,Low Risk
+10646,Male,36,12,Monthly,1219.62,DSL,UPI,3,63.2,2,No,14635.439999999999,Yes,4,Medium Risk
+10647,Male,33,35,Quarterly,787.7,Fiber,Cash,2,70.4,2,No,27569.5,Yes,0,Low Risk
+10648,Male,57,11,Monthly,1355.81,Fiber,Credit Card,5,53.7,3,No,14913.91,Yes,4,Medium Risk
+10649,Female,45,64,Monthly,1078.42,DSL,Cash,3,50.2,4,No,69018.88,Yes,4,Medium Risk
+10650,Male,50,50,Monthly,1379.1,DSL,Credit Card,7,66.3,6,Yes,68955.0,Yes,6,High Risk
+10651,Male,65,21,Quarterly,1048.21,DSL,UPI,1,58.0,8,No,22012.41,Yes,2,Low Risk
+10652,Female,58,69,Yearly,457.55,DSL,Credit Card,4,66.2,2,No,31570.95,Yes,2,Low Risk
+10653,Male,30,48,Quarterly,671.63,Fiber,Cash,1,63.2,6,No,32238.239999999998,Yes,2,Low Risk
+10654,Male,60,20,Monthly,542.15,DSL,Credit Card,2,73.3,4,No,10843.0,Yes,2,Low Risk
+10655,Female,62,67,Yearly,1390.59,Fiber,Cash,4,66.1,8,No,93169.53,Yes,4,Medium Risk
+10656,Male,42,44,Monthly,1212.48,Fiber,UPI,2,54.4,0,No,53349.12,Yes,2,Low Risk
+10657,Male,59,33,Monthly,1111.68,Fiber,Credit Card,0,69.8,1,No,36685.44,Yes,2,Low Risk
+10658,Male,53,61,Monthly,661.16,Fiber,Cash,2,47.7,6,Yes,40330.759999999995,Yes,4,Medium Risk
+10659,Female,44,9,Monthly,520.85,Fiber,Cash,2,28.0,2,No,4687.650000000001,Yes,2,Low Risk
+10660,Female,55,68,Quarterly,1207.74,Fiber,Cash,0,5.1,3,No,82126.32,Yes,1,Low Risk
+10661,Female,24,35,Quarterly,868.99,Fiber,Credit Card,1,58.2,1,No,30414.65,Yes,0,Low Risk
+10662,Male,22,65,Yearly,570.95,Fiber,Credit Card,3,61.1,3,No,37111.75,Yes,2,Low Risk
+10663,Male,60,8,Quarterly,1039.95,DSL,Credit Card,0,97.3,1,No,8319.6,Yes,0,Low Risk
+10664,Female,62,45,Quarterly,348.4,Fiber,UPI,1,39.3,2,No,15677.999999999998,Yes,0,Low Risk
+10665,Male,68,47,Monthly,691.4,Fiber,Cash,1,42.4,4,No,32495.8,Yes,2,Low Risk
+10666,Male,48,40,Monthly,862.27,DSL,Cash,2,24.2,6,Yes,34490.8,Yes,4,Medium Risk
+10667,Female,40,54,Quarterly,477.55,DSL,UPI,0,11.7,2,No,25787.7,Yes,0,Low Risk
+10668,Female,59,46,Monthly,1481.59,DSL,UPI,0,78.4,2,No,68153.14,Yes,2,Low Risk
+10669,Male,27,47,Yearly,550.92,Fiber,Credit Card,0,28.7,2,No,25893.239999999998,Yes,0,Low Risk
+10670,Male,49,15,Monthly,456.42,DSL,Credit Card,3,62.8,4,No,6846.3,Yes,4,Medium Risk
+10671,Male,60,19,Monthly,544.24,Fiber,Credit Card,3,70.3,3,No,10340.56,Yes,4,Medium Risk
+10672,Female,47,26,Monthly,1222.87,Fiber,Credit Card,0,49.8,6,Yes,31794.619999999995,Yes,4,Medium Risk
+10673,Female,56,52,Monthly,810.61,Fiber,Credit Card,2,88.3,3,No,42151.72,Yes,2,Low Risk
+10674,Female,48,22,Monthly,978.5,DSL,Credit Card,3,47.2,2,No,21527.0,Yes,4,Medium Risk
+10675,Female,35,21,Quarterly,325.21,Fiber,UPI,5,32.1,2,No,6829.41,Yes,2,Low Risk
+10676,Male,53,51,Monthly,341.32,Fiber,UPI,3,90.1,5,Yes,17407.32,Yes,6,High Risk
+10677,Female,19,38,Quarterly,834.99,Fiber,UPI,1,86.8,3,No,31729.62,Yes,0,Low Risk
+10678,Female,31,20,Monthly,1279.99,DSL,Cash,3,20.6,7,Yes,25599.8,Yes,6,High Risk
+10679,Female,30,29,Monthly,1362.29,DSL,Cash,2,7.5,2,No,39506.409999999996,Yes,3,Medium Risk
+10680,Female,46,51,Monthly,404.05,Fiber,Credit Card,0,13.5,4,No,20606.55,Yes,2,Low Risk
+10681,Female,29,4,Yearly,946.04,DSL,UPI,2,32.2,2,No,3784.16,Yes,0,Low Risk
+10682,Male,56,55,Monthly,1395.88,DSL,Cash,4,97.4,2,No,76773.40000000001,Yes,4,Medium Risk
+10683,Male,19,71,Quarterly,765.57,DSL,Cash,3,58.1,2,No,54355.47,Yes,2,Low Risk
+10684,Female,49,28,Monthly,1295.48,Fiber,UPI,2,40.5,4,No,36273.44,Yes,2,Low Risk
+10685,Male,30,4,Quarterly,460.43,DSL,Cash,3,89.4,3,No,1841.72,Yes,2,Low Risk
+10686,Female,63,22,Monthly,1422.47,Fiber,Cash,3,48.0,6,Yes,31294.34,Yes,6,High Risk
+10687,Female,44,45,Quarterly,1201.71,DSL,UPI,1,34.9,4,No,54076.950000000004,Yes,0,Low Risk
+10688,Male,66,67,Quarterly,1429.6,Fiber,Cash,1,94.4,2,No,95783.2,Yes,0,Low Risk
+10689,Male,58,66,Yearly,1111.94,Fiber,UPI,5,85.7,2,No,73388.04000000001,Yes,2,Low Risk
+10690,Female,34,34,Monthly,736.08,Fiber,Cash,2,85.1,4,No,25026.72,Yes,2,Low Risk
+10691,Female,57,55,Monthly,1425.82,DSL,UPI,4,53.7,5,Yes,78420.09999999999,Yes,6,High Risk
+10692,Female,48,1,Monthly,630.68,Fiber,Cash,4,80.0,1,No,630.68,Yes,4,Medium Risk
+10693,Male,51,38,Yearly,698.61,DSL,Cash,2,22.0,1,No,26547.18,Yes,0,Low Risk
+10694,Female,41,6,Quarterly,1140.97,Fiber,UPI,2,59.5,4,No,6845.82,Yes,0,Low Risk
+10695,Female,62,25,Quarterly,1218.38,DSL,Cash,3,98.5,3,No,30459.500000000004,Yes,2,Low Risk
+10696,Female,52,17,Monthly,1415.28,DSL,UPI,4,32.6,3,No,24059.76,Yes,4,Medium Risk
+10697,Male,65,61,Monthly,545.76,DSL,UPI,1,80.5,2,No,33291.36,Yes,2,Low Risk
+10698,Female,23,12,Monthly,1257.6,DSL,Cash,2,51.6,4,No,15091.199999999999,Yes,2,Low Risk
+10699,Female,36,6,Yearly,1186.26,DSL,Credit Card,1,8.8,4,No,7117.5599999999995,Yes,1,Low Risk
+10700,Male,47,27,Quarterly,376.55,Fiber,Cash,6,77.5,4,No,10166.85,Yes,2,Low Risk
+10701,Female,24,8,Yearly,764.67,DSL,Credit Card,2,21.0,2,No,6117.36,Yes,0,Low Risk
+10702,Female,27,65,Monthly,639.32,Fiber,Credit Card,2,65.0,5,Yes,41555.8,Yes,4,Medium Risk
+10703,Male,58,57,Quarterly,665.39,DSL,Cash,1,13.1,6,No,37927.229999999996,Yes,2,Low Risk
+10704,Female,49,40,Quarterly,1479.54,DSL,Credit Card,4,95.0,1,No,59181.6,Yes,2,Low Risk
+10705,Male,51,14,Monthly,1071.33,Fiber,UPI,2,32.7,4,No,14998.619999999999,Yes,2,Low Risk
+10706,Male,45,35,Yearly,1161.21,Fiber,UPI,3,26.5,4,No,40642.35,Yes,2,Low Risk
+10707,Female,32,48,Yearly,1471.94,Fiber,Credit Card,1,17.3,4,No,70653.12,Yes,0,Low Risk
+10708,Female,47,56,Yearly,752.64,DSL,UPI,4,94.9,6,No,42147.84,Yes,4,Medium Risk
+10709,Female,54,49,Quarterly,1262.21,No Internet,Cash,4,0.0,3,No,61848.29,No,4,Medium Risk
+10710,Female,46,13,Monthly,821.44,DSL,UPI,0,75.5,3,No,10678.720000000001,Yes,2,Low Risk
+10711,Male,39,61,Monthly,1343.44,DSL,Credit Card,8,52.4,5,Yes,81949.84,Yes,6,High Risk
+10712,Female,21,49,Yearly,516.79,No Internet,Cash,3,0.0,2,No,25322.71,No,4,Medium Risk
+10713,Male,37,46,Monthly,1437.22,Fiber,UPI,2,15.5,1,No,66112.12,Yes,2,Low Risk
+10714,Female,49,62,Quarterly,562.53,Fiber,Cash,3,58.2,2,No,34876.86,Yes,2,Low Risk
+10715,Female,53,8,Quarterly,691.46,DSL,Credit Card,0,28.5,4,No,5531.68,Yes,0,Low Risk
+10716,Female,67,43,Quarterly,1207.43,DSL,UPI,2,97.8,3,No,51919.490000000005,Yes,0,Low Risk
+10717,Male,21,20,Yearly,772.51,DSL,Cash,2,80.7,1,No,15450.2,Yes,0,Low Risk
+10718,Female,44,39,Monthly,1029.85,Fiber,Cash,1,44.2,5,Yes,40164.149999999994,Yes,4,Medium Risk
+10719,Female,34,49,Monthly,833.49,Fiber,UPI,3,19.4,1,No,40841.01,Yes,4,Medium Risk
+10720,Female,29,64,Monthly,1190.84,Fiber,Cash,2,79.6,5,Yes,76213.76,Yes,4,Medium Risk
+10721,Female,39,62,Monthly,574.0,Fiber,Cash,2,16.6,2,No,35588.0,Yes,2,Low Risk
+10722,Male,34,54,Monthly,370.15,Fiber,Credit Card,2,23.0,1,No,19988.1,Yes,2,Low Risk
+10723,Female,27,9,Monthly,659.92,DSL,Credit Card,3,25.1,4,No,5939.28,Yes,4,Medium Risk
+10724,Male,18,37,Yearly,869.17,Fiber,Credit Card,3,57.9,2,No,32159.289999999997,Yes,2,Low Risk
+10725,Male,39,49,Yearly,501.62,DSL,Credit Card,3,79.8,3,No,24579.38,Yes,2,Low Risk
+10726,Male,43,41,Monthly,725.76,Fiber,Credit Card,1,34.9,2,No,29756.16,Yes,2,Low Risk
+10727,Male,35,17,Monthly,779.98,DSL,Credit Card,2,13.0,1,No,13259.66,Yes,2,Low Risk
+10728,Male,67,21,Yearly,368.87,Fiber,UPI,3,49.1,3,No,7746.27,Yes,2,Low Risk
+10729,Male,31,51,Monthly,999.97,Fiber,Credit Card,0,76.1,4,No,50998.47,Yes,2,Low Risk
+10730,Female,64,59,Monthly,1361.21,Fiber,Cash,3,26.1,2,No,80311.39,Yes,4,Medium Risk
+10731,Male,46,39,Monthly,482.09,No Internet,UPI,1,0.0,3,No,18801.51,No,4,Medium Risk
+10732,Male,29,55,Quarterly,1017.37,DSL,Cash,1,95.0,4,No,55955.35,Yes,0,Low Risk
+10733,Male,53,41,Monthly,1097.69,Fiber,Credit Card,0,95.6,6,Yes,45005.29,Yes,4,Medium Risk
+10734,Female,52,39,Yearly,803.2,Fiber,Credit Card,2,99.1,2,No,31324.800000000003,Yes,0,Low Risk
+10735,Female,69,13,Monthly,1141.32,No Internet,Cash,3,0.0,5,Yes,14837.16,No,8,High Risk
+10736,Male,29,64,Quarterly,792.88,Fiber,Cash,2,22.9,2,No,50744.32,Yes,0,Low Risk
+10737,Female,24,11,Monthly,905.56,Fiber,Cash,4,25.1,4,No,9961.16,Yes,4,Medium Risk
+10738,Male,46,19,Monthly,308.82,DSL,UPI,1,37.3,2,No,5867.58,Yes,2,Low Risk
+10739,Male,28,11,Quarterly,1130.06,No Internet,Credit Card,2,0.0,1,No,12430.66,No,2,Low Risk
+10740,Female,50,46,Quarterly,1093.61,Fiber,Cash,1,95.9,7,No,50306.06,Yes,2,Low Risk
+10741,Male,23,45,Quarterly,346.08,Fiber,Credit Card,2,80.0,3,No,15573.599999999999,Yes,0,Low Risk
+10742,Female,64,1,Quarterly,741.9,No Internet,Cash,4,0.0,6,No,741.9,No,6,High Risk
+10743,Female,32,40,Yearly,1474.84,Fiber,Credit Card,0,22.7,6,No,58993.6,Yes,2,Low Risk
+10744,Male,49,19,Yearly,804.88,Fiber,UPI,3,91.4,7,No,15292.72,Yes,4,Medium Risk
+10745,Male,68,61,Quarterly,902.33,DSL,Credit Card,1,83.6,3,No,55042.130000000005,Yes,0,Low Risk
+10746,Female,28,12,Monthly,1391.92,DSL,Cash,2,20.5,4,No,16703.04,Yes,2,Low Risk
+10747,Male,40,61,Monthly,1160.71,Fiber,Credit Card,1,87.8,4,No,70803.31,Yes,2,Low Risk
+10748,Male,43,33,Monthly,998.48,No Internet,UPI,2,0.0,1,No,32949.840000000004,No,4,Medium Risk
+10749,Male,51,45,Quarterly,1257.37,DSL,UPI,3,12.7,9,No,56581.649999999994,Yes,4,Medium Risk
+10750,Female,63,69,Monthly,1337.24,Fiber,Credit Card,3,67.4,2,No,92269.56,Yes,4,Medium Risk
+10751,Female,51,8,Monthly,848.27,No Internet,Cash,1,0.0,1,No,6786.16,No,4,Medium Risk
+10752,Male,46,25,Yearly,870.13,Fiber,UPI,1,14.0,3,No,21753.25,Yes,0,Low Risk
+10753,Female,21,46,Yearly,763.26,Fiber,UPI,3,35.3,3,No,35109.96,Yes,2,Low Risk
+10754,Female,34,30,Yearly,1460.05,DSL,Credit Card,5,99.3,3,No,43801.5,Yes,2,Low Risk
+10755,Female,52,47,Monthly,1136.6,Fiber,UPI,1,69.5,2,No,53420.2,Yes,2,Low Risk
+10756,Female,30,49,Quarterly,399.87,Fiber,UPI,3,74.4,3,No,19593.63,Yes,2,Low Risk
+10757,Female,58,47,Monthly,1335.55,Fiber,Cash,1,25.2,4,No,62770.85,Yes,2,Low Risk
+10758,Male,56,18,Monthly,876.67,Fiber,Cash,1,12.5,1,No,15780.06,Yes,2,Low Risk
+10759,Male,32,66,Monthly,382.5,DSL,Cash,2,31.3,1,No,25245.0,Yes,2,Low Risk
+10760,Male,46,68,Monthly,959.66,DSL,Credit Card,0,28.6,3,No,65256.88,Yes,2,Low Risk
+10761,Female,46,33,Monthly,800.6,No Internet,UPI,2,0.0,4,No,26419.8,No,4,Medium Risk
+10762,Female,28,36,Yearly,1353.3,Fiber,Credit Card,2,23.3,3,No,48718.799999999996,Yes,0,Low Risk
+10763,Male,69,19,Monthly,544.79,Fiber,UPI,1,59.6,0,No,10351.009999999998,Yes,2,Low Risk
+10764,Female,49,28,Quarterly,1291.76,Fiber,UPI,4,36.2,6,No,36169.28,Yes,4,Medium Risk
+10765,Male,19,40,Quarterly,969.23,Fiber,UPI,5,82.9,6,Yes,38769.2,Yes,4,Medium Risk
+10766,Male,64,15,Monthly,365.53,Fiber,Cash,2,22.5,1,No,5482.95,Yes,2,Low Risk
+10767,Male,31,41,Monthly,1466.21,DSL,Credit Card,1,49.1,3,No,60114.61,Yes,2,Low Risk
+10768,Female,37,39,Monthly,915.14,No Internet,Credit Card,2,0.0,2,No,35690.46,No,4,Medium Risk
+10769,Female,39,2,Quarterly,649.05,No Internet,UPI,3,0.0,3,No,1298.1,No,4,Medium Risk
+10770,Male,28,63,Monthly,863.29,Fiber,Credit Card,0,10.3,3,No,54387.27,Yes,2,Low Risk
+10771,Male,44,29,Monthly,1329.43,DSL,Cash,1,97.9,4,No,38553.47,Yes,2,Low Risk
+10772,Male,20,66,Monthly,665.88,Fiber,Credit Card,5,80.1,3,No,43948.08,Yes,4,Medium Risk
+10773,Male,34,51,Quarterly,531.21,Fiber,UPI,3,51.6,4,No,27091.710000000003,Yes,2,Low Risk
+10774,Female,61,10,Yearly,454.89,DSL,Cash,0,13.2,4,No,4548.9,Yes,0,Low Risk
+10775,Female,45,14,Monthly,657.43,DSL,Cash,4,61.3,3,No,9204.019999999999,Yes,4,Medium Risk
+10776,Male,46,51,Quarterly,1236.06,Fiber,UPI,2,77.1,2,No,63039.06,Yes,0,Low Risk
+10777,Male,38,39,Quarterly,865.95,Fiber,Credit Card,2,23.1,4,No,33772.05,Yes,0,Low Risk
+10778,Female,64,28,Yearly,572.98,Fiber,UPI,1,59.0,3,No,16043.44,Yes,0,Low Risk
+10779,Female,33,3,Yearly,499.42,DSL,Credit Card,4,82.4,4,No,1498.26,Yes,2,Low Risk
+10780,Male,54,70,Quarterly,699.28,Fiber,Credit Card,1,78.0,2,No,48949.6,Yes,0,Low Risk
+10781,Male,37,27,Quarterly,1427.91,No Internet,Cash,1,0.0,3,No,38553.57,No,2,Low Risk
+10782,Male,23,2,Yearly,711.63,Fiber,UPI,3,88.5,3,No,1423.26,Yes,2,Low Risk
+10783,Female,36,38,Monthly,1485.75,Fiber,Cash,2,94.1,4,No,56458.5,Yes,2,Low Risk
+10784,Female,22,3,Monthly,882.28,Fiber,UPI,2,43.5,2,No,2646.84,Yes,2,Low Risk
+10785,Female,20,16,Monthly,515.0,DSL,UPI,1,59.0,4,No,8240.0,Yes,2,Low Risk
+10786,Male,18,40,Yearly,1369.37,Fiber,Cash,2,80.1,2,No,54774.799999999996,Yes,0,Low Risk
+10787,Male,55,2,Yearly,852.43,DSL,UPI,2,71.2,3,No,1704.86,Yes,0,Low Risk
+10788,Female,32,41,Monthly,1151.61,DSL,UPI,1,99.6,4,No,47216.009999999995,Yes,2,Low Risk
+10789,Female,51,12,Quarterly,1480.45,No Internet,Credit Card,2,0.0,4,No,17765.4,No,2,Low Risk
+10790,Male,52,35,Monthly,360.21,DSL,UPI,1,38.7,4,No,12607.349999999999,Yes,2,Low Risk
+10791,Female,66,65,Monthly,416.03,DSL,UPI,3,31.7,2,No,27041.949999999997,Yes,4,Medium Risk
+10792,Female,42,55,Yearly,1164.55,DSL,Cash,0,29.9,0,No,64050.25,Yes,0,Low Risk
+10793,Male,41,45,Monthly,638.19,DSL,Cash,1,26.1,3,No,28718.550000000003,Yes,2,Low Risk
+10794,Female,29,62,Monthly,521.16,Fiber,UPI,2,72.4,2,No,32311.92,Yes,2,Low Risk
+10795,Male,35,49,Quarterly,347.23,Fiber,Credit Card,3,13.1,3,No,17014.27,Yes,2,Low Risk
+10796,Male,32,25,Quarterly,326.22,Fiber,Credit Card,3,75.5,1,No,8155.500000000001,Yes,2,Low Risk
+10797,Male,61,23,Monthly,1229.38,Fiber,Cash,0,70.9,3,No,28275.74,Yes,2,Low Risk
+10798,Male,33,24,Quarterly,461.32,Fiber,UPI,1,28.8,3,No,11071.68,Yes,0,Low Risk
+10799,Male,44,38,Quarterly,861.26,No Internet,UPI,2,0.0,2,No,32727.88,No,2,Low Risk
+10800,Male,25,28,Monthly,1027.08,Fiber,Credit Card,0,64.7,0,No,28758.239999999998,Yes,2,Low Risk
+10801,Male,63,21,Monthly,814.02,Fiber,Credit Card,2,77.4,5,Yes,17094.42,Yes,4,Medium Risk
+10802,Female,42,54,Quarterly,332.53,DSL,Credit Card,3,88.3,4,No,17956.62,Yes,2,Low Risk
+10803,Male,34,18,Monthly,1240.2,Fiber,Cash,2,86.0,2,No,22323.600000000002,Yes,2,Low Risk
+10804,Male,46,36,Yearly,312.62,Fiber,UPI,4,96.7,2,No,11254.32,Yes,2,Low Risk
+10805,Female,25,45,Yearly,1214.27,Fiber,Cash,2,60.2,2,No,54642.15,Yes,0,Low Risk
+10806,Female,32,53,Yearly,1371.97,Fiber,UPI,2,91.3,2,No,72714.41,Yes,0,Low Risk
+10807,Female,44,30,Monthly,819.41,Fiber,Cash,0,81.8,5,Yes,24582.3,Yes,4,Medium Risk
+10808,Male,63,60,Yearly,942.65,DSL,UPI,0,90.0,6,No,56559.0,Yes,2,Low Risk
+10809,Female,67,32,Monthly,872.38,DSL,Credit Card,2,6.1,3,No,27916.16,Yes,3,Medium Risk
+10810,Male,69,67,Monthly,767.05,Fiber,Credit Card,1,96.8,3,No,51392.35,Yes,2,Low Risk
+10811,Male,24,67,Monthly,1364.91,Fiber,Credit Card,1,50.0,1,No,91448.97,Yes,2,Low Risk
+10812,Male,20,28,Monthly,1372.72,Fiber,Cash,3,80.8,2,No,38436.16,Yes,4,Medium Risk
+10813,Male,46,44,Quarterly,702.98,DSL,Credit Card,2,17.1,4,No,30931.120000000003,Yes,0,Low Risk
+10814,Female,61,41,Monthly,1038.08,Fiber,UPI,4,42.6,3,No,42561.28,Yes,4,Medium Risk
+10815,Female,41,63,Monthly,1412.29,Fiber,Cash,3,30.8,2,No,88974.27,Yes,4,Medium Risk
+10816,Male,20,23,Quarterly,1454.47,DSL,UPI,2,32.7,3,No,33452.81,Yes,0,Low Risk
+10817,Male,37,48,Monthly,910.75,Fiber,Cash,1,16.7,0,No,43716.0,Yes,2,Low Risk
+10818,Male,63,32,Quarterly,843.39,Fiber,UPI,1,81.5,2,No,26988.48,Yes,0,Low Risk
+10819,Female,32,57,Monthly,634.43,Fiber,UPI,2,5.9,1,No,36162.509999999995,Yes,3,Medium Risk
+10820,Male,42,33,Yearly,1450.65,No Internet,Cash,5,0.0,3,No,47871.450000000004,No,4,Medium Risk
+10821,Male,47,24,Yearly,471.38,DSL,Cash,4,21.6,4,No,11313.119999999999,Yes,2,Low Risk
+10822,Female,31,39,Monthly,995.8,DSL,Credit Card,1,61.0,5,Yes,38836.2,Yes,4,Medium Risk
+10823,Female,24,34,Monthly,639.06,Fiber,Credit Card,0,29.2,1,No,21728.039999999997,Yes,2,Low Risk
+10824,Male,34,56,Monthly,634.81,DSL,UPI,0,29.6,6,Yes,35549.36,Yes,4,Medium Risk
+10825,Female,61,28,Yearly,785.96,No Internet,UPI,5,0.0,1,No,22006.88,No,4,Medium Risk
+10826,Female,37,37,Monthly,1498.55,No Internet,UPI,4,0.0,1,No,55446.35,No,6,High Risk
+10827,Male,53,7,Monthly,365.96,Fiber,Cash,2,16.5,1,No,2561.72,Yes,2,Low Risk
+10828,Female,26,68,Monthly,994.25,DSL,Cash,2,21.7,2,No,67609.0,Yes,2,Low Risk
+10829,Male,55,37,Monthly,399.09,Fiber,Credit Card,4,28.5,5,Yes,14766.33,Yes,6,High Risk
+10830,Female,65,56,Monthly,485.42,Fiber,UPI,3,97.5,3,No,27183.52,Yes,4,Medium Risk
+10831,Male,39,65,Yearly,827.48,DSL,Credit Card,6,42.7,3,No,53786.200000000004,Yes,2,Low Risk
+10832,Male,19,65,Monthly,912.55,Fiber,Cash,0,61.9,5,Yes,59315.75,Yes,4,Medium Risk
+10833,Male,41,47,Monthly,610.55,No Internet,Cash,3,0.0,4,No,28695.85,No,6,High Risk
+10834,Female,25,20,Yearly,679.75,Fiber,Cash,1,51.6,2,No,13595.0,Yes,0,Low Risk
+10835,Male,28,19,Yearly,404.36,DSL,Credit Card,1,12.0,1,No,7682.84,Yes,0,Low Risk
+10836,Female,30,29,Monthly,663.86,No Internet,Cash,1,0.0,2,No,19251.94,No,4,Medium Risk
+10837,Male,34,60,Monthly,1459.87,No Internet,UPI,5,0.0,4,No,87592.2,No,6,High Risk
+10838,Male,25,18,Monthly,1433.65,Fiber,Credit Card,6,42.9,2,No,25805.7,Yes,4,Medium Risk
+10839,Female,38,35,Yearly,701.85,Fiber,Cash,1,18.0,3,No,24564.75,Yes,0,Low Risk
+10840,Male,35,43,Monthly,985.02,DSL,Credit Card,2,70.3,4,No,42355.86,Yes,2,Low Risk
+10841,Male,47,11,Yearly,1391.51,Fiber,Credit Card,0,99.3,5,No,15306.61,Yes,2,Low Risk
+10842,Female,35,49,Quarterly,307.42,No Internet,Cash,0,0.0,0,No,15063.58,No,2,Low Risk
+10843,Male,63,38,Quarterly,1272.82,No Internet,Cash,4,0.0,5,No,48367.159999999996,No,6,High Risk
+10844,Male,64,64,Monthly,1438.04,Fiber,Credit Card,2,96.5,7,Yes,92034.56,Yes,4,Medium Risk
+10845,Male,48,69,Monthly,409.59,Fiber,Credit Card,1,84.0,3,No,28261.71,Yes,2,Low Risk
+10846,Male,55,8,Monthly,493.74,Fiber,Cash,2,49.0,3,No,3949.92,Yes,2,Low Risk
+10847,Female,49,34,Monthly,1452.9,No Internet,UPI,0,0.0,2,No,49398.600000000006,No,4,Medium Risk
+10848,Female,28,48,Quarterly,945.05,Fiber,Credit Card,0,17.2,5,No,45362.399999999994,Yes,2,Low Risk
+10849,Male,62,56,Yearly,317.04,Fiber,Credit Card,2,53.6,2,No,17754.24,Yes,0,Low Risk
+10850,Female,42,65,Quarterly,609.16,Fiber,UPI,2,31.5,5,No,39595.4,Yes,2,Low Risk
+10851,Male,50,31,Quarterly,839.93,DSL,Cash,0,20.3,2,No,26037.829999999998,Yes,0,Low Risk
+10852,Female,55,4,Monthly,1131.49,Fiber,Cash,2,45.5,1,No,4525.96,Yes,2,Low Risk
+10853,Male,58,50,Monthly,1179.79,Fiber,UPI,1,17.4,3,No,58989.5,Yes,2,Low Risk
+10854,Male,25,69,Monthly,1494.51,No Internet,Cash,3,0.0,3,No,103121.19,No,6,High Risk
+10855,Male,28,30,Quarterly,645.01,No Internet,Cash,4,0.0,2,No,19350.3,No,4,Medium Risk
+10856,Male,39,59,Yearly,945.86,DSL,Credit Card,4,55.5,5,No,55805.74,Yes,4,Medium Risk
+10857,Male,68,67,Quarterly,939.99,Fiber,Credit Card,2,18.9,2,No,62979.33,Yes,0,Low Risk
+10858,Male,41,45,Monthly,786.77,Fiber,Credit Card,4,18.3,8,Yes,35404.65,Yes,6,High Risk
+10859,Female,58,4,Monthly,502.99,DSL,UPI,4,60.4,4,No,2011.96,Yes,4,Medium Risk
+10860,Male,34,26,Quarterly,1472.95,Fiber,Cash,2,98.6,6,No,38296.700000000004,Yes,2,Low Risk
+10861,Female,29,27,Monthly,1323.98,No Internet,Cash,2,0.0,4,No,35747.46,No,4,Medium Risk
+10862,Male,63,46,Yearly,898.0,DSL,Credit Card,0,32.1,1,No,41308.0,Yes,0,Low Risk
+10863,Female,49,64,Yearly,1023.89,Fiber,Credit Card,4,87.6,6,No,65528.96,Yes,4,Medium Risk
+10864,Female,32,51,Quarterly,572.71,No Internet,UPI,3,0.0,5,No,29208.210000000003,No,6,High Risk
+10865,Female,33,50,Monthly,952.54,No Internet,Cash,2,0.0,8,Yes,47627.0,No,6,High Risk
+10866,Male,39,6,Monthly,1133.96,Fiber,UPI,3,54.8,2,No,6803.76,Yes,4,Medium Risk
+10867,Male,45,59,Monthly,918.2,DSL,Cash,3,43.8,2,No,54173.8,Yes,4,Medium Risk
+10868,Female,37,15,Monthly,1488.34,Fiber,UPI,2,34.4,5,Yes,22325.1,Yes,4,Medium Risk
+10869,Male,50,30,Monthly,1033.61,Fiber,Credit Card,6,33.2,4,No,31008.299999999996,Yes,4,Medium Risk
+10870,Female,27,42,Quarterly,745.17,Fiber,UPI,1,34.1,4,No,31297.14,Yes,0,Low Risk
+10871,Male,57,37,Quarterly,1226.58,DSL,UPI,2,89.1,5,No,45383.46,Yes,2,Low Risk
+10872,Female,49,42,Monthly,504.56,No Internet,Credit Card,2,0.0,3,No,21191.52,No,4,Medium Risk
+10873,Female,67,35,Monthly,761.42,DSL,Cash,2,68.6,3,No,26649.699999999997,Yes,2,Low Risk
+10874,Male,50,6,Monthly,716.35,Fiber,Cash,3,80.9,6,Yes,4298.1,Yes,6,High Risk
+10875,Female,19,68,Monthly,818.17,DSL,Credit Card,2,29.4,2,No,55635.56,Yes,2,Low Risk
+10876,Male,50,18,Yearly,1238.14,Fiber,UPI,3,63.7,3,No,22286.52,Yes,2,Low Risk
+10877,Female,50,29,Monthly,881.01,DSL,UPI,1,48.7,3,No,25549.29,Yes,2,Low Risk
+10878,Female,58,59,Monthly,1252.82,Fiber,UPI,1,79.3,2,No,73916.37999999999,Yes,2,Low Risk
+10879,Male,30,47,Monthly,991.79,Fiber,Cash,0,34.4,1,No,46614.13,Yes,2,Low Risk
+10880,Male,47,17,Yearly,710.48,Fiber,UPI,6,66.1,1,No,12078.16,Yes,2,Low Risk
+10881,Male,50,22,Quarterly,1271.97,DSL,Cash,2,88.8,2,No,27983.34,Yes,0,Low Risk
+10882,Female,30,68,Monthly,585.95,Fiber,UPI,6,43.2,2,No,39844.600000000006,Yes,4,Medium Risk
+10883,Male,69,69,Quarterly,569.26,DSL,Credit Card,2,11.3,1,No,39278.94,Yes,0,Low Risk
+10884,Female,43,37,Quarterly,905.4,Fiber,Credit Card,1,54.0,0,No,33499.799999999996,Yes,0,Low Risk
+10885,Female,39,49,Yearly,613.02,Fiber,Cash,1,37.9,2,No,30037.98,Yes,0,Low Risk
+10886,Male,56,13,Monthly,310.9,Fiber,Cash,0,68.9,8,Yes,4041.7,Yes,4,Medium Risk
+10887,Male,19,34,Yearly,1077.96,No Internet,Credit Card,2,0.0,4,No,36650.64,No,2,Low Risk
+10888,Female,55,53,Yearly,913.31,No Internet,Credit Card,2,0.0,3,No,48405.43,No,2,Low Risk
+10889,Female,56,51,Yearly,834.62,Fiber,UPI,5,49.3,4,No,42565.62,Yes,2,Low Risk
+10890,Male,43,3,Quarterly,1460.36,Fiber,Credit Card,1,67.2,4,No,4381.08,Yes,0,Low Risk
+10891,Male,63,42,Quarterly,985.44,Fiber,Cash,1,14.8,1,No,41388.48,Yes,0,Low Risk
+10892,Male,67,32,Monthly,1336.12,DSL,Credit Card,2,29.1,6,Yes,42755.84,Yes,4,Medium Risk
+10893,Male,32,51,Quarterly,467.34,Fiber,Cash,2,92.3,2,No,23834.34,Yes,0,Low Risk
+10894,Male,51,46,Quarterly,983.05,No Internet,Cash,2,0.0,1,No,45220.299999999996,No,2,Low Risk
+10895,Female,59,21,Quarterly,1341.58,No Internet,UPI,0,0.0,7,No,28173.18,No,4,Medium Risk
+10896,Female,61,44,Monthly,999.73,Fiber,UPI,3,24.4,3,No,43988.12,Yes,4,Medium Risk
+10897,Female,66,11,Quarterly,1161.62,Fiber,UPI,3,69.9,3,No,12777.82,Yes,2,Low Risk
+10898,Female,57,68,Yearly,746.45,DSL,UPI,3,77.6,5,No,50758.600000000006,Yes,4,Medium Risk
+10899,Male,28,1,Monthly,410.94,DSL,Credit Card,1,84.8,2,No,410.94,Yes,2,Low Risk
+10900,Male,20,63,Yearly,849.48,Fiber,UPI,3,32.8,2,No,53517.24,Yes,2,Low Risk
+10901,Male,23,24,Quarterly,773.38,Fiber,Credit Card,1,93.4,1,No,18561.12,Yes,0,Low Risk
+10902,Female,26,13,Yearly,1340.47,Fiber,UPI,2,57.5,3,No,17426.11,Yes,0,Low Risk
+10903,Female,23,11,Monthly,592.79,Fiber,UPI,2,71.2,2,No,6520.69,Yes,2,Low Risk
+10904,Male,26,51,Monthly,1460.08,Fiber,Cash,1,61.7,8,Yes,74464.08,Yes,4,Medium Risk
+10905,Male,56,17,Yearly,1449.77,Fiber,Credit Card,5,16.7,0,No,24646.09,Yes,2,Low Risk
+10906,Female,48,24,Monthly,597.16,DSL,Cash,1,96.5,5,Yes,14331.84,Yes,4,Medium Risk
+10907,Female,49,19,Yearly,717.66,Fiber,UPI,2,16.7,1,No,13635.539999999999,Yes,0,Low Risk
+10908,Male,58,37,Monthly,1374.67,Fiber,Credit Card,1,29.2,4,No,50862.79,Yes,2,Low Risk
+10909,Male,67,8,Quarterly,1459.95,Fiber,UPI,4,82.3,2,No,11679.6,Yes,2,Low Risk
+10910,Female,29,28,Monthly,832.13,DSL,Cash,2,63.8,4,No,23299.64,Yes,2,Low Risk
+10911,Male,25,5,Quarterly,685.2,DSL,Credit Card,1,84.6,4,No,3426.0,Yes,0,Low Risk
+10912,Male,25,17,Monthly,931.31,Fiber,Cash,1,54.0,3,No,15832.269999999999,Yes,2,Low Risk
+10913,Male,67,36,Monthly,1125.32,Fiber,UPI,1,40.8,2,No,40511.52,Yes,2,Low Risk
+10914,Female,45,19,Monthly,628.17,No Internet,UPI,3,0.0,1,No,11935.23,No,6,High Risk
+10915,Female,37,64,Monthly,1183.77,Fiber,UPI,1,8.4,2,No,75761.28,Yes,3,Medium Risk
+10916,Female,64,11,Yearly,361.99,Fiber,Credit Card,1,86.3,1,No,3981.8900000000003,Yes,0,Low Risk
+10917,Female,24,54,Yearly,359.15,Fiber,Cash,3,26.9,2,No,19394.1,Yes,2,Low Risk
+10918,Female,28,45,Monthly,763.55,Fiber,Cash,3,85.6,1,No,34359.75,Yes,4,Medium Risk
+10919,Female,37,47,Quarterly,724.17,Fiber,UPI,2,18.2,1,No,34035.99,Yes,0,Low Risk
+10920,Female,33,12,Monthly,678.76,No Internet,Cash,0,0.0,3,No,8145.12,No,4,Medium Risk
+10921,Male,21,21,Quarterly,889.22,DSL,Credit Card,1,89.4,1,No,18673.62,Yes,0,Low Risk
+10922,Male,23,11,Yearly,684.88,Fiber,UPI,2,50.0,3,No,7533.68,Yes,0,Low Risk
+10923,Male,39,5,Yearly,530.71,No Internet,UPI,1,0.0,2,No,2653.55,No,2,Low Risk
+10924,Male,43,56,Monthly,671.36,Fiber,UPI,0,81.4,3,No,37596.16,Yes,2,Low Risk
+10925,Male,20,20,Quarterly,1469.89,Fiber,Credit Card,0,75.0,2,No,29397.800000000003,Yes,0,Low Risk
+10926,Male,58,41,Monthly,793.34,DSL,UPI,0,92.9,4,No,32526.940000000002,Yes,2,Low Risk
+10927,Male,59,46,Yearly,833.66,DSL,UPI,2,47.4,1,No,38348.36,Yes,0,Low Risk
+10928,Female,31,12,Monthly,991.85,Fiber,UPI,0,21.4,3,No,11902.2,Yes,2,Low Risk
+10929,Female,28,70,Quarterly,1480.01,Fiber,UPI,0,9.5,3,No,103600.7,Yes,1,Low Risk
+10930,Male,35,17,Quarterly,589.92,DSL,Cash,5,28.4,4,No,10028.64,Yes,2,Low Risk
+10931,Male,29,19,Quarterly,1117.54,DSL,UPI,3,18.6,4,No,21233.26,Yes,2,Low Risk
+10932,Female,40,26,Monthly,1159.18,DSL,Credit Card,1,58.0,4,No,30138.68,Yes,2,Low Risk
+10933,Male,29,48,Yearly,1028.79,Fiber,UPI,0,22.6,3,No,49381.92,Yes,0,Low Risk
+10934,Male,30,52,Monthly,406.29,Fiber,UPI,2,8.7,4,No,21127.08,Yes,3,Medium Risk
+10935,Female,42,70,Quarterly,1112.25,Fiber,Cash,0,8.4,5,No,77857.5,Yes,3,Medium Risk
+10936,Male,62,55,Monthly,376.91,Fiber,UPI,1,84.0,3,No,20730.050000000003,Yes,2,Low Risk
+10937,Female,68,33,Monthly,1015.37,No Internet,Cash,1,0.0,3,No,33507.21,No,4,Medium Risk
+10938,Male,36,62,Quarterly,1187.5,Fiber,Credit Card,2,39.0,2,No,73625.0,Yes,0,Low Risk
+10939,Female,63,23,Monthly,553.16,Fiber,Cash,2,90.0,3,No,12722.679999999998,Yes,2,Low Risk
+10940,Female,53,15,Monthly,1309.95,DSL,UPI,3,11.7,4,No,19649.25,Yes,4,Medium Risk
+10941,Female,62,27,Monthly,336.42,Fiber,Credit Card,2,98.1,2,No,9083.34,Yes,2,Low Risk
+10942,Male,25,64,Monthly,1312.58,Fiber,UPI,2,63.5,7,Yes,84005.12,Yes,4,Medium Risk
+10943,Female,46,51,Quarterly,852.39,DSL,Cash,2,22.4,4,No,43471.89,Yes,0,Low Risk
+10944,Male,49,53,Yearly,561.11,DSL,Credit Card,0,69.5,2,No,29738.83,Yes,0,Low Risk
+10945,Male,68,51,Monthly,460.53,DSL,Credit Card,2,77.5,2,No,23487.03,Yes,2,Low Risk
+10946,Male,61,47,Monthly,1443.97,Fiber,Cash,0,45.8,1,No,67866.59,Yes,2,Low Risk
+10947,Male,35,4,Monthly,387.2,DSL,Cash,0,86.9,2,No,1548.8,Yes,2,Low Risk
+10948,Female,23,7,Monthly,538.91,DSL,Credit Card,4,19.3,3,No,3772.37,Yes,4,Medium Risk
+10949,Female,35,35,Quarterly,717.39,Fiber,Credit Card,2,31.5,6,No,25108.649999999998,Yes,2,Low Risk
+10950,Male,36,48,Quarterly,1044.28,Fiber,Cash,3,13.9,5,No,50125.44,Yes,4,Medium Risk
+10951,Male,39,45,Monthly,953.76,DSL,UPI,4,25.0,3,No,42919.2,Yes,4,Medium Risk
+10952,Female,54,19,Monthly,450.77,Fiber,Credit Card,4,27.7,2,No,8564.63,Yes,4,Medium Risk
+10953,Male,49,63,Monthly,647.67,DSL,Cash,1,92.2,4,No,40803.21,Yes,2,Low Risk
+10954,Female,58,38,Yearly,586.5,Fiber,UPI,3,12.4,2,No,22287.0,Yes,2,Low Risk
+10955,Male,20,67,Yearly,556.25,Fiber,Credit Card,1,45.6,3,No,37268.75,Yes,0,Low Risk
+10956,Male,45,59,Monthly,793.37,Fiber,Credit Card,3,55.6,4,No,46808.83,Yes,4,Medium Risk
+10957,Female,27,69,Monthly,1144.84,DSL,Cash,1,90.4,1,No,78993.95999999999,Yes,2,Low Risk
+10958,Male,68,13,Yearly,560.94,Fiber,UPI,2,99.8,9,No,7292.220000000001,Yes,2,Low Risk
+10959,Female,52,47,Yearly,740.01,DSL,Credit Card,3,76.6,4,No,34780.47,Yes,2,Low Risk
+10960,Male,46,61,Monthly,769.1,DSL,UPI,1,97.2,3,No,46915.1,Yes,2,Low Risk
+10961,Male,32,31,Monthly,1471.75,DSL,UPI,4,79.8,3,No,45624.25,Yes,4,Medium Risk
+10962,Male,50,22,Monthly,1445.6,No Internet,Credit Card,2,0.0,2,No,31803.199999999997,No,4,Medium Risk
+10963,Female,24,43,Quarterly,1260.17,DSL,UPI,0,72.2,2,No,54187.310000000005,Yes,0,Low Risk
+10964,Male,29,67,Monthly,589.99,Fiber,Credit Card,1,12.6,4,No,39529.33,Yes,2,Low Risk
+10965,Male,66,54,Monthly,381.64,No Internet,UPI,0,0.0,2,No,20608.559999999998,No,4,Medium Risk
+10966,Male,47,10,Quarterly,680.28,DSL,Credit Card,1,66.4,2,No,6802.799999999999,Yes,0,Low Risk
+10967,Male,38,42,Monthly,620.15,Fiber,Cash,4,38.3,2,No,26046.3,Yes,4,Medium Risk
+10968,Female,48,64,Quarterly,907.11,Fiber,Credit Card,2,31.0,3,No,58055.04,Yes,0,Low Risk
+10969,Female,41,21,Monthly,1233.27,DSL,Credit Card,2,59.9,2,No,25898.67,Yes,2,Low Risk
+10970,Male,37,66,Monthly,1329.99,Fiber,Credit Card,1,93.7,3,No,87779.34,Yes,2,Low Risk
+10971,Female,54,41,Quarterly,1313.84,DSL,UPI,1,8.3,3,No,53867.439999999995,Yes,1,Low Risk
+10972,Male,21,24,Monthly,731.61,Fiber,Cash,4,78.1,3,No,17558.64,Yes,4,Medium Risk
+10973,Male,45,35,Yearly,1124.68,Fiber,UPI,4,73.7,3,No,39363.8,Yes,2,Low Risk
+10974,Male,61,56,Quarterly,675.4,DSL,UPI,1,96.6,4,No,37822.4,Yes,0,Low Risk
+10975,Female,37,30,Monthly,373.09,Fiber,Credit Card,4,93.4,6,Yes,11192.699999999999,Yes,6,High Risk
+10976,Female,41,57,Quarterly,1141.88,Fiber,UPI,0,77.4,2,No,65087.16,Yes,0,Low Risk
+10977,Female,67,47,Monthly,311.79,DSL,Credit Card,2,54.4,3,No,14654.130000000001,Yes,2,Low Risk
+10978,Female,66,35,Yearly,791.02,Fiber,Cash,0,24.4,5,No,27685.7,Yes,2,Low Risk
+10979,Female,68,19,Monthly,695.26,DSL,UPI,2,56.8,1,No,13209.94,Yes,2,Low Risk
+10980,Female,49,8,Quarterly,1132.05,DSL,UPI,1,77.7,4,No,9056.4,Yes,0,Low Risk
+10981,Female,58,26,Monthly,1219.49,DSL,UPI,3,90.1,3,No,31706.74,Yes,4,Medium Risk
+10982,Female,53,71,Monthly,664.91,Fiber,Credit Card,3,80.0,6,Yes,47208.61,Yes,6,High Risk
+10983,Female,51,30,Yearly,1273.95,Fiber,Credit Card,0,23.6,3,No,38218.5,Yes,0,Low Risk
+10984,Male,53,7,Yearly,652.7,DSL,UPI,2,62.0,1,No,4568.900000000001,Yes,0,Low Risk
+10985,Female,19,67,Monthly,835.59,No Internet,UPI,0,0.0,4,No,55984.53,No,4,Medium Risk
+10986,Female,32,65,Monthly,1172.42,DSL,Cash,2,5.9,3,No,76207.3,Yes,3,Medium Risk
+10987,Female,51,36,Yearly,1131.5,DSL,Cash,1,24.0,2,No,40734.0,Yes,0,Low Risk
+10988,Female,53,25,Yearly,1484.84,Fiber,Cash,3,15.8,4,No,37121.0,Yes,2,Low Risk
+10989,Female,23,37,Monthly,570.19,Fiber,Cash,2,85.1,6,Yes,21097.030000000002,Yes,4,Medium Risk
+10990,Female,56,1,Monthly,1094.78,Fiber,Cash,1,29.6,3,No,1094.78,Yes,2,Low Risk
+10991,Female,59,15,Monthly,1031.62,Fiber,Credit Card,2,32.0,6,Yes,15474.3,Yes,4,Medium Risk
+10992,Female,68,37,Yearly,1398.12,Fiber,Cash,3,96.2,5,No,51730.439999999995,Yes,4,Medium Risk
+10993,Female,68,13,Monthly,487.63,No Internet,Cash,3,0.0,2,No,6339.19,No,6,High Risk
+10994,Female,29,8,Monthly,1202.16,Fiber,UPI,0,5.9,4,No,9617.28,Yes,3,Medium Risk
+10995,Female,20,5,Quarterly,981.92,Fiber,Credit Card,1,32.0,1,No,4909.599999999999,Yes,0,Low Risk
+10996,Male,62,60,Monthly,629.6,Fiber,Cash,4,16.3,4,No,37776.0,Yes,4,Medium Risk
+10997,Male,35,1,Monthly,869.32,No Internet,Cash,3,0.0,1,No,869.32,No,6,High Risk
+10998,Female,57,36,Monthly,700.53,DSL,Cash,1,12.4,2,No,25219.079999999998,Yes,2,Low Risk
+10999,Female,38,35,Monthly,995.18,DSL,UPI,0,61.4,5,Yes,34831.299999999996,Yes,4,Medium Risk
+11000,Male,32,66,Monthly,1366.8,No Internet,UPI,4,0.0,1,No,90208.8,No,6,High Risk
+11001,Female,50,63,Quarterly,983.17,Fiber,UPI,1,39.3,4,No,61939.71,Yes,0,Low Risk
+11002,Male,52,23,Monthly,1058.07,DSL,Cash,3,86.9,1,No,24335.609999999997,Yes,4,Medium Risk
+11003,Male,43,9,Quarterly,922.5,Fiber,UPI,1,45.3,3,No,8302.5,Yes,0,Low Risk
+11004,Male,25,34,Yearly,361.4,Fiber,Cash,2,92.0,2,No,12287.599999999999,Yes,0,Low Risk
+11005,Male,53,46,Quarterly,579.43,DSL,Credit Card,4,52.3,4,No,26653.78,Yes,2,Low Risk
+11006,Male,65,4,Monthly,890.4,DSL,Cash,1,42.9,3,No,3561.6,Yes,2,Low Risk
+11007,Female,47,30,Monthly,672.28,Fiber,UPI,4,76.3,5,Yes,20168.399999999998,Yes,6,High Risk
+11008,Male,40,3,Monthly,518.12,Fiber,Credit Card,2,12.0,6,Yes,1554.3600000000001,Yes,4,Medium Risk
+11009,Female,59,14,Monthly,904.96,DSL,Cash,3,13.5,4,No,12669.44,Yes,4,Medium Risk
+11010,Female,61,60,Monthly,687.37,Fiber,Credit Card,4,66.9,5,Yes,41242.2,Yes,6,High Risk
+11011,Male,31,45,Quarterly,609.73,Fiber,Credit Card,5,51.3,7,Yes,27437.850000000002,Yes,4,Medium Risk
+11012,Male,31,34,Monthly,856.78,Fiber,Credit Card,1,80.1,2,No,29130.52,Yes,2,Low Risk
+11013,Female,19,45,Monthly,459.94,Fiber,Cash,2,92.0,4,No,20697.3,Yes,2,Low Risk
+11014,Male,54,61,Monthly,1413.29,DSL,UPI,3,41.9,6,Yes,86210.69,Yes,6,High Risk
+11015,Male,22,16,Quarterly,1341.24,Fiber,Cash,0,61.7,3,No,21459.84,Yes,0,Low Risk
+11016,Female,55,66,Monthly,1149.14,Fiber,UPI,1,52.6,7,Yes,75843.24,Yes,4,Medium Risk
+11017,Female,62,40,Quarterly,427.46,DSL,Cash,2,98.3,6,No,17098.399999999998,Yes,2,Low Risk
+11018,Male,58,17,Monthly,1231.05,DSL,Cash,0,84.0,3,No,20927.85,Yes,2,Low Risk
+11019,Female,64,34,Yearly,1269.55,Fiber,Cash,2,91.6,1,No,43164.7,Yes,0,Low Risk
+11020,Male,31,16,Yearly,1221.32,Fiber,UPI,4,29.2,2,No,19541.12,Yes,2,Low Risk
+11021,Male,56,60,Monthly,436.76,Fiber,Cash,3,78.4,4,No,26205.6,Yes,4,Medium Risk
+11022,Male,42,66,Monthly,1072.69,DSL,Credit Card,2,30.2,4,No,70797.54000000001,Yes,2,Low Risk
+11023,Female,37,66,Monthly,1301.19,DSL,Cash,4,24.8,5,Yes,85878.54000000001,Yes,6,High Risk
+11024,Female,19,13,Monthly,992.82,DSL,Credit Card,3,94.7,4,No,12906.66,Yes,4,Medium Risk
+11025,Female,56,56,Quarterly,1075.69,No Internet,UPI,0,0.0,4,No,60238.64,No,2,Low Risk
+11026,Female,23,31,Yearly,850.04,DSL,UPI,2,96.7,2,No,26351.239999999998,Yes,0,Low Risk
+11027,Female,34,34,Quarterly,934.45,DSL,Cash,5,19.2,6,Yes,31771.300000000003,Yes,4,Medium Risk
+11028,Male,42,39,Yearly,341.25,Fiber,Cash,1,82.8,1,No,13308.75,Yes,0,Low Risk
+11029,Male,45,67,Monthly,1066.76,Fiber,Cash,2,31.2,1,No,71472.92,Yes,2,Low Risk
+11030,Male,19,8,Monthly,397.74,No Internet,Credit Card,2,0.0,7,Yes,3181.92,No,6,High Risk
+11031,Male,52,55,Quarterly,822.02,Fiber,UPI,2,25.6,3,No,45211.1,Yes,0,Low Risk
+11032,Female,54,27,Monthly,651.19,Fiber,Credit Card,1,60.6,3,No,17582.13,Yes,2,Low Risk
+11033,Male,22,53,Quarterly,954.51,DSL,Credit Card,2,38.1,1,No,50589.03,Yes,0,Low Risk
+11034,Female,18,39,Monthly,460.1,Fiber,Cash,0,67.5,2,No,17943.9,Yes,2,Low Risk
+11035,Male,57,65,Monthly,1129.97,DSL,Cash,0,6.5,1,No,73448.05,Yes,3,Medium Risk
+11036,Female,29,17,Yearly,1254.01,DSL,Credit Card,0,11.1,1,No,21318.17,Yes,0,Low Risk
+11037,Female,53,30,Monthly,496.03,Fiber,Credit Card,2,14.5,2,No,14880.9,Yes,2,Low Risk
+11038,Male,62,53,Yearly,425.18,DSL,Cash,5,44.8,3,No,22534.54,Yes,2,Low Risk
+11039,Male,40,13,Yearly,474.62,Fiber,Cash,3,82.4,2,No,6170.06,Yes,2,Low Risk
+11040,Male,64,21,Quarterly,1352.55,Fiber,Credit Card,4,89.4,7,No,28403.55,Yes,4,Medium Risk
+11041,Male,48,19,Quarterly,933.83,DSL,Cash,1,28.3,4,No,17742.77,Yes,0,Low Risk
+11042,Female,28,53,Quarterly,860.71,DSL,Cash,2,59.6,4,No,45617.630000000005,Yes,0,Low Risk
+11043,Male,27,19,Yearly,428.05,DSL,Credit Card,3,78.0,3,No,8132.95,Yes,2,Low Risk
+11044,Male,20,57,Monthly,1079.47,Fiber,Credit Card,2,32.4,4,No,61529.79,Yes,2,Low Risk
+11045,Female,31,25,Monthly,1341.6,DSL,UPI,3,43.9,4,No,33540.0,Yes,4,Medium Risk
+11046,Male,33,31,Quarterly,1293.82,Fiber,Credit Card,5,54.8,7,Yes,40108.42,Yes,4,Medium Risk
+11047,Male,27,55,Monthly,1051.27,No Internet,Cash,3,0.0,4,No,57819.85,No,6,High Risk
+11048,Male,46,23,Monthly,390.33,Fiber,Credit Card,1,7.5,4,No,8977.59,Yes,3,Medium Risk
+11049,Male,27,32,Monthly,434.88,DSL,Credit Card,2,19.5,1,No,13916.16,Yes,2,Low Risk
+11050,Male,29,62,Quarterly,359.17,Fiber,Credit Card,1,64.6,1,No,22268.54,Yes,0,Low Risk
+11051,Female,47,10,Yearly,608.98,Fiber,UPI,2,12.0,1,No,6089.8,Yes,0,Low Risk
+11052,Male,58,54,Monthly,462.79,Fiber,UPI,1,23.0,5,Yes,24990.66,Yes,4,Medium Risk
+11053,Male,18,52,Yearly,612.06,DSL,Cash,2,37.1,6,No,31827.119999999995,Yes,2,Low Risk
+11054,Male,22,20,Quarterly,762.07,DSL,UPI,1,12.4,3,No,15241.400000000001,Yes,0,Low Risk
+11055,Male,37,32,Yearly,1431.58,No Internet,Credit Card,3,0.0,6,No,45810.56,No,6,High Risk
+11056,Male,25,14,Quarterly,1032.45,Fiber,UPI,3,91.6,7,No,14454.300000000001,Yes,4,Medium Risk
+11057,Female,60,50,Quarterly,1301.97,Fiber,Credit Card,3,6.8,2,No,65098.5,Yes,3,Medium Risk
+11058,Male,29,28,Monthly,1152.42,Fiber,UPI,0,67.1,3,No,32267.760000000002,Yes,2,Low Risk
+11059,Female,18,53,Yearly,435.0,DSL,UPI,0,41.5,3,No,23055.0,Yes,0,Low Risk
+11060,Female,37,24,Monthly,1183.1,Fiber,UPI,1,68.9,2,No,28394.399999999998,Yes,2,Low Risk
+11061,Male,45,22,Yearly,630.12,DSL,Credit Card,1,60.9,2,No,13862.64,Yes,0,Low Risk
+11062,Male,60,30,Yearly,1066.93,No Internet,UPI,4,0.0,1,No,32007.9,No,4,Medium Risk
+11063,Male,54,63,Monthly,709.15,No Internet,Credit Card,1,0.0,2,No,44676.45,No,4,Medium Risk
+11064,Male,64,4,Monthly,1497.21,DSL,Credit Card,2,51.7,4,No,5988.84,Yes,2,Low Risk
+11065,Female,54,59,Quarterly,616.26,DSL,Cash,1,83.1,1,No,36359.34,Yes,0,Low Risk
+11066,Male,29,8,Monthly,634.96,DSL,UPI,2,43.6,5,Yes,5079.68,Yes,4,Medium Risk
+11067,Male,54,12,Yearly,1416.81,Fiber,Cash,0,98.5,3,No,17001.72,Yes,0,Low Risk
+11068,Male,66,31,Monthly,329.57,DSL,Cash,4,78.2,3,No,10216.67,Yes,4,Medium Risk
+11069,Male,66,34,Monthly,1136.03,Fiber,Credit Card,2,96.8,3,No,38625.02,Yes,2,Low Risk
+11070,Male,61,49,Yearly,1170.39,Fiber,UPI,0,53.9,4,No,57349.11000000001,Yes,0,Low Risk
+11071,Male,45,57,Quarterly,1303.65,Fiber,Credit Card,2,50.0,0,No,74308.05,Yes,0,Low Risk
+11072,Female,64,26,Yearly,1469.33,Fiber,Credit Card,3,76.8,4,No,38202.58,Yes,2,Low Risk
+11073,Female,32,18,Monthly,1470.72,Fiber,UPI,2,88.6,6,Yes,26472.96,Yes,4,Medium Risk
+11074,Male,23,38,Quarterly,378.33,Fiber,Credit Card,2,96.6,4,No,14376.539999999999,Yes,0,Low Risk
+11075,Male,61,50,Quarterly,1286.21,DSL,UPI,2,35.8,1,No,64310.5,Yes,0,Low Risk
+11076,Male,37,8,Quarterly,1075.57,Fiber,UPI,0,80.9,3,No,8604.56,Yes,0,Low Risk
+11077,Female,67,41,Quarterly,1076.81,DSL,Credit Card,0,25.0,0,No,44149.21,Yes,0,Low Risk
+11078,Male,31,6,Quarterly,454.02,Fiber,Credit Card,1,56.8,5,No,2724.12,Yes,2,Low Risk
+11079,Female,19,69,Monthly,1080.22,DSL,Cash,3,22.1,3,No,74535.18000000001,Yes,4,Medium Risk
+11080,Male,26,44,Monthly,1478.98,DSL,Credit Card,4,38.0,2,No,65075.12,Yes,4,Medium Risk
+11081,Male,54,64,Quarterly,1394.18,DSL,UPI,2,93.5,4,No,89227.52,Yes,0,Low Risk
+11082,Male,37,29,Monthly,826.96,DSL,Cash,2,18.9,4,No,23981.84,Yes,2,Low Risk
+11083,Male,43,28,Quarterly,347.94,Fiber,UPI,2,65.1,6,No,9742.32,Yes,2,Low Risk
+11084,Female,46,11,Monthly,734.75,DSL,Cash,0,61.3,3,No,8082.25,Yes,2,Low Risk
+11085,Female,18,65,Quarterly,1291.67,Fiber,Credit Card,0,16.5,2,No,83958.55,Yes,0,Low Risk
+11086,Male,52,19,Quarterly,1141.8,Fiber,Credit Card,0,36.0,0,No,21694.2,Yes,0,Low Risk
+11087,Male,23,9,Monthly,851.21,DSL,Credit Card,0,58.5,3,No,7660.89,Yes,2,Low Risk
+11088,Female,54,27,Monthly,366.12,Fiber,UPI,1,22.8,3,No,9885.24,Yes,2,Low Risk
+11089,Female,22,34,Monthly,812.27,DSL,Cash,2,81.1,4,No,27617.18,Yes,2,Low Risk
+11090,Female,50,44,Quarterly,862.83,DSL,UPI,3,97.4,3,No,37964.520000000004,Yes,2,Low Risk
+11091,Female,66,68,Yearly,1414.27,Fiber,Cash,6,25.4,4,No,96170.36,Yes,2,Low Risk
+11092,Male,68,15,Monthly,1069.3,Fiber,Credit Card,3,22.8,1,No,16039.5,Yes,4,Medium Risk
+11093,Female,31,51,Quarterly,673.98,Fiber,UPI,2,48.2,0,No,34372.98,Yes,0,Low Risk
+11094,Male,29,13,Monthly,930.38,No Internet,Credit Card,2,0.0,3,No,12094.94,No,4,Medium Risk
+11095,Female,59,49,Monthly,379.27,DSL,UPI,0,31.8,2,No,18584.23,Yes,2,Low Risk
+11096,Female,37,70,Yearly,1467.08,Fiber,Credit Card,1,6.9,3,No,102695.59999999999,Yes,1,Low Risk
+11097,Female,67,56,Monthly,732.07,Fiber,UPI,2,56.4,2,No,40995.920000000006,Yes,2,Low Risk
+11098,Female,41,51,Monthly,873.44,DSL,UPI,1,95.9,3,No,44545.44,Yes,2,Low Risk
+11099,Female,60,37,Monthly,726.34,DSL,Cash,1,42.2,3,No,26874.58,Yes,2,Low Risk
+11100,Male,51,17,Monthly,1119.01,Fiber,Credit Card,0,44.9,0,No,19023.17,Yes,2,Low Risk
+11101,Male,42,58,Monthly,1094.68,Fiber,Cash,0,97.0,1,No,63491.44,Yes,2,Low Risk
+11102,Female,67,29,Monthly,1158.39,DSL,Cash,3,71.0,2,No,33593.310000000005,Yes,4,Medium Risk
+11103,Female,46,33,Quarterly,621.77,Fiber,Credit Card,1,73.3,4,No,20518.41,Yes,0,Low Risk
+11104,Male,56,60,Monthly,678.8,Fiber,UPI,1,58.5,3,No,40728.0,Yes,2,Low Risk
+11105,Female,48,55,Quarterly,450.3,No Internet,Cash,4,0.0,0,No,24766.5,No,4,Medium Risk
+11106,Female,64,10,Monthly,1086.61,DSL,Credit Card,3,70.4,5,Yes,10866.099999999999,Yes,6,High Risk
+11107,Male,60,47,Monthly,347.76,Fiber,UPI,2,90.0,3,No,16344.72,Yes,2,Low Risk
+11108,Female,67,23,Quarterly,1017.22,Fiber,Cash,5,71.4,2,No,23396.06,Yes,2,Low Risk
+11109,Female,40,21,Yearly,1343.64,Fiber,Cash,2,74.8,2,No,28216.440000000002,Yes,0,Low Risk
+11110,Male,61,13,Monthly,1369.0,Fiber,Cash,1,32.6,2,No,17797.0,Yes,2,Low Risk
+11111,Male,55,33,Yearly,838.85,DSL,UPI,4,33.8,1,No,27682.05,Yes,2,Low Risk
+11112,Male,37,24,Quarterly,851.16,Fiber,Cash,4,79.4,0,No,20427.84,Yes,2,Low Risk
+11113,Female,40,11,Quarterly,392.36,DSL,UPI,4,33.2,5,No,4315.96,Yes,4,Medium Risk
+11114,Male,62,17,Quarterly,1104.92,No Internet,Cash,3,0.0,5,No,18783.64,No,6,High Risk
+11115,Male,69,68,Monthly,1285.51,Fiber,Credit Card,1,28.7,0,No,87414.68,Yes,2,Low Risk
+11116,Male,33,47,Monthly,593.59,Fiber,Cash,3,82.6,1,No,27898.730000000003,Yes,4,Medium Risk
+11117,Male,67,25,Quarterly,805.56,DSL,Credit Card,0,15.5,2,No,20139.0,Yes,0,Low Risk
+11118,Male,59,21,Monthly,1306.61,No Internet,Credit Card,0,0.0,2,No,27438.809999999998,No,4,Medium Risk
+11119,Male,25,12,Yearly,1352.54,DSL,Credit Card,4,62.3,4,No,16230.48,Yes,2,Low Risk
+11120,Female,67,37,Monthly,591.82,Fiber,UPI,5,22.8,2,No,21897.34,Yes,4,Medium Risk
+11121,Female,38,42,Monthly,960.68,DSL,Credit Card,2,56.5,5,Yes,40348.56,Yes,4,Medium Risk
+11122,Male,18,17,Quarterly,530.99,DSL,Cash,1,31.8,3,No,9026.83,Yes,0,Low Risk
+11123,Male,25,48,Monthly,422.25,No Internet,UPI,1,0.0,2,No,20268.0,No,4,Medium Risk
+11124,Male,46,28,Quarterly,1393.34,Fiber,Credit Card,1,38.4,4,No,39013.52,Yes,0,Low Risk
+11125,Female,49,41,Quarterly,1284.61,DSL,UPI,3,11.0,4,No,52669.009999999995,Yes,2,Low Risk
+11126,Female,55,47,Yearly,1212.04,DSL,UPI,0,98.7,2,No,56965.88,Yes,0,Low Risk
+11127,Female,22,18,Quarterly,358.52,Fiber,UPI,2,8.0,0,No,6453.36,Yes,1,Low Risk
+11128,Female,64,71,Quarterly,1312.47,Fiber,Cash,0,67.9,5,No,93185.37,Yes,2,Low Risk
+11129,Female,39,13,Quarterly,825.65,Fiber,Credit Card,2,40.3,2,No,10733.449999999999,Yes,0,Low Risk
+11130,Female,64,13,Yearly,710.87,Fiber,UPI,0,66.4,3,No,9241.31,Yes,0,Low Risk
+11131,Female,51,31,Monthly,955.77,Fiber,UPI,5,38.8,0,No,29628.87,Yes,4,Medium Risk
+11132,Female,18,2,Monthly,409.62,No Internet,UPI,2,0.0,5,Yes,819.24,No,6,High Risk
+11133,Female,43,16,Monthly,1207.98,Fiber,Credit Card,2,74.3,3,No,19327.68,Yes,2,Low Risk
+11134,Male,60,9,Monthly,998.92,Fiber,UPI,7,70.6,3,No,8990.279999999999,Yes,4,Medium Risk
+11135,Male,27,38,Quarterly,523.91,DSL,UPI,1,15.8,1,No,19908.579999999998,Yes,0,Low Risk
+11136,Male,47,54,Quarterly,525.88,Fiber,Cash,3,67.4,6,No,28397.52,Yes,4,Medium Risk
+11137,Male,67,56,Quarterly,521.1,Fiber,Credit Card,0,31.6,2,No,29181.600000000002,Yes,0,Low Risk
+11138,Female,35,45,Monthly,368.4,DSL,Cash,1,7.7,4,No,16578.0,Yes,3,Medium Risk
+11139,Female,34,34,Quarterly,1005.36,DSL,Credit Card,2,44.4,3,No,34182.24,Yes,0,Low Risk
+11140,Male,43,9,Monthly,1308.42,DSL,Credit Card,1,46.2,1,No,11775.78,Yes,2,Low Risk
+11141,Female,25,8,Quarterly,321.0,DSL,Credit Card,2,49.4,3,No,2568.0,Yes,0,Low Risk
+11142,Male,64,7,Quarterly,358.81,Fiber,Cash,0,72.0,3,No,2511.67,Yes,0,Low Risk
+11143,Female,57,36,Monthly,987.32,No Internet,Cash,1,0.0,1,No,35543.520000000004,No,4,Medium Risk
+11144,Male,66,18,Monthly,1283.39,Fiber,Cash,0,35.0,5,Yes,23101.02,Yes,4,Medium Risk
+11145,Female,29,3,Monthly,692.09,DSL,Cash,4,10.8,2,No,2076.27,Yes,4,Medium Risk
+11146,Female,44,28,Yearly,719.54,Fiber,UPI,2,70.2,8,No,20147.12,Yes,2,Low Risk
+11147,Male,25,70,Yearly,1015.62,No Internet,UPI,1,0.0,5,No,71093.4,No,4,Medium Risk
+11148,Female,42,44,Quarterly,629.06,DSL,UPI,0,38.2,3,No,27678.64,Yes,0,Low Risk
+11149,Male,63,21,Monthly,331.93,DSL,Credit Card,8,72.0,2,No,6970.53,Yes,4,Medium Risk
+11150,Male,21,28,Monthly,1182.27,Fiber,UPI,1,56.0,0,No,33103.56,Yes,2,Low Risk
+11151,Male,50,54,Quarterly,1050.78,Fiber,Credit Card,3,49.6,2,No,56742.119999999995,Yes,2,Low Risk
+11152,Male,18,54,Quarterly,996.91,DSL,Cash,2,53.6,6,No,53833.14,Yes,2,Low Risk
+11153,Female,36,65,Monthly,1190.02,DSL,Credit Card,1,65.5,4,No,77351.3,Yes,2,Low Risk
+11154,Female,48,21,Monthly,1110.28,Fiber,Credit Card,1,67.7,3,No,23315.88,Yes,2,Low Risk
+11155,Female,33,13,Quarterly,547.06,No Internet,UPI,4,0.0,4,No,7111.779999999999,No,4,Medium Risk
+11156,Male,31,57,Monthly,722.98,DSL,Cash,1,18.4,2,No,41209.86,Yes,2,Low Risk
+11157,Female,65,49,Monthly,451.33,Fiber,Cash,1,19.9,2,No,22115.17,Yes,2,Low Risk
+11158,Male,22,54,Monthly,455.83,DSL,UPI,2,65.7,2,No,24614.82,Yes,2,Low Risk
+11159,Female,58,10,Quarterly,1111.43,DSL,Cash,2,87.9,3,No,11114.300000000001,Yes,0,Low Risk
+11160,Female,43,53,Yearly,1330.32,Fiber,Cash,0,43.9,3,No,70506.95999999999,Yes,0,Low Risk
+11161,Female,45,44,Yearly,1455.28,Fiber,Cash,2,21.1,5,No,64032.32,Yes,2,Low Risk
+11162,Male,19,47,Quarterly,1054.02,DSL,UPI,1,76.9,5,No,49538.94,Yes,2,Low Risk
+11163,Female,67,53,Quarterly,520.92,DSL,Cash,3,84.1,2,No,27608.76,Yes,2,Low Risk
+11164,Female,23,46,Monthly,426.78,Fiber,Credit Card,1,88.7,0,No,19631.879999999997,Yes,2,Low Risk
+11165,Male,26,13,Quarterly,1275.42,DSL,Credit Card,2,62.6,1,No,16580.46,Yes,0,Low Risk
+11166,Female,50,37,Monthly,994.51,DSL,Cash,6,86.8,3,No,36796.87,Yes,4,Medium Risk
+11167,Male,58,24,Quarterly,1041.94,DSL,UPI,3,6.5,2,No,25006.56,Yes,3,Medium Risk
+11168,Female,42,2,Monthly,1237.75,Fiber,UPI,0,15.2,5,Yes,2475.5,Yes,4,Medium Risk
+11169,Male,65,14,Monthly,1143.93,DSL,UPI,2,13.8,2,No,16015.02,Yes,2,Low Risk
+11170,Male,30,10,Monthly,1301.35,Fiber,Cash,4,72.7,2,No,13013.5,Yes,4,Medium Risk
+11171,Female,26,35,Monthly,367.46,Fiber,Cash,0,11.6,5,Yes,12861.099999999999,Yes,4,Medium Risk
+11172,Male,30,25,Monthly,1197.02,Fiber,Credit Card,3,52.2,7,Yes,29925.5,Yes,6,High Risk
+11173,Male,48,3,Monthly,1321.02,Fiber,UPI,2,49.9,4,No,3963.06,Yes,2,Low Risk
+11174,Male,58,17,Yearly,643.36,DSL,Credit Card,3,34.5,5,No,10937.12,Yes,4,Medium Risk
+11175,Male,28,12,Monthly,1068.54,Fiber,Credit Card,2,87.7,3,No,12822.48,Yes,2,Low Risk
+11176,Male,21,54,Quarterly,676.99,DSL,UPI,3,21.2,5,No,36557.46,Yes,4,Medium Risk
+11177,Male,51,24,Yearly,1449.57,Fiber,Cash,1,38.5,2,No,34789.68,Yes,0,Low Risk
+11178,Female,55,29,Yearly,340.11,Fiber,Cash,3,78.5,6,No,9863.19,Yes,4,Medium Risk
+11179,Male,63,43,Quarterly,995.75,No Internet,Credit Card,1,0.0,2,No,42817.25,No,2,Low Risk
+11180,Male,21,25,Yearly,499.8,DSL,Credit Card,5,68.9,1,No,12495.0,Yes,2,Low Risk
+11181,Female,55,60,Monthly,1154.66,Fiber,Credit Card,0,82.6,1,No,69279.6,Yes,2,Low Risk
+11182,Female,36,65,Monthly,511.07,DSL,Credit Card,6,93.6,8,Yes,33219.55,Yes,6,High Risk
+11183,Female,23,28,Monthly,582.46,Fiber,UPI,3,88.2,5,Yes,16308.880000000001,Yes,6,High Risk
+11184,Female,51,16,Quarterly,893.24,Fiber,Credit Card,2,35.3,4,No,14291.84,Yes,0,Low Risk
+11185,Female,35,47,Quarterly,1397.8,DSL,Credit Card,3,60.7,1,No,65696.59999999999,Yes,2,Low Risk
+11186,Female,30,58,Monthly,554.06,DSL,Cash,1,12.3,6,Yes,32135.479999999996,Yes,4,Medium Risk
+11187,Female,58,27,Monthly,473.09,Fiber,Cash,3,29.5,1,No,12773.429999999998,Yes,4,Medium Risk
+11188,Male,40,53,Quarterly,1210.77,No Internet,Cash,1,0.0,5,No,64170.81,No,4,Medium Risk
+11189,Male,36,42,Monthly,900.74,DSL,UPI,2,34.9,2,No,37831.08,Yes,2,Low Risk
+11190,Female,62,59,Quarterly,1394.14,Fiber,UPI,2,88.1,6,No,82254.26000000001,Yes,2,Low Risk
+11191,Male,28,47,Quarterly,475.94,DSL,Cash,1,38.0,3,No,22369.18,Yes,0,Low Risk
+11192,Male,18,34,Quarterly,1075.11,DSL,Cash,2,58.4,6,No,36553.74,Yes,2,Low Risk
+11193,Male,41,37,Quarterly,579.45,DSL,Credit Card,2,46.2,3,No,21439.65,Yes,0,Low Risk
+11194,Female,24,6,Yearly,488.11,Fiber,Credit Card,2,48.6,6,No,2928.66,Yes,2,Low Risk
+11195,Female,42,7,Monthly,1120.12,DSL,UPI,5,97.1,5,Yes,7840.839999999999,Yes,6,High Risk
+11196,Male,38,25,Quarterly,1012.42,Fiber,UPI,1,33.1,1,No,25310.5,Yes,0,Low Risk
+11197,Female,32,33,Quarterly,1205.79,DSL,Credit Card,0,64.6,3,No,39791.07,Yes,0,Low Risk
+11198,Male,18,55,Monthly,671.36,DSL,Cash,4,44.9,3,No,36924.8,Yes,4,Medium Risk
+11199,Male,29,58,Monthly,837.57,Fiber,Credit Card,4,10.8,2,No,48579.060000000005,Yes,4,Medium Risk
+11200,Male,24,7,Monthly,786.57,DSL,UPI,3,51.5,4,No,5505.990000000001,Yes,4,Medium Risk
+11201,Male,32,57,Monthly,1480.91,No Internet,UPI,4,0.0,2,No,84411.87000000001,No,6,High Risk
+11202,Female,38,12,Quarterly,650.7,No Internet,Credit Card,2,0.0,4,No,7808.400000000001,No,2,Low Risk
+11203,Female,36,16,Yearly,653.78,Fiber,Credit Card,0,11.6,4,No,10460.48,Yes,0,Low Risk
+11204,Female,46,43,Monthly,725.46,Fiber,Credit Card,0,19.6,0,No,31194.780000000002,Yes,2,Low Risk
+11205,Male,42,7,Monthly,977.51,DSL,UPI,3,77.6,4,No,6842.57,Yes,4,Medium Risk
+11206,Female,50,51,Yearly,602.79,Fiber,Cash,4,73.8,2,No,30742.289999999997,Yes,2,Low Risk
+11207,Male,66,32,Monthly,1398.35,No Internet,Credit Card,2,0.0,3,No,44747.2,No,4,Medium Risk
+11208,Female,49,8,Monthly,618.82,Fiber,UPI,0,49.5,3,No,4950.56,Yes,2,Low Risk
+11209,Male,66,45,Quarterly,1374.98,Fiber,UPI,0,89.4,2,No,61874.1,Yes,0,Low Risk
+11210,Male,52,59,Quarterly,424.17,Fiber,UPI,1,77.8,0,No,25026.030000000002,Yes,0,Low Risk
+11211,Male,61,4,Monthly,1087.88,Fiber,Credit Card,1,82.1,1,No,4351.52,Yes,2,Low Risk
+11212,Female,55,67,Monthly,1388.38,DSL,Credit Card,2,82.3,5,Yes,93021.46,Yes,4,Medium Risk
+11213,Female,43,29,Monthly,502.5,Fiber,Cash,0,66.1,4,No,14572.5,Yes,2,Low Risk
+11214,Female,28,29,Quarterly,1461.99,Fiber,UPI,0,48.5,2,No,42397.71,Yes,0,Low Risk
+11215,Female,52,28,Quarterly,843.46,Fiber,Credit Card,1,87.1,1,No,23616.88,Yes,0,Low Risk
+11216,Male,25,44,Monthly,1434.86,DSL,UPI,2,93.0,1,No,63133.84,Yes,2,Low Risk
+11217,Female,63,4,Quarterly,1112.18,Fiber,UPI,1,7.3,3,No,4448.72,Yes,1,Low Risk
+11218,Female,31,9,Yearly,661.9,DSL,Cash,4,9.9,3,No,5957.099999999999,Yes,3,Medium Risk
+11219,Male,27,5,Monthly,525.96,DSL,Credit Card,2,96.1,3,No,2629.8,Yes,2,Low Risk
+11220,Male,19,56,Monthly,664.48,DSL,Credit Card,3,31.3,5,Yes,37210.880000000005,Yes,6,High Risk
+11221,Male,63,50,Quarterly,411.62,No Internet,UPI,2,0.0,4,No,20581.0,No,2,Low Risk
+11222,Female,26,15,Monthly,472.64,No Internet,UPI,3,0.0,3,No,7089.599999999999,No,6,High Risk
+11223,Male,20,32,Monthly,425.59,No Internet,Cash,0,0.0,0,No,13618.88,No,4,Medium Risk
+11224,Male,38,28,Quarterly,807.53,Fiber,Cash,4,12.6,7,No,22610.84,Yes,4,Medium Risk
+11225,Male,43,22,Yearly,1254.69,Fiber,Cash,2,19.9,3,No,27603.18,Yes,0,Low Risk
+11226,Female,25,17,Yearly,469.66,Fiber,Cash,2,28.7,4,No,7984.22,Yes,0,Low Risk
+11227,Male,65,59,Quarterly,456.38,DSL,Cash,1,51.4,4,No,26926.42,Yes,0,Low Risk
+11228,Female,19,71,Quarterly,1072.11,No Internet,Cash,2,0.0,4,No,76119.81,No,2,Low Risk
+11229,Female,23,57,Monthly,536.62,DSL,UPI,1,98.7,1,No,30587.34,Yes,2,Low Risk
+11230,Male,45,26,Quarterly,417.13,Fiber,Cash,1,46.9,4,No,10845.38,Yes,0,Low Risk
+11231,Male,46,25,Monthly,500.22,No Internet,UPI,0,0.0,3,No,12505.5,No,4,Medium Risk
+11232,Female,43,10,Monthly,1408.48,Fiber,UPI,3,54.6,4,No,14084.8,Yes,4,Medium Risk
+11233,Male,42,45,Quarterly,1285.77,Fiber,Credit Card,5,56.2,2,No,57859.65,Yes,2,Low Risk
+11234,Male,29,11,Quarterly,724.88,Fiber,UPI,2,54.2,5,No,7973.68,Yes,2,Low Risk
+11235,Female,22,53,Monthly,1086.98,Fiber,UPI,1,5.8,3,No,57609.94,Yes,3,Medium Risk
+11236,Female,51,68,Yearly,944.73,DSL,Cash,0,5.2,1,No,64241.64,Yes,1,Low Risk
+11237,Male,65,28,Monthly,1112.55,Fiber,UPI,1,14.3,4,No,31151.399999999998,Yes,2,Low Risk
+11238,Female,54,65,Monthly,1119.21,Fiber,Cash,2,14.6,6,Yes,72748.65000000001,Yes,4,Medium Risk
+11239,Male,32,49,Monthly,1054.48,DSL,Cash,0,72.0,1,No,51669.520000000004,Yes,2,Low Risk
+11240,Male,61,47,Quarterly,619.32,DSL,Cash,2,24.5,3,No,29108.04,Yes,0,Low Risk
+11241,Male,53,52,Quarterly,346.81,DSL,Credit Card,1,90.0,2,No,18034.12,Yes,0,Low Risk
+11242,Female,32,54,Monthly,846.68,Fiber,Cash,1,93.2,6,Yes,45720.719999999994,Yes,4,Medium Risk
+11243,Male,60,60,Quarterly,1369.17,DSL,UPI,5,97.7,1,No,82150.20000000001,Yes,2,Low Risk
+11244,Male,65,57,Monthly,983.4,No Internet,Cash,0,0.0,4,No,56053.799999999996,No,4,Medium Risk
+11245,Male,40,47,Quarterly,1298.87,Fiber,Cash,2,30.8,2,No,61046.88999999999,Yes,0,Low Risk
+11246,Female,23,31,Monthly,1489.95,DSL,Cash,0,53.4,5,Yes,46188.450000000004,Yes,4,Medium Risk
+11247,Female,63,46,Monthly,496.34,Fiber,Credit Card,0,21.7,2,No,22831.64,Yes,2,Low Risk
+11248,Female,67,26,Yearly,1130.13,Fiber,UPI,0,81.6,1,No,29383.380000000005,Yes,0,Low Risk
+11249,Female,61,5,Monthly,1109.15,DSL,Credit Card,3,89.4,2,No,5545.75,Yes,4,Medium Risk
+11250,Female,60,52,Monthly,1475.95,DSL,UPI,4,85.9,5,Yes,76749.40000000001,Yes,6,High Risk
+11251,Male,62,54,Quarterly,1482.72,Fiber,Credit Card,4,46.2,2,No,80066.88,Yes,2,Low Risk
+11252,Female,38,33,Yearly,1124.01,DSL,UPI,1,77.1,2,No,37092.33,Yes,0,Low Risk
+11253,Female,40,50,Monthly,592.34,DSL,Credit Card,2,14.3,3,No,29617.0,Yes,2,Low Risk
+11254,Female,60,38,Monthly,1258.27,No Internet,Cash,2,0.0,4,No,47814.26,No,4,Medium Risk
+11255,Male,33,27,Monthly,428.43,Fiber,Credit Card,1,76.6,2,No,11567.61,Yes,2,Low Risk
+11256,Female,64,15,Quarterly,1236.84,No Internet,Credit Card,3,0.0,4,No,18552.6,No,4,Medium Risk
+11257,Female,32,61,Monthly,1392.24,Fiber,Cash,3,99.6,4,No,84926.64,Yes,4,Medium Risk
+11258,Male,42,21,Quarterly,759.4,DSL,Cash,2,14.2,3,No,15947.4,Yes,0,Low Risk
+11259,Female,53,46,Yearly,1056.76,Fiber,UPI,1,86.3,7,No,48610.96,Yes,2,Low Risk
+11260,Male,28,69,Monthly,816.17,Fiber,UPI,3,50.6,0,No,56315.729999999996,Yes,4,Medium Risk
+11261,Male,68,6,Monthly,825.32,DSL,UPI,0,83.6,4,No,4951.92,Yes,2,Low Risk
+11262,Male,32,38,Monthly,672.45,Fiber,Credit Card,3,82.6,5,Yes,25553.100000000002,Yes,6,High Risk
+11263,Male,21,62,Monthly,1214.56,Fiber,UPI,2,92.0,3,No,75302.72,Yes,2,Low Risk
+11264,Male,38,62,Yearly,1423.41,Fiber,Credit Card,1,33.3,0,No,88251.42,Yes,0,Low Risk
+11265,Female,30,46,Monthly,1428.9,DSL,Credit Card,3,95.2,5,Yes,65729.40000000001,Yes,6,High Risk
+11266,Male,39,13,Monthly,509.74,Fiber,UPI,3,19.4,4,No,6626.62,Yes,4,Medium Risk
+11267,Male,36,3,Quarterly,1349.69,DSL,UPI,2,12.8,1,No,4049.07,Yes,0,Low Risk
+11268,Female,51,6,Monthly,1184.92,Fiber,Credit Card,3,46.0,0,No,7109.52,Yes,4,Medium Risk
+11269,Male,31,8,Quarterly,603.4,Fiber,Cash,2,83.7,3,No,4827.2,Yes,0,Low Risk
+11270,Female,21,44,Monthly,380.74,Fiber,Cash,1,50.0,4,No,16752.56,Yes,2,Low Risk
+11271,Female,65,33,Yearly,621.6,Fiber,Credit Card,3,83.8,4,No,20512.8,Yes,2,Low Risk
+11272,Female,69,50,Yearly,1394.65,Fiber,UPI,1,74.3,1,No,69732.5,Yes,0,Low Risk
+11273,Male,63,11,Quarterly,1059.81,Fiber,Credit Card,2,24.9,2,No,11657.91,Yes,0,Low Risk
+11274,Male,44,28,Yearly,1165.27,No Internet,Credit Card,2,0.0,1,No,32627.559999999998,No,2,Low Risk
+11275,Male,46,70,Monthly,608.58,DSL,UPI,4,10.8,1,No,42600.600000000006,Yes,4,Medium Risk
+11276,Female,64,41,Monthly,1163.27,Fiber,Cash,1,90.3,0,No,47694.07,Yes,2,Low Risk
+11277,Male,45,16,Quarterly,333.75,Fiber,Credit Card,1,33.9,4,No,5340.0,Yes,0,Low Risk
+11278,Male,52,68,Quarterly,750.39,DSL,Cash,2,52.5,3,No,51026.52,Yes,0,Low Risk
+11279,Male,25,48,Monthly,1052.1,Fiber,Cash,3,45.1,1,No,50500.799999999996,Yes,4,Medium Risk
+11280,Female,33,56,Monthly,475.32,Fiber,UPI,1,21.3,5,Yes,26617.92,Yes,4,Medium Risk
+11281,Female,59,64,Monthly,1287.6,DSL,Credit Card,1,39.0,5,Yes,82406.4,Yes,4,Medium Risk
+11282,Male,53,59,Monthly,582.04,DSL,Credit Card,2,23.3,3,No,34340.36,Yes,2,Low Risk
+11283,Male,47,62,Monthly,1082.74,DSL,Cash,1,24.4,7,Yes,67129.88,Yes,4,Medium Risk
+11284,Male,35,11,Quarterly,786.24,Fiber,Cash,2,22.8,1,No,8648.64,Yes,0,Low Risk
+11285,Male,19,18,Monthly,1015.25,Fiber,UPI,2,51.5,3,No,18274.5,Yes,2,Low Risk
+11286,Female,66,19,Monthly,428.94,DSL,Cash,1,80.8,5,Yes,8149.86,Yes,4,Medium Risk
+11287,Female,30,55,Quarterly,320.3,Fiber,UPI,1,59.1,2,No,17616.5,Yes,0,Low Risk
+11288,Female,21,26,Quarterly,1391.48,DSL,Credit Card,2,89.9,2,No,36178.48,Yes,0,Low Risk
+11289,Female,43,6,Yearly,623.56,DSL,UPI,1,65.5,2,No,3741.3599999999997,Yes,0,Low Risk
+11290,Male,42,4,Quarterly,1283.61,Fiber,Cash,2,70.5,5,No,5134.44,Yes,2,Low Risk
+11291,Male,47,29,Monthly,1499.22,No Internet,Credit Card,2,0.0,2,No,43477.38,No,4,Medium Risk
+11292,Male,28,59,Yearly,553.72,DSL,UPI,3,47.7,1,No,32669.480000000003,Yes,2,Low Risk
+11293,Female,24,17,Quarterly,618.2,DSL,Credit Card,3,70.5,3,No,10509.400000000001,Yes,2,Low Risk
+11294,Male,48,43,Monthly,1095.43,Fiber,UPI,2,11.6,3,No,47103.490000000005,Yes,2,Low Risk
+11295,Female,61,66,Quarterly,1458.54,Fiber,Cash,4,86.7,1,No,96263.64,Yes,2,Low Risk
+11296,Female,27,34,Yearly,1398.98,Fiber,Cash,4,78.9,5,No,47565.32,Yes,4,Medium Risk
+11297,Male,56,8,Monthly,903.45,Fiber,Credit Card,1,28.3,2,No,7227.6,Yes,2,Low Risk
+11298,Male,30,13,Monthly,1254.13,No Internet,Credit Card,3,0.0,4,No,16303.690000000002,No,6,High Risk
+11299,Male,48,8,Monthly,462.9,Fiber,Credit Card,1,6.2,5,Yes,3703.2,Yes,5,Medium Risk
+11300,Female,24,65,Monthly,1472.93,Fiber,UPI,0,25.6,4,No,95740.45,Yes,2,Low Risk
+11301,Male,66,43,Monthly,1457.22,Fiber,Cash,3,11.2,5,Yes,62660.46,Yes,6,High Risk
+11302,Female,59,39,Quarterly,496.47,DSL,Credit Card,3,79.1,4,No,19362.33,Yes,2,Low Risk
+11303,Male,59,59,Monthly,659.31,Fiber,Credit Card,0,76.8,4,No,38899.28999999999,Yes,2,Low Risk
+11304,Female,53,44,Yearly,420.19,Fiber,Credit Card,0,82.3,2,No,18488.36,Yes,0,Low Risk
+11305,Female,37,9,Quarterly,626.06,Fiber,UPI,4,5.4,6,No,5634.539999999999,Yes,5,Medium Risk
+11306,Male,21,37,Quarterly,1279.15,DSL,Credit Card,1,52.6,0,No,47328.55,Yes,0,Low Risk
+11307,Female,24,36,Yearly,753.98,Fiber,Credit Card,4,72.0,1,No,27143.28,Yes,2,Low Risk
+11308,Female,18,28,Monthly,406.08,No Internet,UPI,2,0.0,0,No,11370.24,No,4,Medium Risk
+11309,Male,61,42,Monthly,710.67,DSL,UPI,2,66.7,2,No,29848.14,Yes,2,Low Risk
+11310,Female,62,43,Quarterly,1477.66,Fiber,Credit Card,3,13.0,1,No,63539.380000000005,Yes,2,Low Risk
+11311,Male,59,42,Yearly,1055.62,DSL,Credit Card,2,22.2,2,No,44336.03999999999,Yes,0,Low Risk
+11312,Female,64,66,Quarterly,799.39,Fiber,UPI,2,50.2,8,No,52759.74,Yes,2,Low Risk
+11313,Male,30,55,Monthly,499.85,No Internet,Cash,0,0.0,5,Yes,27491.75,No,6,High Risk
+11314,Male,39,48,Yearly,1483.41,DSL,UPI,3,18.9,2,No,71203.68000000001,Yes,2,Low Risk
+11315,Female,38,22,Monthly,1285.02,Fiber,Cash,2,22.6,1,No,28270.44,Yes,2,Low Risk
+11316,Female,39,27,Yearly,637.77,Fiber,Credit Card,2,24.4,2,No,17219.79,Yes,0,Low Risk
+11317,Female,45,67,Yearly,384.08,Fiber,Credit Card,1,27.7,5,No,25733.36,Yes,2,Low Risk
+11318,Female,26,13,Monthly,367.95,No Internet,Cash,1,0.0,5,Yes,4783.349999999999,No,6,High Risk
+11319,Female,43,45,Quarterly,444.45,Fiber,UPI,1,42.5,2,No,20000.25,Yes,0,Low Risk
+11320,Male,26,10,Monthly,996.92,DSL,Credit Card,3,67.1,4,No,9969.199999999999,Yes,4,Medium Risk
+11321,Female,32,9,Monthly,1414.52,Fiber,Cash,1,46.6,1,No,12730.68,Yes,2,Low Risk
+11322,Male,27,54,Quarterly,896.09,No Internet,UPI,4,0.0,1,No,48388.86,No,4,Medium Risk
+11323,Male,41,27,Quarterly,1311.53,Fiber,Cash,2,73.3,1,No,35411.31,Yes,0,Low Risk
+11324,Female,59,34,Yearly,835.06,DSL,UPI,1,17.0,5,No,28392.039999999997,Yes,2,Low Risk
+11325,Male,25,1,Quarterly,1150.3,Fiber,UPI,1,9.6,2,No,1150.3,Yes,1,Low Risk
+11326,Male,41,32,Monthly,1178.25,DSL,UPI,3,88.4,4,No,37704.0,Yes,4,Medium Risk
+11327,Male,33,71,Yearly,508.76,Fiber,UPI,2,12.6,4,No,36121.96,Yes,0,Low Risk
+11328,Male,66,67,Yearly,733.46,Fiber,Cash,0,19.1,5,No,49141.82,Yes,2,Low Risk
+11329,Female,43,20,Monthly,1064.76,Fiber,Cash,3,7.1,4,No,21295.2,Yes,5,Medium Risk
+11330,Male,44,35,Yearly,384.84,DSL,Cash,1,64.7,3,No,13469.4,Yes,0,Low Risk
+11331,Female,54,17,Monthly,733.85,Fiber,Cash,0,60.3,3,No,12475.45,Yes,2,Low Risk
+11332,Female,21,18,Yearly,941.76,DSL,Cash,6,98.8,3,No,16951.68,Yes,2,Low Risk
+11333,Male,67,45,Monthly,1495.47,Fiber,UPI,1,89.3,5,Yes,67296.15,Yes,4,Medium Risk
+11334,Female,41,53,Monthly,869.44,DSL,Credit Card,4,44.0,4,No,46080.32,Yes,4,Medium Risk
+11335,Female,36,68,Monthly,1279.27,No Internet,Credit Card,3,0.0,3,No,86990.36,No,6,High Risk
+11336,Female,53,65,Quarterly,818.48,DSL,Cash,3,33.2,2,No,53201.200000000004,Yes,2,Low Risk
+11337,Male,56,1,Monthly,1255.67,Fiber,Cash,3,19.5,4,No,1255.67,Yes,4,Medium Risk
+11338,Female,27,58,Monthly,1014.5,Fiber,Credit Card,3,18.1,5,Yes,58841.0,Yes,6,High Risk
+11339,Female,42,26,Quarterly,1363.91,Fiber,UPI,1,17.6,1,No,35461.66,Yes,0,Low Risk
+11340,Female,35,20,Yearly,793.13,Fiber,Cash,0,15.8,5,No,15862.6,Yes,2,Low Risk
+11341,Male,36,10,Monthly,1025.17,DSL,UPI,1,27.8,5,Yes,10251.7,Yes,4,Medium Risk
+11342,Female,53,59,Monthly,1056.02,DSL,Credit Card,1,34.1,2,No,62305.18,Yes,2,Low Risk
+11343,Male,27,41,Monthly,800.86,No Internet,Credit Card,0,0.0,2,No,32835.26,No,4,Medium Risk
+11344,Male,50,5,Monthly,473.17,Fiber,Cash,1,60.0,2,No,2365.85,Yes,2,Low Risk
+11345,Male,67,65,Yearly,412.27,DSL,UPI,3,98.8,2,No,26797.55,Yes,2,Low Risk
+11346,Male,22,17,Yearly,320.01,Fiber,Cash,0,40.4,4,No,5440.17,Yes,0,Low Risk
+11347,Male,64,22,Quarterly,1348.24,DSL,Credit Card,0,48.5,3,No,29661.28,Yes,0,Low Risk
+11348,Male,66,41,Monthly,583.77,Fiber,UPI,2,35.8,1,No,23934.57,Yes,2,Low Risk
+11349,Female,52,68,Quarterly,553.81,Fiber,Cash,1,22.4,5,No,37659.079999999994,Yes,2,Low Risk
+11350,Male,61,69,Quarterly,1183.24,Fiber,Cash,4,18.6,2,No,81643.56,Yes,2,Low Risk
+11351,Female,51,11,Yearly,684.02,DSL,Cash,0,94.8,3,No,7524.219999999999,Yes,0,Low Risk
+11352,Female,50,56,Quarterly,907.25,No Internet,Credit Card,2,0.0,0,No,50806.0,No,2,Low Risk
+11353,Male,38,51,Quarterly,495.01,Fiber,Cash,4,9.3,1,No,25245.51,Yes,3,Medium Risk
+11354,Female,34,21,Quarterly,1451.69,Fiber,UPI,2,19.3,3,No,30485.49,Yes,0,Low Risk
+11355,Female,39,26,Monthly,1321.9,Fiber,Cash,4,45.2,2,No,34369.4,Yes,4,Medium Risk
+11356,Female,65,19,Yearly,1336.55,DSL,Credit Card,1,22.7,2,No,25394.45,Yes,0,Low Risk
+11357,Female,54,60,Quarterly,788.13,Fiber,Cash,2,39.6,3,No,47287.8,Yes,0,Low Risk
+11358,Male,32,71,Quarterly,1214.83,DSL,Credit Card,0,17.3,2,No,86252.93,Yes,0,Low Risk
+11359,Female,52,47,Monthly,472.65,No Internet,Credit Card,2,0.0,3,No,22214.55,No,4,Medium Risk
+11360,Male,45,71,Quarterly,310.34,No Internet,UPI,2,0.0,5,No,22034.14,No,4,Medium Risk
+11361,Female,24,26,Quarterly,323.97,Fiber,UPI,4,38.4,3,No,8423.220000000001,Yes,2,Low Risk
+11362,Female,49,40,Monthly,1003.92,DSL,Cash,1,14.0,5,Yes,40156.799999999996,Yes,4,Medium Risk
+11363,Male,28,5,Monthly,846.47,DSL,Credit Card,5,45.7,4,No,4232.35,Yes,4,Medium Risk
+11364,Female,27,21,Quarterly,921.62,Fiber,Credit Card,1,98.4,4,No,19354.02,Yes,0,Low Risk
+11365,Female,26,4,Quarterly,308.96,DSL,UPI,0,36.2,4,No,1235.84,Yes,0,Low Risk
+11366,Female,31,23,Quarterly,807.22,DSL,UPI,3,88.3,2,No,18566.06,Yes,2,Low Risk
+11367,Male,30,15,Monthly,1161.68,Fiber,Cash,1,85.1,2,No,17425.2,Yes,2,Low Risk
+11368,Female,42,8,Quarterly,831.23,Fiber,Credit Card,3,95.4,5,No,6649.84,Yes,4,Medium Risk
+11369,Male,19,41,Monthly,1178.66,Fiber,UPI,4,80.1,5,Yes,48325.060000000005,Yes,6,High Risk
+11370,Female,52,19,Monthly,579.62,DSL,Cash,0,67.7,1,No,11012.78,Yes,2,Low Risk
+11371,Male,24,46,Monthly,1275.77,Fiber,Credit Card,1,86.4,3,No,58685.42,Yes,2,Low Risk
+11372,Male,38,28,Monthly,1006.12,No Internet,Credit Card,2,0.0,8,Yes,28171.36,No,6,High Risk
+11373,Female,35,68,Monthly,552.92,DSL,UPI,1,49.0,3,No,37598.56,Yes,2,Low Risk
+11374,Female,20,15,Monthly,584.06,DSL,Cash,4,99.0,6,Yes,8760.9,Yes,6,High Risk
+11375,Male,59,37,Monthly,1053.64,Fiber,UPI,1,78.1,1,No,38984.68,Yes,2,Low Risk
+11376,Male,56,1,Monthly,1295.93,DSL,Cash,4,96.4,3,No,1295.93,Yes,4,Medium Risk
+11377,Female,58,67,Quarterly,798.75,Fiber,Credit Card,0,79.1,2,No,53516.25,Yes,0,Low Risk
+11378,Male,66,24,Monthly,609.96,Fiber,Cash,0,88.1,1,No,14639.04,Yes,2,Low Risk
+11379,Female,28,27,Monthly,1340.41,DSL,Cash,2,72.1,2,No,36191.07,Yes,2,Low Risk
+11380,Female,56,40,Yearly,1103.12,Fiber,Cash,4,77.2,3,No,44124.799999999996,Yes,2,Low Risk
+11381,Female,41,63,Monthly,837.7,DSL,Cash,4,54.7,4,No,52775.100000000006,Yes,4,Medium Risk
+11382,Female,63,61,Quarterly,885.48,Fiber,Cash,1,92.8,2,No,54014.28,Yes,0,Low Risk
+11383,Male,36,36,Monthly,545.11,Fiber,UPI,3,83.4,2,No,19623.96,Yes,4,Medium Risk
+11384,Female,21,24,Monthly,1052.16,Fiber,Cash,1,85.2,3,No,25251.840000000004,Yes,2,Low Risk
+11385,Male,43,24,Quarterly,730.49,No Internet,Cash,1,0.0,5,No,17531.760000000002,No,4,Medium Risk
+11386,Female,55,4,Quarterly,1494.77,DSL,Credit Card,1,33.9,3,No,5979.08,Yes,0,Low Risk
+11387,Male,59,67,Yearly,876.22,DSL,Cash,2,8.4,3,No,58706.740000000005,Yes,1,Low Risk
+11388,Female,49,34,Quarterly,883.06,Fiber,Credit Card,3,93.9,2,No,30024.039999999997,Yes,2,Low Risk
+11389,Male,56,57,Yearly,979.02,Fiber,UPI,3,60.7,1,No,55804.14,Yes,2,Low Risk
+11390,Male,62,49,Monthly,1400.11,No Internet,UPI,0,0.0,3,No,68605.39,No,4,Medium Risk
+11391,Female,63,53,Monthly,1260.98,Fiber,Cash,0,19.2,4,No,66831.94,Yes,2,Low Risk
+11392,Female,53,23,Monthly,841.36,Fiber,UPI,0,83.8,2,No,19351.28,Yes,2,Low Risk
+11393,Female,57,69,Monthly,1162.44,DSL,Cash,1,84.5,1,No,80208.36,Yes,2,Low Risk
+11394,Female,54,53,Quarterly,1003.48,Fiber,UPI,2,82.4,5,No,53184.44,Yes,2,Low Risk
+11395,Male,50,62,Quarterly,890.84,DSL,Cash,3,66.3,2,No,55232.08,Yes,2,Low Risk
+11396,Female,53,41,Monthly,530.78,DSL,Cash,2,39.8,2,No,21761.98,Yes,2,Low Risk
+11397,Male,20,57,Yearly,856.72,Fiber,Credit Card,3,33.9,5,No,48833.04,Yes,4,Medium Risk
+11398,Male,26,60,Yearly,594.98,Fiber,Credit Card,3,5.8,1,No,35698.8,Yes,3,Medium Risk
+11399,Female,25,54,Monthly,1397.81,Fiber,Credit Card,4,84.2,3,No,75481.73999999999,Yes,4,Medium Risk
+11400,Male,50,70,Monthly,702.49,DSL,Credit Card,2,13.3,6,Yes,49174.3,Yes,4,Medium Risk
+11401,Male,23,57,Monthly,1442.72,DSL,Cash,1,64.9,4,No,82235.04000000001,Yes,2,Low Risk
+11402,Male,58,10,Monthly,939.67,Fiber,UPI,2,52.9,6,Yes,9396.699999999999,Yes,4,Medium Risk
+11403,Male,56,40,Monthly,1057.85,Fiber,Cash,2,55.0,0,No,42314.0,Yes,2,Low Risk
+11404,Female,21,7,Quarterly,951.53,DSL,Credit Card,2,93.0,3,No,6660.71,Yes,0,Low Risk
+11405,Female,30,38,Monthly,455.26,DSL,Credit Card,1,8.0,5,Yes,17299.88,Yes,5,Medium Risk
+11406,Female,66,61,Monthly,750.99,Fiber,UPI,1,78.5,3,No,45810.39,Yes,2,Low Risk
+11407,Female,19,3,Yearly,418.98,Fiber,Credit Card,0,9.9,4,No,1256.94,Yes,1,Low Risk
+11408,Male,22,51,Quarterly,1047.54,Fiber,Cash,0,8.6,1,No,53424.54,Yes,1,Low Risk
+11409,Male,61,47,Yearly,836.25,DSL,Cash,2,45.8,7,No,39303.75,Yes,2,Low Risk
+11410,Female,44,68,Monthly,1233.58,No Internet,Cash,1,0.0,2,No,83883.44,No,4,Medium Risk
+11411,Female,49,38,Monthly,564.56,Fiber,Cash,7,80.0,4,No,21453.28,Yes,4,Medium Risk
+11412,Female,38,36,Quarterly,497.48,DSL,Cash,1,55.3,4,No,17909.28,Yes,0,Low Risk
+11413,Male,25,41,Monthly,787.6,Fiber,UPI,1,7.8,1,No,32291.600000000002,Yes,3,Medium Risk
+11414,Female,55,69,Monthly,1411.9,Fiber,Cash,1,8.8,3,No,97421.1,Yes,3,Medium Risk
+11415,Female,25,13,Quarterly,1152.51,Fiber,Credit Card,2,63.2,3,No,14982.63,Yes,0,Low Risk
+11416,Female,67,58,Quarterly,802.71,DSL,Credit Card,4,81.6,6,No,46557.18,Yes,4,Medium Risk
+11417,Male,20,50,Monthly,920.73,Fiber,Credit Card,2,46.6,4,No,46036.5,Yes,2,Low Risk
+11418,Male,61,30,Monthly,401.06,DSL,Credit Card,1,57.7,3,No,12031.8,Yes,2,Low Risk
+11419,Male,20,62,Monthly,1481.49,Fiber,UPI,1,81.0,3,No,91852.38,Yes,2,Low Risk
+11420,Male,39,25,Monthly,1099.69,Fiber,Credit Card,1,63.0,3,No,27492.25,Yes,2,Low Risk
+11421,Male,23,27,Monthly,642.48,Fiber,UPI,0,26.4,3,No,17346.96,Yes,2,Low Risk
+11422,Male,19,51,Monthly,1002.97,DSL,Credit Card,4,63.2,4,No,51151.47,Yes,4,Medium Risk
+11423,Male,40,57,Monthly,431.38,Fiber,UPI,1,64.7,3,No,24588.66,Yes,2,Low Risk
+11424,Male,61,47,Yearly,1459.0,DSL,UPI,3,74.7,1,No,68573.0,Yes,2,Low Risk
+11425,Female,19,39,Quarterly,509.74,Fiber,UPI,3,64.0,4,No,19879.86,Yes,2,Low Risk
+11426,Female,55,16,Quarterly,1077.64,Fiber,Credit Card,3,97.1,5,No,17242.24,Yes,4,Medium Risk
+11427,Male,34,22,Monthly,594.55,Fiber,UPI,2,23.7,5,Yes,13080.099999999999,Yes,4,Medium Risk
+11428,Male,52,54,Monthly,1161.07,Fiber,Cash,2,95.4,3,No,62697.78,Yes,2,Low Risk
+11429,Female,51,21,Monthly,1232.19,Fiber,Cash,3,56.1,3,No,25875.99,Yes,4,Medium Risk
+11430,Male,40,16,Monthly,1108.1,Fiber,Credit Card,2,68.8,5,Yes,17729.6,Yes,4,Medium Risk
+11431,Male,47,59,Monthly,1037.4,DSL,Cash,0,14.4,3,No,61206.600000000006,Yes,2,Low Risk
+11432,Male,69,31,Quarterly,1370.96,DSL,Cash,3,41.2,2,No,42499.76,Yes,2,Low Risk
+11433,Female,25,42,Quarterly,394.35,Fiber,Cash,2,78.1,3,No,16562.7,Yes,0,Low Risk
+11434,Female,39,32,Quarterly,697.1,Fiber,Credit Card,4,72.2,1,No,22307.2,Yes,2,Low Risk
+11435,Female,61,59,Monthly,597.94,Fiber,Credit Card,2,8.8,4,No,35278.46000000001,Yes,3,Medium Risk
+11436,Female,53,34,Yearly,1485.62,Fiber,Cash,1,56.9,5,No,50511.079999999994,Yes,2,Low Risk
+11437,Female,22,9,Monthly,767.27,Fiber,Credit Card,3,13.4,3,No,6905.43,Yes,4,Medium Risk
+11438,Male,30,11,Monthly,1179.14,DSL,UPI,2,99.6,3,No,12970.54,Yes,2,Low Risk
+11439,Female,46,10,Monthly,1121.67,Fiber,Cash,2,90.2,1,No,11216.7,Yes,2,Low Risk
+11440,Male,48,17,Quarterly,554.5,Fiber,Credit Card,0,7.0,2,No,9426.5,Yes,1,Low Risk
+11441,Male,64,68,Yearly,586.8,Fiber,Credit Card,0,86.6,2,No,39902.399999999994,Yes,0,Low Risk
+11442,Female,33,48,Monthly,637.54,Fiber,Cash,4,92.3,6,Yes,30601.92,Yes,6,High Risk
+11443,Female,59,52,Yearly,793.35,DSL,Credit Card,1,38.6,5,No,41254.200000000004,Yes,2,Low Risk
+11444,Male,47,25,Yearly,581.19,Fiber,Cash,2,73.4,4,No,14529.750000000002,Yes,0,Low Risk
+11445,Male,33,21,Monthly,323.58,Fiber,Credit Card,1,47.0,6,Yes,6795.179999999999,Yes,4,Medium Risk
+11446,Male,29,65,Monthly,1355.27,DSL,UPI,1,67.2,4,No,88092.55,Yes,2,Low Risk
+11447,Female,34,63,Monthly,1458.73,Fiber,Cash,1,37.3,1,No,91899.99,Yes,2,Low Risk
+11448,Female,33,51,Yearly,709.88,DSL,UPI,2,35.6,6,No,36203.88,Yes,2,Low Risk
+11449,Female,29,36,Monthly,706.21,DSL,Cash,3,45.3,2,No,25423.56,Yes,4,Medium Risk
+11450,Female,25,66,Quarterly,308.51,Fiber,Credit Card,2,18.8,2,No,20361.66,Yes,0,Low Risk
+11451,Female,37,15,Monthly,1116.3,DSL,UPI,1,84.0,3,No,16744.5,Yes,2,Low Risk
+11452,Male,20,39,Quarterly,1290.53,Fiber,Credit Card,1,38.1,5,No,50330.67,Yes,2,Low Risk
+11453,Female,33,70,Monthly,475.93,DSL,Cash,2,43.0,3,No,33315.1,Yes,2,Low Risk
+11454,Male,47,1,Quarterly,491.6,Fiber,Cash,1,89.9,3,No,491.6,Yes,0,Low Risk
+11455,Male,62,23,Yearly,1248.1,Fiber,Cash,3,52.2,1,No,28706.3,Yes,2,Low Risk
+11456,Male,40,39,Yearly,1039.55,DSL,Cash,2,56.7,2,No,40542.45,Yes,0,Low Risk
+11457,Female,45,57,Yearly,353.83,DSL,Cash,1,95.9,3,No,20168.309999999998,Yes,0,Low Risk
+11458,Female,68,34,Monthly,1047.06,No Internet,UPI,3,0.0,1,No,35600.04,No,6,High Risk
+11459,Female,57,41,Quarterly,670.7,DSL,Cash,3,21.1,1,No,27498.7,Yes,2,Low Risk
+11460,Male,22,13,Monthly,742.47,Fiber,Credit Card,4,50.0,4,No,9652.11,Yes,4,Medium Risk
+11461,Male,37,70,Monthly,1223.68,Fiber,UPI,0,97.3,2,No,85657.6,Yes,2,Low Risk
+11462,Male,57,6,Quarterly,1273.12,Fiber,Credit Card,4,40.4,4,No,7638.719999999999,Yes,2,Low Risk
+11463,Male,61,52,Monthly,780.43,Fiber,Cash,2,40.3,4,No,40582.36,Yes,2,Low Risk
+11464,Male,18,3,Quarterly,1436.58,Fiber,Credit Card,2,23.5,1,No,4309.74,Yes,0,Low Risk
+11465,Male,47,63,Yearly,787.76,No Internet,UPI,0,0.0,3,No,49628.88,No,2,Low Risk
+11466,Female,38,49,Monthly,1226.2,Fiber,UPI,1,75.3,3,No,60083.8,Yes,2,Low Risk
+11467,Female,37,47,Quarterly,880.65,Fiber,UPI,4,78.2,1,No,41390.549999999996,Yes,2,Low Risk
+11468,Female,23,55,Monthly,1377.04,Fiber,Credit Card,2,97.1,3,No,75737.2,Yes,2,Low Risk
+11469,Female,39,64,Monthly,1389.31,DSL,UPI,3,78.5,2,No,88915.84,Yes,4,Medium Risk
+11470,Male,35,65,Monthly,404.9,DSL,Credit Card,2,28.1,5,Yes,26318.5,Yes,4,Medium Risk
+11471,Male,25,67,Yearly,1423.79,DSL,Cash,7,8.8,5,Yes,95393.93,Yes,5,Medium Risk
+11472,Female,56,15,Yearly,1290.64,Fiber,Cash,2,98.6,6,No,19359.600000000002,Yes,2,Low Risk
+11473,Male,49,32,Yearly,1249.57,DSL,Credit Card,3,37.3,3,No,39986.24,Yes,2,Low Risk
+11474,Female,50,68,Yearly,541.09,Fiber,UPI,0,34.6,2,No,36794.12,Yes,0,Low Risk
+11475,Female,33,18,Monthly,1266.14,DSL,Credit Card,2,91.1,1,No,22790.52,Yes,2,Low Risk
+11476,Female,29,43,Monthly,1320.16,DSL,Credit Card,3,60.6,2,No,56766.880000000005,Yes,4,Medium Risk
+11477,Male,55,35,Quarterly,646.98,Fiber,Credit Card,3,25.4,1,No,22644.3,Yes,2,Low Risk
+11478,Female,69,58,Monthly,1442.71,Fiber,Cash,3,89.5,3,No,83677.18000000001,Yes,4,Medium Risk
+11479,Female,51,33,Monthly,359.83,DSL,Credit Card,3,99.4,4,No,11874.39,Yes,4,Medium Risk
+11480,Female,31,14,Monthly,479.89,Fiber,Cash,1,13.2,4,No,6718.46,Yes,2,Low Risk
+11481,Male,53,34,Quarterly,945.1,DSL,Credit Card,2,86.9,1,No,32133.4,Yes,0,Low Risk
+11482,Male,50,61,Quarterly,990.95,Fiber,Cash,2,42.1,1,No,60447.950000000004,Yes,0,Low Risk
+11483,Female,40,4,Monthly,1074.18,Fiber,Credit Card,1,54.8,5,Yes,4296.72,Yes,4,Medium Risk
+11484,Male,67,59,Monthly,320.36,Fiber,Credit Card,1,91.9,3,No,18901.24,Yes,2,Low Risk
+11485,Male,62,29,Quarterly,1452.44,Fiber,UPI,3,97.5,0,No,42120.76,Yes,2,Low Risk
+11486,Male,19,6,Quarterly,353.51,Fiber,UPI,4,29.9,8,No,2121.06,Yes,4,Medium Risk
+11487,Male,58,49,Monthly,471.67,Fiber,Credit Card,1,25.2,2,No,23111.83,Yes,2,Low Risk
+11488,Male,38,40,Quarterly,316.82,DSL,Credit Card,0,12.6,5,No,12672.8,Yes,2,Low Risk
+11489,Male,19,65,Monthly,980.23,Fiber,Credit Card,2,58.4,3,No,63714.950000000004,Yes,2,Low Risk
+11490,Male,44,69,Monthly,1418.72,No Internet,Credit Card,1,0.0,2,No,97891.68000000001,No,4,Medium Risk
+11491,Male,26,27,Quarterly,1099.14,DSL,UPI,2,44.1,7,No,29676.780000000002,Yes,2,Low Risk
+11492,Male,18,6,Quarterly,1287.19,DSL,Cash,3,12.0,0,No,7723.14,Yes,2,Low Risk
+11493,Male,28,13,Monthly,315.94,Fiber,Credit Card,2,43.5,3,No,4107.22,Yes,2,Low Risk
+11494,Female,20,64,Quarterly,950.42,Fiber,UPI,0,8.8,4,No,60826.88,Yes,1,Low Risk
+11495,Female,69,62,Quarterly,851.48,Fiber,Credit Card,1,84.3,4,No,52791.76,Yes,0,Low Risk
+11496,Male,40,19,Quarterly,898.76,DSL,Credit Card,1,24.9,4,No,17076.44,Yes,0,Low Risk
+11497,Female,43,43,Quarterly,386.66,DSL,Cash,0,36.2,8,No,16626.38,Yes,2,Low Risk
+11498,Female,21,20,Quarterly,1121.32,Fiber,Credit Card,4,87.7,4,No,22426.399999999998,Yes,2,Low Risk
+11499,Male,35,68,Monthly,903.86,Fiber,Credit Card,1,75.9,2,No,61462.48,Yes,2,Low Risk
+11500,Male,23,44,Monthly,1218.18,DSL,Cash,2,25.8,1,No,53599.920000000006,Yes,2,Low Risk
